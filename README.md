@@ -6,7 +6,7 @@ What changed on jao.life and its sites, newest first, at [updates.jao.life](http
 
 The site is plain static files: `index.html` (the updates page), `feed.xml` (the RSS 2.0 feed), `sw.js`, `manifest.webmanifest` and `404.html`. Its styles come from the shared stylesheet at [css.jao.life](https://css.jao.life), with the updates page rules (`.updates-page`) in `kernel.css`. There is no build step, no framework and no `package.json`.
 
-The page lists every day and time block from the root `CHANGELOG.md` of the `jao.life` repo, newest first, with an anchor such as `#2026-12-22-0112`. The RSS feed lists the newest 75 blocks, newest first, and each item links to its block anchor. When the root changelog changes, update this page and the feed in the same change. Old links at `jao.life/updates/` and `jao.life/updates/feed.xml` redirect here from the jao.life repo.
+The page lists every day and time block from the root `CHANGELOG.md` of the `jao.life` repo, newest first, with an anchor such as `#2026-12-22-0112`. The RSS feed lists the newest 75 blocks, newest first, and each item links to its block anchor. When the root changelog changes, update this page and the feed in the same change.
 
 ## Privacy and offline use
 
