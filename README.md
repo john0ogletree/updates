@@ -10,7 +10,7 @@ The page lists every day and time block from the root `CHANGELOG.md` of the `jao
 
 ## Privacy and offline use
 
-The page sets no cookies, has no analytics and runs no trackers. The only saved value is the theme choice in this browser's local storage, under `jao-theme`. The footer has an About this site note, the updated date, links to `jao.life`, the RSS feed and the privacy policy, and the Auto, Light and Dark theme switch from the shared helper script at `css.jao.life/site.js`. A service worker keeps the page, the RSS feed, the shared stylesheet and the shared helper script for offline use in the cache `updates-page-v2`. Change the cache name when a change must not stay in an old copy.
+The page sets no cookies, has no analytics and runs no trackers. The only saved value is the theme choice in this browser's local storage, under `jao-theme`. The footer has an About this site note, the updated date, links to `jao.life`, the RSS feed and the privacy policy, and the Auto, Light and Dark theme switch from the shared helper script at `css.jao.life/site.js`. A service worker keeps the page, the RSS feed, the shared stylesheet and the shared helper script for offline use in the cache `updates-page-v3`. Change the cache name when a change must not stay in an old copy.
 
 The tab icon, app icons and share card are in the `media` repo, served at `media.jao.life`, at `jao/favicon.svg`, `jao/favicon.ico`, `jao/icon-192.png`, `jao/icon-512.png`, `jao/apple-touch-icon.png` and `jao/og.png`. The SVG tab icon follows the light or dark setting of the device; the app icons stay black on white.
 
@@ -22,7 +22,7 @@ The page is one centred column. Text stays at 12 px or larger, links are at leas
 
 - `index.html` — the updates page. Add new day and time blocks here from the root changelog.
 - `feed.xml` — the RSS feed. Keep the newest 75 blocks, newest first.
-- `sw.js` — keeps the page, the feed and the shared files for offline use. The cache is named `updates-page-v2`; change that name when a change must not stay in an old copy.
+- `sw.js` — keeps the page, the feed and the shared files for offline use. The cache is named `updates-page-v3`; change that name when a change must not stay in an old copy.
 - `manifest.webmanifest` — the name, colours and app icons used when the site is added to a phone home screen.
 - `404.html` — the shared not-found page.
 - `CNAME` — the subdomain name for GitHub Pages.
