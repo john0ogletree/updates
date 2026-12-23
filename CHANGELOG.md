@@ -2,13 +2,6 @@
 
 Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
-## 2026-12-23
-
-### 04:35 ET
-
-- Remove block `#2026-12-22-0130` from the page and the feed, and add block `#2026-12-23-0435` in its place so the feed stays at 75 items.
-- Bump the cache to `updates-page-v3`, update the README cache name and set the Updated date on the page to December 23, 2026.
-
 ## 2026-12-22
 
 ### 01:12 ET
