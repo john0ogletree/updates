@@ -16,7 +16,9 @@ The page lists every day and time block from the source repo `CHANGELOG.md` file
 
 The `updates` repo changelog is not a source for the page. Each source changelog must use the format `## YYYY-MM-DD`, then `### HH:MM ET`, then `- ` bullets. `media` and `Tip` have no changelog, so they are not sources.
 
-The workflow `.github/workflows/sync-updates.yml` runs the script and commits the built files when they change. It runs on a repository dispatch event named `changelog-updated`, on a push to `CHANGELOG.md`, the script or the workflow, every 15 minutes, and by hand. Each source repo has `.github/workflows/signal-updates.yml`, which sends the dispatch when its `CHANGELOG.md` changes on `main`. For the instant signal, add a secret named `UPDATES_DISPATCH_TOKEN` to each source repo: a GitHub token with write access to `john0ogletree/updates`. If the secret is missing, the signal workflow prints a warning and the 15-minute schedule still runs the sync.
+The workflow `.github/workflows/sync-updates.yml` runs the script and commits the built files when they change. It runs on a repository dispatch event named `changelog-updated`, on a push to `CHANGELOG.md`, the script or the workflow, every 15 minutes, and by hand. Each source repo has `.github/workflows/signal-updates.yml`. It runs on every push to `main`. When `CHANGELOG.md` changes, it sends the dispatch. For the instant signal, add a secret named `UPDATES_DISPATCH_TOKEN` to each source repo: a GitHub token with write access to `john0ogletree/updates`. If the secret is missing, the signal workflow prints a warning and the 15-minute schedule still runs the sync.
+
+The same workflow checks each push to `main`. If the push changes a site file, the check fails unless `CHANGELOG.md` also gets a new time block (`### HH:MM ET`). Site files are every changed file except `.github/`, `README.md` and `CHANGELOG.md`. If the workflow cannot find the previous commit (first push or force push), it prints a warning and skips the check. A failed check stops the dispatch, so add the changelog entry and push again.
 
 Read a changelog locally with `python3 scripts/build_updates.py --local-root /path/to/checkout`. Use `--online` to read the changelogs from GitHub, as the workflow does.
 
@@ -38,7 +40,7 @@ The page is one centred column. Text stays at 12 px or larger, links are at leas
 - `scripts/build_updates.py` — builds the page blocks, feed, footer date and cache name from the source changelogs.
 - `scripts/legacy-blocks.json` — old source blocks that stay off the page.
 - `.github/workflows/sync-updates.yml` — runs the sync on a dispatch, a push, a schedule and by hand, then commits the built files.
-- `templates/signal-updates.yml` — a copy of the signal workflow that each source repo carries as `.github/workflows/signal-updates.yml`.
+- `templates/signal-updates.yml` — a copy of the source repo workflow that each source repo carries as `.github/workflows/signal-updates.yml`. The workflow sends the dispatch when `CHANGELOG.md` changes and fails a push that changes site files without a new changelog entry.
 - `manifest.webmanifest` — the name, colours and app icons used when the site is added to a phone home screen.
 - `404.html` — the shared not-found page.
 - `CNAME` — the subdomain name for GitHub Pages.
