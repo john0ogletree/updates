@@ -5,7 +5,14 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 10:03:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 10:58:00 -0500</lastBuildDate>
+    <item>
+      <title>December 24, 2026, 10:58 ET</title>
+      <link>https://updates.jao.life/#2026-12-24-1058</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1058</guid>
+      <pubDate>Thu, 24 Dec 2026 10:58:00 -0500</pubDate>
+      <description>• Give storyline.jao.life a clearly new look: an ink masthead with a large serif title, studio bar and intro, a warm paper backdrop, an ink preview panel, cream editor and shelf cards, serif headings and field labels, round platform buttons, pill controls and a lime main download button. Update the shared .page-storyline styles and colour tokens in css.jao.life/kernel.css, the Storyline markup, manifest and meta theme colours, load the shared stylesheet as kernel.css?v=3 and bump the Storyline cache to storyline-v4. Update the Storyline and css READMEs.</description>
+    </item>
     <item>
       <title>December 24, 2026, 10:03 ET</title>
       <link>https://updates.jao.life/#2026-12-24-1003</link>
@@ -600,14 +607,6 @@
       <description>• Add a Frame link card for frame.jao.life, with the Frame favicon and the Android 8.0 Oreo badge.
 • List the frame repo in the README and bump the page cache to v25.
 • Add Frame's share card, favicon and app icons to the pictures page and README, and bump the media page cache to v13.</description>
-    </item>
-    <item>
-      <title>December 18, 2026, 13:25 ET</title>
-      <link>https://updates.jao.life/#2026-12-18-1325</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-18-1325</guid>
-      <pubDate>Fri, 18 Dec 2026 13:25:00 -0500</pubDate>
-      <description>• Refresh the jao.life phone pictures, media page pictures and manifest screenshots for the new link-in-bio layout.
-• Note the new layout in the media README and bump the media page cache to v12.</description>
     </item>
   </channel>
 </rss>
