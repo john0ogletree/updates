@@ -5,7 +5,15 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:55:00 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:00:00 -0500</lastBuildDate>
+    <item>
+      <title>December 23, 2026, 20:00 ET</title>
+      <link>https://updates.jao.life/#2026-12-23-2000</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-23-2000</guid>
+      <pubDate>Wed, 23 Dec 2026 20:00:00 -0500</pubDate>
+      <description>• Add cover art for the Frasier review at media.jao.life/review/covers/frasier.jpg (1200 × 675), from a cast photo of the show. List it on media.jao.life and keep it in the media offline cache. Bump the media cache to media-page-v33 and update the media Updated date to December 23, 2026.
+• Show the cover on the Frasier review card and page on review.jao.life, and bump the review cache to review-page-v8.</description>
+    </item>
     <item>
       <title>December 23, 2026, 19:55 ET</title>
       <link>https://updates.jao.life/#2026-12-23-1955</link>
@@ -616,14 +624,6 @@
       <pubDate>Wed, 16 Dec 2026 13:50:00 -0500</pubDate>
       <description>• Add an hourly GitHub Actions workflow that points each submodule at the latest commit on its main branch.
 • Track main for each submodule and add update steps to the README.</description>
-    </item>
-    <item>
-      <title>December 16, 2026, 13:44 ET</title>
-      <link>https://updates.jao.life/#2026-12-16-1344</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-16-1344</guid>
-      <pubDate>Wed, 16 Dec 2026 13:44:00 -0500</pubDate>
-      <description>• Add the banner, check, css, data, media, privacy and resume repos as git submodules.
-• Describe the submodules and how to clone them in the README.</description>
     </item>
   </channel>
 </rss>
