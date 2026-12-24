@@ -4,6 +4,11 @@ Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-23
 
+### 21:15 ET
+
+- Add block `#2026-12-23-2115` for the Share this review button moved to the top of each review article on review.jao.life, with the review cache at `review-page-v10`.
+- Set the feed's `lastBuildDate` to this block and keep the newest 75 items. Bump the page cache to `updates-page-v8`.
+
 ### 20:40 ET
 
 - Add block `#2026-12-23-2040` for the Share this review button on review.jao.life, with the review cache at `review-page-v9`.
