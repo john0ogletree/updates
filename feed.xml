@@ -5,7 +5,14 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 09:05:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:29:00 -0500</lastBuildDate>
+    <item>
+      <title>December 24, 2026, 09:29 ET</title>
+      <link>https://updates.jao.life/#2026-12-24-0929</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0929</guid>
+      <pubDate>Thu, 24 Dec 2026 09:29:00 -0500</pubDate>
+      <description>• Give storyline.jao.life a new studio look: soft gradient backdrop, rounded cards, pill controls, restyled fields, platform icons, swatches and download buttons, and a preview that stays in view on wide screens. Update the shared .page-storyline styles and colour tokens in css.jao.life/kernel.css, the Storyline meta theme colours, and bump the Storyline cache to storyline-v2. Update the Storyline and css READMEs.</description>
+    </item>
     <item>
       <title>December 24, 2026, 09:05 ET</title>
       <link>https://updates.jao.life/#2026-12-24-0905</link>
@@ -604,14 +611,6 @@
 • Move the Android release badges beside the link titles and make the favicon tiles larger.
 • Update the manifest colours and desktop screenshot label for the new layout.
 • Bump the page cache to v24.</description>
-    </item>
-    <item>
-      <title>December 18, 2026, 13:05 ET</title>
-      <link>https://updates.jao.life/#2026-12-18-1305</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-18-1305</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:00 -0500</pubDate>
-      <description>• Add a favicon tile to the Resume lead card, with the same light and dark tile style as the link cards.
-• Bump the page cache to v23.</description>
     </item>
   </channel>
 </rss>
