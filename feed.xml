@@ -5,7 +5,14 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:29:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:42:00 -0500</lastBuildDate>
+    <item>
+      <title>December 24, 2026, 00:42 ET</title>
+      <link>https://updates.jao.life/#2026-12-24-0042</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0042</guid>
+      <pubDate>Thu, 24 Dec 2026 00:42:00 -0500</pubDate>
+      <description>• Fix the share, copy and image links on the review pages of review.jao.life, so each link has one slash, as in https://review.jao.life/r/frasier-1993-2004/. Bump the review cache to review-page-v17.</description>
+    </item>
     <item>
       <title>December 24, 2026, 00:29 ET</title>
       <link>https://updates.jao.life/#2026-12-24-0029</link>
@@ -609,14 +616,6 @@
       <description>• Add the Midnight card for midnight.jao.life with the Android 7.0 Nougat badge.
 • List the midnight repo in the README.
 • Bump the page cache to v14.</description>
-    </item>
-    <item>
-      <title>December 17, 2026, 17:28 ET</title>
-      <link>https://updates.jao.life/#2026-12-17-1728</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-17-1728</guid>
-      <pubDate>Thu, 17 Dec 2026 17:28:00 -0500</pubDate>
-      <description>• Remove the Scam Checker card and the scam repo entry for now.
-• Bump the page cache to v13.</description>
     </item>
   </channel>
 </rss>
