@@ -5,7 +5,15 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 21:15:00 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:20:00 -0500</lastBuildDate>
+    <item>
+      <title>December 23, 2026, 21:20 ET</title>
+      <link>https://updates.jao.life/#2026-12-23-2120</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-23-2120</guid>
+      <pubDate>Wed, 23 Dec 2026 21:20:00 -0500</pubDate>
+      <description>• Put the review title and the Share this review button in one row at the top of each review article on review.jao.life.
+• Add .review-article-title-row in css.jao.life/kernel.css and bump the review cache to review-page-v11.</description>
+    </item>
     <item>
       <title>December 23, 2026, 21:15 ET</title>
       <link>https://updates.jao.life/#2026-12-23-2115</link>
@@ -613,16 +621,6 @@
       <guid isPermaLink="true">https://updates.jao.life/#2026-12-17-1313</guid>
       <pubDate>Thu, 17 Dec 2026 13:13:00 -0500</pubDate>
       <description>• Remove the .gitignore files from the root repo and Tip.</description>
-    </item>
-    <item>
-      <title>December 16, 2026, 14:19 ET</title>
-      <link>https://updates.jao.life/#2026-12-16-1419</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-16-1419</guid>
-      <pubDate>Wed, 16 Dec 2026 14:19:00 -0500</pubDate>
-      <description>• Add the Tip repo as a git submodule, so the root links to all eight child repos.
-• Add peer submodules to the site repos: check points to privacy; privacy points to check and resume; resume points to privacy and media; and media points to resume.
-• Add the root pointer workflow to Tip and rotate the deploy key used by all child repos.
-• Update the README for the new submodules and repo count.</description>
     </item>
   </channel>
 </rss>
