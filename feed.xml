@@ -5,7 +5,14 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 16:45:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:05:00 -0500</lastBuildDate>
+    <item>
+      <title>December 24, 2026, 18:05 ET</title>
+      <link>https://updates.jao.life/#2026-12-24-1805</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1805</guid>
+      <pubDate>Thu, 24 Dec 2026 18:05:00 -0500</pubDate>
+      <description>• Make the storyline.jao.life preview panel on wide screens only as wide as the stage and its padding, centered in its column, so it no longer leaves empty dark space around the stage. Update the shared .page-storyline styles in css.jao.life/kernel.css, load the shared stylesheet as kernel.css?v=6 and bump the Storyline cache to storyline-v7. Update the Storyline and css READMEs.</description>
+    </item>
     <item>
       <title>December 24, 2026, 16:45 ET</title>
       <link>https://updates.jao.life/#2026-12-24-1645</link>
@@ -596,14 +603,6 @@
       <pubDate>Fri, 18 Dec 2026 23:14:00 -0500</pubDate>
       <description>• Add platform icons to the Frame footer: Instagram, TikTok, X, Threads, Facebook, Bluesky, GitHub and Twitch, or none. The icon draws on the canvas before the footer text, or alone.
 • Put the Frame platform icon button styles in css.jao.life/kernel.css under .page-frame, note them in the css README and changelog, and bump the Frame page cache to frame-v3.</description>
-    </item>
-    <item>
-      <title>December 18, 2026, 17:01 ET</title>
-      <link>https://updates.jao.life/#2026-12-18-1701</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-18-1701</guid>
-      <pubDate>Fri, 18 Dec 2026 17:01:00 -0500</pubDate>
-      <description>• Move the Frame page styles into css.jao.life/kernel.css under .page-frame, and load them from there instead of a local stylesheet.
-• Note the Frame styles in the css README and changelog, and bump the Frame page cache to frame-v2.</description>
     </item>
   </channel>
 </rss>
