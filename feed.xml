@@ -5,7 +5,16 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 22:25:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:29:00 -0500</lastBuildDate>
+    <item>
+      <title>December 24, 2026, 00:29 ET</title>
+      <link>https://updates.jao.life/#2026-12-24-0029</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0029</guid>
+      <pubDate>Thu, 24 Dec 2026 00:29:00 -0500</pubDate>
+      <description>• Add a static page for each review on review.jao.life at r/frasier-1993-2004/ and r/avengers-doomsday-2026/. Each page has the review title, summary, cover picture and Review data in its HTML, so a shared review link shows the review card. Links and share buttons now use these pages, and review.html?slug= still works. Bump the review cache to review-page-v16.
+• Add sitemap.xml and robots.txt to review.jao.life. Give each review feed item a link to its page and a pubDate. Show part scores with one decimal place, so 1.0 reads "1.0 / 5".
+• Update the Updated date on review.jao.life to December 24, 2026.</description>
+    </item>
     <item>
       <title>December 23, 2026, 22:25 ET</title>
       <link>https://updates.jao.life/#2026-12-23-2225</link>
@@ -608,15 +617,6 @@
       <pubDate>Thu, 17 Dec 2026 17:28:00 -0500</pubDate>
       <description>• Remove the Scam Checker card and the scam repo entry for now.
 • Bump the page cache to v13.</description>
-    </item>
-    <item>
-      <title>December 17, 2026, 14:55 ET</title>
-      <link>https://updates.jao.life/#2026-12-17-1455</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-17-1455</guid>
-      <pubDate>Thu, 17 Dec 2026 14:55:00 -0500</pubDate>
-      <description>• Add the Scam Checker card for scam.jao.life with the Android 7.0 Nougat badge.
-• List the scam repo in the README.
-• Bump the page cache to v12.</description>
     </item>
   </channel>
 </rss>

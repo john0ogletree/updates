@@ -2,6 +2,13 @@
 
 Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2026-12-24
+
+### 00:29 ET
+
+- Add block `#2026-12-24-0029` for the review link preview pages, the sitemap and robots.txt, the feed dates and the score format on review.jao.life, with the review cache at `review-page-v16`.
+- Set the feed's `lastBuildDate` to this block and keep the newest 75 items. Bump the page cache to `updates-page-v14`.
+
 ## 2026-12-23
 
 ### 22:25 ET
