@@ -4,6 +4,11 @@ Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-23
 
+### 22:25 ET
+
+- Add block `#2026-12-23-2225` for the part scores on the Frasier and Avengers: Doomsday reviews on review.jao.life, with the review cache at `review-page-v15`.
+- Set the feed's `lastBuildDate` to this block and keep the newest 75 items. Bump the page cache to `updates-page-v13`.
+
 ### 21:45 ET
 
 - Add block `#2026-12-23-2145` for the Best of heading fix on review.jao.life, with the review cache at `review-page-v14`.

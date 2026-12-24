@@ -5,7 +5,14 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 21:45:00 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:25:00 -0500</lastBuildDate>
+    <item>
+      <title>December 23, 2026, 22:25 ET</title>
+      <link>https://updates.jao.life/#2026-12-23-2225</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-23-2225</guid>
+      <pubDate>Wed, 23 Dec 2026 22:25:00 -0500</pubDate>
+      <description>• Add part scores to the Frasier and Avengers: Doomsday reviews on review.jao.life, so the Score by part table shows on both review pages. Bump the review cache to review-page-v15.</description>
+    </item>
     <item>
       <title>December 23, 2026, 21:45 ET</title>
       <link>https://updates.jao.life/#2026-12-23-2145</link>
@@ -610,15 +617,6 @@
       <description>• Add the Scam Checker card for scam.jao.life with the Android 7.0 Nougat badge.
 • List the scam repo in the README.
 • Bump the page cache to v12.</description>
-    </item>
-    <item>
-      <title>December 17, 2026, 14:38 ET</title>
-      <link>https://updates.jao.life/#2026-12-17-1438</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-17-1438</guid>
-      <pubDate>Thu, 17 Dec 2026 14:38:00 -0500</pubDate>
-      <description>• Load the tab icon from media.jao.life/jao/favicon.svg instead of an inline data URL.
-• Allow media.jao.life in the content security policy for images.
-• Bump the page cache to v11.</description>
     </item>
   </channel>
 </rss>
