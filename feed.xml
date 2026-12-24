@@ -5,7 +5,14 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 11:03:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:45:00 -0500</lastBuildDate>
+    <item>
+      <title>December 24, 2026, 16:45 ET</title>
+      <link>https://updates.jao.life/#2026-12-24-1645</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1645</guid>
+      <pubDate>Thu, 24 Dec 2026 16:45:00 -0500</pubDate>
+      <description>• Make the storyline.jao.life layout more compact: a smaller masthead and title, studio bar, starter cards, editor, preview, downloads and shelf, with tighter gaps and padding. Update the shared .page-storyline styles in css.jao.life/kernel.css, load the shared stylesheet as kernel.css?v=5 and bump the Storyline cache to storyline-v6. Update the Storyline and css READMEs.</description>
+    </item>
     <item>
       <title>December 24, 2026, 11:03 ET</title>
       <link>https://updates.jao.life/#2026-12-24-1103</link>
@@ -597,14 +604,6 @@
       <pubDate>Fri, 18 Dec 2026 17:01:00 -0500</pubDate>
       <description>• Move the Frame page styles into css.jao.life/kernel.css under .page-frame, and load them from there instead of a local stylesheet.
 • Note the Frame styles in the css README and changelog, and bump the Frame page cache to frame-v2.</description>
-    </item>
-    <item>
-      <title>December 18, 2026, 16:50 ET</title>
-      <link>https://updates.jao.life/#2026-12-18-1650</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-18-1650</guid>
-      <pubDate>Fri, 18 Dec 2026 16:50:00 -0500</pubDate>
-      <description>• Refresh the frame.jao.life install screenshots from the live page on a phone and a desktop.
-• Note what the Frame screenshots show in the media README and bump the media page cache to v14.</description>
     </item>
   </channel>
 </rss>
