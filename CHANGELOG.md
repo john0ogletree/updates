@@ -4,6 +4,11 @@ Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-24
 
+### 00:48 ET
+
+- Add block `#2026-12-24-0048` for the removal of the optional date field on review.jao.life, with the review cache at `review-page-v18`.
+- Set the feed's `lastBuildDate` to this block and keep the newest 75 items. Bump the page cache to `updates-page-v16`.
+
 ### 00:42 ET
 
 - Add block `#2026-12-24-0042` for the one-slash review link fix on review.jao.life, with the review cache at `review-page-v17`.

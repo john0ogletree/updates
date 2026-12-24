@@ -5,7 +5,14 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:42:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:48:00 -0500</lastBuildDate>
+    <item>
+      <title>December 24, 2026, 00:48 ET</title>
+      <link>https://updates.jao.life/#2026-12-24-0048</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0048</guid>
+      <pubDate>Thu, 24 Dec 2026 00:48:00 -0500</pubDate>
+      <description>• Remove the optional date field from review.jao.life: no date on cards or review pages, no month headings, no reviews-by-year line, no datePublished in the Review data and no date sorting. The default sort is now Title A–Z, then Highest rated and Lowest rated. Bump the review cache to review-page-v18.</description>
+    </item>
     <item>
       <title>December 24, 2026, 00:42 ET</title>
       <link>https://updates.jao.life/#2026-12-24-0042</link>
@@ -607,15 +614,6 @@
       <description>• Add a web manifest and app icons, so the page can be added to a phone home screen and open full screen.
 • Allow the manifest in the content security policy.
 • Bump the page cache to v15.</description>
-    </item>
-    <item>
-      <title>December 17, 2026, 17:53 ET</title>
-      <link>https://updates.jao.life/#2026-12-17-1753</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-17-1753</guid>
-      <pubDate>Thu, 17 Dec 2026 17:53:00 -0500</pubDate>
-      <description>• Add the Midnight card for midnight.jao.life with the Android 7.0 Nougat badge.
-• List the midnight repo in the README.
-• Bump the page cache to v14.</description>
     </item>
   </channel>
 </rss>
