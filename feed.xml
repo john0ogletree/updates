@@ -5,7 +5,18 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:56:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:05:00 -0500</lastBuildDate>
+    <item>
+      <title>December 24, 2026, 09:05 ET</title>
+      <link>https://updates.jao.life/#2026-12-24-0905</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0905</guid>
+      <pubDate>Thu, 24 Dec 2026 09:05:00 -0500</pubDate>
+      <description>• Rename the Frame tool to Storyline at storyline.jao.life and the repo john0ogletree/frame to john0ogletree/storyline. Update its title, text, file name (storyline.js), local storage keys, cache name (storyline-v1) and README. The old frame.jao.life links stop working.
+• Update the Storyline card on jao.life with the new link and favicon, update sitemap.xml, and bump the page cache to jao-page-v39. Update the README.
+• Move the icons, share card and screenshots from media.jao.life/frame/ to media.jao.life/storyline/ in the media repo, update its index and README, and bump its cache to media-page-v34.
+• Rename the shared stylesheet hooks in css.jao.life/kernel.css from .page-frame to .page-storyline and .motion-off-frame to .motion-off-storyline, and update the css README.
+• Change the updates repo sync source from frame to storyline and update its README.</description>
+    </item>
     <item>
       <title>December 24, 2026, 08:56 ET</title>
       <link>https://updates.jao.life/#2026-12-24-0856</link>
@@ -601,14 +612,6 @@
       <pubDate>Fri, 18 Dec 2026 13:05:00 -0500</pubDate>
       <description>• Add a favicon tile to the Resume lead card, with the same light and dark tile style as the link cards.
 • Bump the page cache to v23.</description>
-    </item>
-    <item>
-      <title>December 18, 2026, 12:58 ET</title>
-      <link>https://updates.jao.life/#2026-12-18-1258</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-18-1258</guid>
-      <pubDate>Fri, 18 Dec 2026 12:58:00 -0500</pubDate>
-      <description>• Show local favicon tiles on the remaining link cards: GoFundMe, Chuffed, GitHub, Bluesky, Facebook, Instagram, Threads, TikTok, X and Twitch.
-• Bump the page cache to v22.</description>
     </item>
   </channel>
 </rss>
