@@ -5,7 +5,14 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 21:40:00 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:45:00 -0500</lastBuildDate>
+    <item>
+      <title>December 23, 2026, 21:45 ET</title>
+      <link>https://updates.jao.life/#2026-12-23-2145</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-23-2145</guid>
+      <pubDate>Wed, 23 Dec 2026 21:45:00 -0500</pubDate>
+      <description>• Fix the kind headings on the Best of page on review.jao.life and bump the review cache to review-page-v14.</description>
+    </item>
     <item>
       <title>December 23, 2026, 21:40 ET</title>
       <link>https://updates.jao.life/#2026-12-23-2140</link>
@@ -612,15 +619,6 @@
       <description>• Load the tab icon from media.jao.life/jao/favicon.svg instead of an inline data URL.
 • Allow media.jao.life in the content security policy for images.
 • Bump the page cache to v11.</description>
-    </item>
-    <item>
-      <title>December 17, 2026, 14:15 ET</title>
-      <link>https://updates.jao.life/#2026-12-17-1415</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-17-1415</guid>
-      <pubDate>Thu, 17 Dec 2026 14:15:00 -0500</pubDate>
-      <description>• Remove the data repo and its shared script. Restore the local Privacy policy footer link.
-• Remove data.jao.life from the content security policy and stop caching the shared data files.
-• Bump the page cache to v10 so open tabs reload without the shared footer.</description>
     </item>
   </channel>
 </rss>

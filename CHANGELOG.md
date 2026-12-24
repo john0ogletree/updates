@@ -4,6 +4,11 @@ Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-23
 
+### 21:45 ET
+
+- Add block `#2026-12-23-2145` for the Best of heading fix on review.jao.life, with the review cache at `review-page-v14`.
+- Set the feed's `lastBuildDate` to this block and keep the newest 75 items. Bump the page cache to `updates-page-v12`.
+
 ### 21:40 ET
 
 - Add block `#2026-12-23-2140` for the new review.jao.life features, with the review cache at `review-page-v13` and the new styles in `css.jao.life/kernel.css`.
