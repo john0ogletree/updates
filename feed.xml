@@ -5,7 +5,14 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:32:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:42:00 -0500</lastBuildDate>
+    <item>
+      <title>December 24, 2026, 05:42 ET</title>
+      <link>https://updates.jao.life/#2026-12-24-0542</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0542</guid>
+      <pubDate>Thu, 24 Dec 2026 05:42:00 -0500</pubDate>
+      <description>• Remove every submodule link from jao.life: delete the thirteen repos/ entries, the .gitmodules file and the workflow at .github/workflows/update-submodules.yml. The thirteen child repos stay as separate repos, with no pointer in this repo. Update the README for the separate repos.</description>
+    </item>
     <item>
       <title>December 24, 2026, 05:32 ET</title>
       <link>https://updates.jao.life/#2026-12-24-0532</link>
@@ -603,14 +610,6 @@
       <pubDate>Fri, 18 Dec 2026 02:11:00 -0500</pubDate>
       <description>• Remove the Substack card for now.
 • Bump the page cache to v20.</description>
-    </item>
-    <item>
-      <title>December 17, 2026, 20:55 ET</title>
-      <link>https://updates.jao.life/#2026-12-17-2055</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-17-2055</guid>
-      <pubDate>Thu, 17 Dec 2026 20:55:00 -0500</pubDate>
-      <description>• Add a small ICO favicon fallback for old browsers, bookmarks and crawlers.
-• Bump the page cache to v18.</description>
     </item>
   </channel>
 </rss>

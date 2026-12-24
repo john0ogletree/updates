@@ -4,6 +4,11 @@ Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-24
 
+### 05:43 ET
+
+- Add block `#2026-12-24-0542` for the removal of every submodule link from `jao.life`.
+- Add the matching feed item, set `lastBuildDate` to 05:42 ET and drop the oldest item to keep 75 items. Bump the page cache to `updates-page-v19`, and update the README.
+
 ### 05:38 ET
 
 - Add blocks `#2026-12-24-0506`, `#2026-12-24-0458`, `#2026-12-24-0410`, `#2026-12-24-0355` and `#2026-12-24-0350` for the Link-in-bio submodule and pointer workflow entries from 03:50 through 05:06 ET, which were missing from the page and the feed.
