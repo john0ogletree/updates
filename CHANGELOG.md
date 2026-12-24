@@ -4,6 +4,11 @@ Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-24
 
+### 05:32 ET
+
+- Add block `#2026-12-24-0532` for the Picture control on frame.jao.life, with the frame cache at `frame-v27` and the Updated date at December 24, 2026.
+- Set the feed's `lastBuildDate` to this block, add the new item and drop the oldest item to keep 75 items. Bump the page cache to `updates-page-v17`, and update the README.
+
 ### 00:48 ET
 
 - Add block `#2026-12-24-0048` for the removal of the optional date field on review.jao.life, with the review cache at `review-page-v18`.

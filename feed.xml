@@ -5,7 +5,14 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:48:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:32:00 -0500</lastBuildDate>
+    <item>
+      <title>December 24, 2026, 05:32 ET</title>
+      <link>https://updates.jao.life/#2026-12-24-0532</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0532</guid>
+      <pubDate>Thu, 24 Dec 2026 05:32:00 -0500</pubDate>
+      <description>• Add a Picture control to frame.jao.life: add an image with your post, up to 20 MB. The picture shows whole in a rounded box above the words inside the 4:5 safe zone, and the words shrink to fit below it. The picture stays on the device and is not saved in the draft, My look or the shelf. Update the Updated date on frame.jao.life to December 24, 2026 and bump its page cache to frame-v27.</description>
+    </item>
     <item>
       <title>December 24, 2026, 00:48 ET</title>
       <link>https://updates.jao.life/#2026-12-24-0048</link>
@@ -605,15 +612,6 @@
       <guid isPermaLink="true">https://updates.jao.life/#2026-12-17-1842</guid>
       <pubDate>Thu, 17 Dec 2026 18:42:00 -0500</pubDate>
       <description>• Add phone and desktop screenshots to the web manifest, so the install prompt shows a preview of the page.</description>
-    </item>
-    <item>
-      <title>December 17, 2026, 18:34 ET</title>
-      <link>https://updates.jao.life/#2026-12-17-1834</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-17-1834</guid>
-      <pubDate>Thu, 17 Dec 2026 18:34:00 -0500</pubDate>
-      <description>• Add a web manifest and app icons, so the page can be added to a phone home screen and open full screen.
-• Allow the manifest in the content security policy.
-• Bump the page cache to v15.</description>
     </item>
   </channel>
 </rss>
