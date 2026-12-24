@@ -43,6 +43,13 @@
 
   <section class="updates-entry" aria-labelledby="d-2026-12-24">
     <h2 id="d-2026-12-24">December 24, 2026</h2>
+    <div class="updates-block" id="2026-12-24-0856">
+      <h3>08:56 ET</h3>
+      <ul>
+      <li>Add a changelog check to <code>.github/workflows/signal-updates.yml</code> in this repo and in the ten child repos with a changelog: banner, calc, check, css, frame, midnight, privacy, resume, review and video. The workflow now runs on every push to <code>main</code>. If a push changes a site file (any file except <code>.github/</code>, <code>README.md</code> and <code>CHANGELOG.md</code>), the check fails unless <code>CHANGELOG.md</code> also gets a new <code>### HH:MM ET</code> block. It sends the dispatch only when <code>CHANGELOG.md</code> changed. On a first push or a force push, it prints a warning and skips the check.</li>
+      <li>Update the template in <code>templates/signal-updates.yml</code> in the <code>updates</code> repo and update the README.</li>
+      </ul>
+    </div>
     <div class="updates-block" id="2026-12-24-0646">
       <h3>06:46 ET</h3>
       <ul>
