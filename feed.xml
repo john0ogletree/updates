@@ -5,7 +5,15 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 20:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:40:00 -0500</lastBuildDate>
+    <item>
+      <title>December 23, 2026, 20:40 ET</title>
+      <link>https://updates.jao.life/#2026-12-23-2040</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-23-2040</guid>
+      <pubDate>Wed, 23 Dec 2026 20:40:00 -0500</pubDate>
+      <description>• Add a Share this review button at the end of each review article on review.jao.life. It shares the review link and title, with a copy fallback.
+• Add .review-article-share styles under .page-review in css.jao.life/kernel.css and bump the review cache to review-page-v9.</description>
+    </item>
     <item>
       <title>December 23, 2026, 20:00 ET</title>
       <link>https://updates.jao.life/#2026-12-23-2000</link>
@@ -616,14 +624,6 @@
       <description>• Move a submodule pointer as soon as its repo changes, using a workflow in that repo and a deploy key.
 • Keep the root workflow for manual runs instead of the hourly check.
 • Describe the automatic update in the README.</description>
-    </item>
-    <item>
-      <title>December 16, 2026, 13:50 ET</title>
-      <link>https://updates.jao.life/#2026-12-16-1350</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-16-1350</guid>
-      <pubDate>Wed, 16 Dec 2026 13:50:00 -0500</pubDate>
-      <description>• Add an hourly GitHub Actions workflow that points each submodule at the latest commit on its main branch.
-• Track main for each submodule and add update steps to the README.</description>
     </item>
   </channel>
 </rss>
