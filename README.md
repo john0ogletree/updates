@@ -12,7 +12,7 @@ The page lists every day and time block from the source repo `CHANGELOG.md` file
 
 `scripts/build_updates.py` builds the page blocks, the feed, the footer Updated date and the cache name from the source changelogs. It keeps the blocks that are already on the page, adds only new time blocks, and leaves alone the old source blocks listed in `scripts/legacy-blocks.json`. When two source repos have a block with the same time id, the first repo in this list wins:
 
-`Link-in-bio`, `frame`, `css`, `review`, `calc`, `check`, `midnight`, `privacy`, `resume`, `banner`, `video`.
+`Link-in-bio`, `storyline`, `css`, `review`, `calc`, `check`, `midnight`, `privacy`, `resume`, `banner`, `video`.
 
 The `updates` repo changelog is not a source for the page. Each source changelog must use the format `## YYYY-MM-DD`, then `### HH:MM ET`, then `- ` bullets. `media` and `Tip` have no changelog, so they are not sources.
 

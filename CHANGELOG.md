@@ -4,6 +4,10 @@ Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-24
 
+### 09:05 ET
+
+- Rename the `frame` source repo to `storyline` in `scripts/build_updates.py` and the README. The sync reads the Storyline changelog in the same place in the source order.
+
 ### 08:56 ET
 
 - Change the source repo workflow `.github/workflows/signal-updates.yml` in `templates/signal-updates.yml`: it now runs on every push to `main`. If a push changes a site file (any file except `.github/`, `README.md` and `CHANGELOG.md`), it fails unless `CHANGELOG.md` gets a new `### HH:MM ET` block. It sends the dispatch only when `CHANGELOG.md` changed. On a first push or a force push it prints a warning and skips the check.
