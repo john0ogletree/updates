@@ -14,6 +14,44 @@
       <description>• Add a Picture control to frame.jao.life: add an image with your post, up to 20 MB. The picture shows whole in a rounded box above the words inside the 4:5 safe zone, and the words shrink to fit below it. The picture stays on the device and is not saved in the draft, My look or the shelf. Update the Updated date on frame.jao.life to December 24, 2026 and bump its page cache to frame-v27.</description>
     </item>
     <item>
+      <title>December 24, 2026, 05:06 ET</title>
+      <link>https://updates.jao.life/#2026-12-24-0506</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0506</guid>
+      <pubDate>Thu, 24 Dec 2026 05:06:00 -0500</pubDate>
+      <description>• Move pointer updates to one workflow in this repo, .github/workflows/update-submodules.yml. It now runs every five minutes, and can still be started by hand. It uses only the built-in token of this repo.
+• Remove the workflow .github/workflows/update-root-submodule.yml from all thirteen child repos, remove the ROOT_DEPLOY_KEY secret from each child repo, and delete the deploy key "Submodule pointer updates" in this repo. The same private key is no longer saved in any child repo. Update the README.</description>
+    </item>
+    <item>
+      <title>December 24, 2026, 04:58 ET</title>
+      <link>https://updates.jao.life/#2026-12-24-0458</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0458</guid>
+      <pubDate>Thu, 24 Dec 2026 04:58:00 -0500</pubDate>
+      <description>• Make the child workflow at .github/workflows/update-root-submodule.yml fail when this repo has no repos/&lt;name&gt; submodule entry, so a wrong folder name cannot add a new pointer by mistake.
+• Add a daily run at 11:23 UTC (6:23 ET) to .github/workflows/update-submodules.yml. If a run fails, the workflow opens an issue titled "Submodule pointer update failed" with a link to the run log, or adds a comment to the open issue if there is one. Update the README for both workflows.</description>
+    </item>
+    <item>
+      <title>December 24, 2026, 04:10 ET</title>
+      <link>https://updates.jao.life/#2026-12-24-0410</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0410</guid>
+      <pubDate>Thu, 24 Dec 2026 04:10:00 -0500</pubDate>
+      <description>• Add a workflow at .github/workflows/update-root-submodule.yml to each of the thirteen child repos. When main changes in a child repo, it moves that repo's repos/ pointer in this repo right away. It uses the deploy key "Submodule pointer updates" in this repo; the private key is the ROOT_DEPLOY_KEY secret in each child repo.
+• Remove the 15-minute schedule from .github/workflows/update-submodules.yml, so it now runs only on a manual run. Update the README for both workflows.</description>
+    </item>
+    <item>
+      <title>December 24, 2026, 03:55 ET</title>
+      <link>https://updates.jao.life/#2026-12-24-0355</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0355</guid>
+      <pubDate>Thu, 24 Dec 2026 03:55:00 -0500</pubDate>
+      <description>• Add a GitHub Actions workflow at .github/workflows/update-submodules.yml that moves the thirteen repos/ submodule pointers to the latest commit on each child repo's main branch. It runs every 15 minutes and can be started by hand. Update the README for the workflow.</description>
+    </item>
+    <item>
+      <title>December 24, 2026, 03:50 ET</title>
+      <link>https://updates.jao.life/#2026-12-24-0350</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0350</guid>
+      <pubDate>Thu, 24 Dec 2026 03:50:00 -0500</pubDate>
+      <description>• Add the other thirteen repos as git submodules under repos/: banner, calc, check, css, frame, media, midnight, privacy, resume, review, Tip, updates and video. Update the README for the submodules and the clone and update steps.</description>
+    </item>
+    <item>
       <title>December 24, 2026, 00:48 ET</title>
       <link>https://updates.jao.life/#2026-12-24-0048</link>
       <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0048</guid>
@@ -573,45 +611,6 @@
       <pubDate>Thu, 17 Dec 2026 20:55:00 -0500</pubDate>
       <description>• Add a small ICO favicon fallback for old browsers, bookmarks and crawlers.
 • Bump the page cache to v18.</description>
-    </item>
-    <item>
-      <title>December 17, 2026, 20:04 ET</title>
-      <link>https://updates.jao.life/#2026-12-17-2004</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-17-2004</guid>
-      <pubDate>Thu, 17 Dec 2026 20:04:00 -0500</pubDate>
-      <description>• Match the home screen and Apple touch icons to the new black J mark favicon.</description>
-    </item>
-    <item>
-      <title>December 17, 2026, 19:29 ET</title>
-      <link>https://updates.jao.life/#2026-12-17-1929</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-17-1929</guid>
-      <pubDate>Thu, 17 Dec 2026 19:29:00 -0500</pubDate>
-      <description>• Set a 12px floor on the small text, so the badges, link notes and banner stay legible on phones.
-• Make the privacy link 48px tall, so it meets the tap target rule.</description>
-    </item>
-    <item>
-      <title>December 17, 2026, 19:18 ET</title>
-      <link>https://updates.jao.life/#2026-12-17-1918</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-17-1918</guid>
-      <pubDate>Thu, 17 Dec 2026 19:18:00 -0500</pubDate>
-      <description>• Remove the faded look from the Android version text in the link badges, so it meets the contrast rule in light mode.
-• Bump the page cache to v17.</description>
-    </item>
-    <item>
-      <title>December 17, 2026, 19:05 ET</title>
-      <link>https://updates.jao.life/#2026-12-17-1905</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-17-1905</guid>
-      <pubDate>Thu, 17 Dec 2026 19:05:00 -0500</pubDate>
-      <description>• The page now fills the screen at every width, and its text, spacing and padding scale with the screen.
-• Open the page offline from a link with extra text or the index.html path.
-• Bump the page cache to v16.</description>
-    </item>
-    <item>
-      <title>December 17, 2026, 18:42 ET</title>
-      <link>https://updates.jao.life/#2026-12-17-1842</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-17-1842</guid>
-      <pubDate>Thu, 17 Dec 2026 18:42:00 -0500</pubDate>
-      <description>• Add phone and desktop screenshots to the web manifest, so the install prompt shows a preview of the page.</description>
     </item>
   </channel>
 </rss>

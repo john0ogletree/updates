@@ -49,6 +49,39 @@
       <li>Add a Picture control to <code>frame.jao.life</code>: add an image with your post, up to 20 MB. The picture shows whole in a rounded box above the words inside the 4:5 safe zone, and the words shrink to fit below it. The picture stays on the device and is not saved in the draft, My look or the shelf. Update the Updated date on <code>frame.jao.life</code> to December 24, 2026 and bump its page cache to <code>frame-v27</code>.</li>
       </ul>
     </div>
+    <div class="updates-block" id="2026-12-24-0506">
+      <h3>05:06 ET</h3>
+      <ul>
+      <li>Move pointer updates to one workflow in this repo, <code>.github/workflows/update-submodules.yml</code>. It now runs every five minutes, and can still be started by hand. It uses only the built-in token of this repo.</li>
+      <li>Remove the workflow <code>.github/workflows/update-root-submodule.yml</code> from all thirteen child repos, remove the <code>ROOT_DEPLOY_KEY</code> secret from each child repo, and delete the deploy key "Submodule pointer updates" in this repo. The same private key is no longer saved in any child repo. Update the README.</li>
+      </ul>
+    </div>
+    <div class="updates-block" id="2026-12-24-0458">
+      <h3>04:58 ET</h3>
+      <ul>
+      <li>Make the child workflow at <code>.github/workflows/update-root-submodule.yml</code> fail when this repo has no <code>repos/&lt;name&gt;</code> submodule entry, so a wrong folder name cannot add a new pointer by mistake.</li>
+      <li>Add a daily run at 11:23 UTC (6:23 ET) to <code>.github/workflows/update-submodules.yml</code>. If a run fails, the workflow opens an issue titled "Submodule pointer update failed" with a link to the run log, or adds a comment to the open issue if there is one. Update the README for both workflows.</li>
+      </ul>
+    </div>
+    <div class="updates-block" id="2026-12-24-0410">
+      <h3>04:10 ET</h3>
+      <ul>
+      <li>Add a workflow at <code>.github/workflows/update-root-submodule.yml</code> to each of the thirteen child repos. When <code>main</code> changes in a child repo, it moves that repo's <code>repos/</code> pointer in this repo right away. It uses the deploy key "Submodule pointer updates" in this repo; the private key is the <code>ROOT_DEPLOY_KEY</code> secret in each child repo.</li>
+      <li>Remove the 15-minute schedule from <code>.github/workflows/update-submodules.yml</code>, so it now runs only on a manual run. Update the README for both workflows.</li>
+      </ul>
+    </div>
+    <div class="updates-block" id="2026-12-24-0355">
+      <h3>03:55 ET</h3>
+      <ul>
+      <li>Add a GitHub Actions workflow at <code>.github/workflows/update-submodules.yml</code> that moves the thirteen <code>repos/</code> submodule pointers to the latest commit on each child repo's <code>main</code> branch. It runs every 15 minutes and can be started by hand. Update the README for the workflow.</li>
+      </ul>
+    </div>
+    <div class="updates-block" id="2026-12-24-0350">
+      <h3>03:50 ET</h3>
+      <ul>
+      <li>Add the other thirteen repos as git submodules under <code>repos/</code>: <code>banner</code>, <code>calc</code>, <code>check</code>, <code>css</code>, <code>frame</code>, <code>media</code>, <code>midnight</code>, <code>privacy</code>, <code>resume</code>, <code>review</code>, <code>Tip</code>, <code>updates</code> and <code>video</code>. Update the README for the submodules and the clone and update steps.</li>
+      </ul>
+    </div>
     <div class="updates-block" id="2026-12-24-0048">
       <h3>00:48 ET</h3>
       <ul>

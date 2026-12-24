@@ -4,6 +4,11 @@ Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-24
 
+### 05:38 ET
+
+- Add blocks `#2026-12-24-0506`, `#2026-12-24-0458`, `#2026-12-24-0410`, `#2026-12-24-0355` and `#2026-12-24-0350` for the Link-in-bio submodule and pointer workflow entries from 03:50 through 05:06 ET, which were missing from the page and the feed.
+- Add the five matching feed items and drop the five oldest items to keep 75 items. The newest item and `lastBuildDate` stay at 05:32 ET. Bump the page cache to `updates-page-v18`, and update the README.
+
 ### 05:32 ET
 
 - Add block `#2026-12-24-0532` for the Picture control on frame.jao.life, with the frame cache at `frame-v27` and the Updated date at December 24, 2026.
