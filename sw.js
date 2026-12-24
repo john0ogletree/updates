@@ -4,7 +4,7 @@
 
 const CACHE = 'updates-page-v29';
 const CSS = 'https://css.jao.life/kernel.css';
-const SITE = 'https://css.jao.life/site.js';
+const SITE = 'https://js.jao.life/site.js?v=1';
 const FILES = ['./', './index.html', './feed.xml'];
 
 self.addEventListener('install', (event) => {

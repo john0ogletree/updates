@@ -24,7 +24,7 @@ Read a changelog locally with `python3 scripts/build_updates.py --local-root /pa
 
 ## Privacy and offline use
 
-The page sets no cookies, has no analytics and runs no trackers. The only saved value is the theme choice in this browser's local storage, under `jao-theme`. The footer has an About this site note, the updated date, links to `jao.life`, the RSS feed and the privacy policy, and the Auto, Light and Dark theme switch from the shared helper script at `css.jao.life/site.js`. A service worker keeps the page, the RSS feed, the shared stylesheet and the shared helper script for offline use in the cache `updates-page-v29`. The sync script bumps that name when the page or feed changes.
+The page sets no cookies, has no analytics and runs no trackers. The only saved value is the theme choice in this browser's local storage, under `jao-theme`. The footer has an About this site note, the updated date, links to `jao.life`, the RSS feed and the privacy policy, and the Auto, Light and Dark theme switch from the shared helper script at `js.jao.life/site.js?v=1`. A service worker keeps the page, the RSS feed, the shared stylesheet and the shared helper script for offline use in the cache `updates-page-v29`. The sync script bumps that name when the page or feed changes.
 
 The tab icon, app icons and share card are in the `media` repo, served at `media.jao.life`, at `jao/favicon.svg`, `jao/favicon.ico`, `jao/icon-192.png`, `jao/icon-512.png`, `jao/apple-touch-icon.png` and `jao/og.png`. The SVG tab icon follows the light or dark setting of the device; the app icons stay black on white.
 

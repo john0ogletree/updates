@@ -4,6 +4,10 @@ Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-24
 
+### 18:20 ET
+
+- Load the shared helper script from `js.jao.life` as `https://js.jao.life/site.js?v=1`, allow `https://js.jao.life` in the content security policy, bump the cache name and update the README.
+
 ### 09:05 ET
 
 - Rename the `frame` source repo to `storyline` in `scripts/build_updates.py` and the README. The sync reads the Storyline changelog in the same place in the source order.
