@@ -5,7 +5,14 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 18:05:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:20:00 -0500</lastBuildDate>
+    <item>
+      <title>December 24, 2026, 18:20 ET</title>
+      <link>https://updates.jao.life/#2026-12-24-1820</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1820</guid>
+      <pubDate>Thu, 24 Dec 2026 18:20:00 -0500</pubDate>
+      <description>• Move the shared helper script to js.jao.life and load it as https://js.jao.life/site.js?v=1. Allow https://js.jao.life in the content security policy, keep the same address in sw.js, bump the cache to jao-page-v40 and update the README.</description>
+    </item>
     <item>
       <title>December 24, 2026, 18:05 ET</title>
       <link>https://updates.jao.life/#2026-12-24-1805</link>
@@ -595,14 +602,6 @@
       <pubDate>Fri, 18 Dec 2026 23:16:00 -0500</pubDate>
       <description>• Refresh the frame.jao.life install screenshots from the live page. They now show the platform icon row and the Instagram icon before the footer handle.
 • Note what the Frame screenshots show in the media README and bump the media page cache to v15.</description>
-    </item>
-    <item>
-      <title>December 18, 2026, 23:14 ET</title>
-      <link>https://updates.jao.life/#2026-12-18-2314</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-18-2314</guid>
-      <pubDate>Fri, 18 Dec 2026 23:14:00 -0500</pubDate>
-      <description>• Add platform icons to the Frame footer: Instagram, TikTok, X, Threads, Facebook, Bluesky, GitHub and Twitch, or none. The icon draws on the canvas before the footer text, or alone.
-• Put the Frame platform icon button styles in css.jao.life/kernel.css under .page-frame, note them in the css README and changelog, and bump the Frame page cache to frame-v3.</description>
     </item>
   </channel>
 </rss>
