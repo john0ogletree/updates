@@ -4,6 +4,11 @@ Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-24
 
+### 06:03 ET
+
+- Add blocks `#2026-12-24-0552` and `#2026-12-24-0547` for the 500-character limit and the adaptive picture sizing on `frame.jao.life`.
+- Add the two matching feed items, set `lastBuildDate` to 05:52 ET and drop the two oldest items to keep 75 items. Bump the page cache to `updates-page-v20`, and update the README.
+
 ### 05:43 ET
 
 - Add block `#2026-12-24-0542` for the removal of every submodule link from `jao.life`.

@@ -5,7 +5,21 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:42:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:52:00 -0500</lastBuildDate>
+    <item>
+      <title>December 24, 2026, 05:52 ET</title>
+      <link>https://updates.jao.life/#2026-12-24-0552</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0552</guid>
+      <pubDate>Thu, 24 Dec 2026 05:52:00 -0500</pubDate>
+      <description>• Set a limit of 500 characters on the update text on frame.jao.life. The field stops at 500 characters, pasted text and opened shelf posts are cut at 500, and the counter reads x / 500. Bump the frame page cache to frame-v29.</description>
+    </item>
+    <item>
+      <title>December 24, 2026, 05:47 ET</title>
+      <link>https://updates.jao.life/#2026-12-24-0547</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0547</guid>
+      <pubDate>Thu, 24 Dec 2026 05:47:00 -0500</pubDate>
+      <description>• Make the picture box on frame.jao.life shrink first when the words are long, so the words keep a minimum size of 34 px on the canvas. The box takes up to 58% of the safe zone height for short words and shrinks to 22% for long words. If the words still do not fit, they shrink more and the editor shows its small-text note. Bump the frame page cache to frame-v28.</description>
+    </item>
     <item>
       <title>December 24, 2026, 05:42 ET</title>
       <link>https://updates.jao.life/#2026-12-24-0542</link>
@@ -594,22 +608,6 @@
       <guid isPermaLink="true">https://updates.jao.life/#2026-12-18-1149</guid>
       <pubDate>Fri, 18 Dec 2026 11:49:00 -0500</pubDate>
       <description>• Switch the SVG tab icon to a dark tile with white art in dark mode.</description>
-    </item>
-    <item>
-      <title>December 18, 2026, 03:16 ET</title>
-      <link>https://updates.jao.life/#2026-12-18-0316</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-18-0316</guid>
-      <pubDate>Fri, 18 Dec 2026 03:16:00 -0500</pubDate>
-      <description>• Use the new John Ogletree branded favicon, ICO fallback and app icons.
-• Mark the 192 px app icon as maskable too.</description>
-    </item>
-    <item>
-      <title>December 18, 2026, 02:11 ET</title>
-      <link>https://updates.jao.life/#2026-12-18-0211</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-18-0211</guid>
-      <pubDate>Fri, 18 Dec 2026 02:11:00 -0500</pubDate>
-      <description>• Remove the Substack card for now.
-• Bump the page cache to v20.</description>
     </item>
   </channel>
 </rss>
