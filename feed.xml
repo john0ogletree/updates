@@ -5,7 +5,15 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 01:12:00 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:55:00 -0500</lastBuildDate>
+    <item>
+      <title>December 23, 2026, 19:55 ET</title>
+      <link>https://updates.jao.life/#2026-12-23-1955</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-23-1955</guid>
+      <pubDate>Wed, 23 Dec 2026 19:55:00 -0500</pubDate>
+      <description>• Add a TV review of Frasier (1993–2004), rated 4.8 / 5, with the summary "The Golden Standard of the Sophisticated Farce", section headings and bullet lists, to review.jao.life.
+• Update the Updated date on review.jao.life to December 23, 2026 and bump the review cache to review-page-v7.</description>
+    </item>
     <item>
       <title>December 22, 2026, 01:12 ET</title>
       <link>https://updates.jao.life/#2026-12-22-0112</link>
@@ -616,13 +624,6 @@
       <pubDate>Wed, 16 Dec 2026 13:44:00 -0500</pubDate>
       <description>• Add the banner, check, css, data, media, privacy and resume repos as git submodules.
 • Describe the submodules and how to clone them in the README.</description>
-    </item>
-    <item>
-      <title>December 16, 2026, 13:38 ET</title>
-      <link>https://updates.jao.life/#2026-12-16-1338</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-16-1338</guid>
-      <pubDate>Wed, 16 Dec 2026 13:38:00 -0500</pubDate>
-      <description>• Load the renamed shared stylesheet, kernel.css, and bump the page cache to v8 so open tabs reload with it.</description>
     </item>
   </channel>
 </rss>

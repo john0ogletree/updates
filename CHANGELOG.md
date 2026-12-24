@@ -2,6 +2,13 @@
 
 Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2026-12-23
+
+### 19:55 ET
+
+- Add block `#2026-12-23-1955` for the new Frasier review on review.jao.life, with the review cache at `review-page-v7`.
+- Set the feed's `lastBuildDate` to this block and keep the newest 75 items. Bump the page cache to `updates-page-v5`.
+
 ## 2026-12-22
 
 ### 01:12 ET
