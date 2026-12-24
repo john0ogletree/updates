@@ -5,7 +5,14 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 21:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:25:00 -0500</lastBuildDate>
+    <item>
+      <title>December 23, 2026, 21:25 ET</title>
+      <link>https://updates.jao.life/#2026-12-23-2125</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-23-2125</guid>
+      <pubDate>Wed, 23 Dec 2026 21:25:00 -0500</pubDate>
+      <description>• Add a Listen to review button in the review title row on review.jao.life, beside the Share this review button. It reads the review aloud with the browser's built-in speech voice, with no network request from the site, and hides on a browser with no speech. Bump the review cache to review-page-v12.</description>
+    </item>
     <item>
       <title>December 23, 2026, 21:20 ET</title>
       <link>https://updates.jao.life/#2026-12-23-2120</link>
@@ -614,13 +621,6 @@
       <pubDate>Thu, 17 Dec 2026 13:32:00 -0500</pubDate>
       <description>• Use the global footer from data.jao.life and remove the local footer link.
 • Bump the page cache to v9 so open tabs reload with the new footer.</description>
-    </item>
-    <item>
-      <title>December 17, 2026, 13:13 ET</title>
-      <link>https://updates.jao.life/#2026-12-17-1313</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-17-1313</guid>
-      <pubDate>Thu, 17 Dec 2026 13:13:00 -0500</pubDate>
-      <description>• Remove the .gitignore files from the root repo and Tip.</description>
     </item>
   </channel>
 </rss>
