@@ -5,7 +5,14 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 09:29:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 10:03:00 -0500</lastBuildDate>
+    <item>
+      <title>December 24, 2026, 10:03 ET</title>
+      <link>https://updates.jao.life/#2026-12-24-1003</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1003</guid>
+      <pubDate>Thu, 24 Dec 2026 10:03:00 -0500</pubDate>
+      <description>• Load the Storyline shared stylesheet as css.jao.life/kernel.css?v=2 and bump the Storyline cache to storyline-v3, so browsers show the new studio look at once instead of a cached copy. Update the Storyline README.</description>
+    </item>
     <item>
       <title>December 24, 2026, 09:29 ET</title>
       <link>https://updates.jao.life/#2026-12-24-0929</link>
@@ -601,16 +608,6 @@
       <pubDate>Fri, 18 Dec 2026 13:25:00 -0500</pubDate>
       <description>• Refresh the jao.life phone pictures, media page pictures and manifest screenshots for the new link-in-bio layout.
 • Note the new layout in the media README and bump the media page cache to v12.</description>
-    </item>
-    <item>
-      <title>December 18, 2026, 13:18 ET</title>
-      <link>https://updates.jao.life/#2026-12-18-1318</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-18-1318</guid>
-      <pubDate>Fri, 18 Dec 2026 13:18:00 -0500</pubDate>
-      <description>• Restructure the page as a single-column link-in-bio: a profile header with a round avatar, a featured Resume button, a pill-shaped search box and stacked link buttons.
-• Move the Android release badges beside the link titles and make the favicon tiles larger.
-• Update the manifest colours and desktop screenshot label for the new layout.
-• Bump the page cache to v24.</description>
     </item>
   </channel>
 </rss>
