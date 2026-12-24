@@ -1,0 +1,45 @@
+name: Sync updates from changelogs
+
+on:
+  repository_dispatch:
+    types: [changelog-updated]
+  push:
+    branches: [main]
+    paths:
+      - CHANGELOG.md
+      - scripts/**
+      - .github/workflows/sync-updates.yml
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-updates
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build the page, feed and cache from the repo changelogs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/build_updates.py --online --token "$GITHUB_TOKEN"
+
+      - name: Commit and push the built files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html feed.xml sw.js README.md
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "Sync the updates page and feed from repo changelogs"
+          git pull --rebase origin main
+          git push

@@ -43,6 +43,13 @@
 
   <section class="updates-entry" aria-labelledby="d-2026-12-24">
     <h2 id="d-2026-12-24">December 24, 2026</h2>
+    <div class="updates-block" id="2026-12-24-0646">
+      <h3>06:46 ET</h3>
+      <ul>
+      <li>Make <code>updates.jao.life</code> build itself from the repo changelogs. A workflow in the <code>updates</code> repo, <code>.github/workflows/sync-updates.yml</code>, reads each source <code>CHANGELOG.md</code> every 15 minutes and on a repository dispatch, adds new time blocks to the page, rebuilds <code>feed.xml</code> with the newest 75 blocks, updates the footer date and bumps the <code>updates-page-v21</code> cache when something changes.</li>
+      <li>Add <code>.github/workflows/signal-updates.yml</code> to this repo and to the ten child repos with a changelog: banner, calc, check, css, frame, midnight, privacy, resume, review and video. A change to <code>CHANGELOG.md</code> on <code>main</code> sends a repository dispatch named <code>changelog-updated</code> to the <code>updates</code> repo. The instant signal needs the <code>UPDATES_DISPATCH_TOKEN</code> secret in each repo; without it the workflow prints a warning and the 15-minute sync still runs. Update the README.</li>
+      </ul>
+    </div>
     <div class="updates-block" id="2026-12-24-0552">
       <h3>05:52 ET</h3>
       <ul>

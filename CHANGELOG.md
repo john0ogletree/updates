@@ -4,6 +4,13 @@ Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-24
 
+### 06:46 ET
+
+- Add `scripts/build_updates.py`: it builds the page blocks, `feed.xml`, the footer Updated date and the cache name from the source repo changelogs. It keeps existing page blocks, adds only new time blocks, and skips the old source blocks listed in `scripts/legacy-blocks.json`. `Link-in-bio` wins when two repos share a time id, and the `updates` repo changelog is not a source.
+- Add `.github/workflows/sync-updates.yml`: it runs on a repository dispatch named `changelog-updated`, on a push to `CHANGELOG.md`, the script or the workflow, every 15 minutes, and by hand. It commits and pushes the built files when they change.
+- Add `.github/workflows/signal-template.yml`, a copy of the signal workflow that the source repos carry. Each source repo sends a repository dispatch when its `CHANGELOG.md` changes on `main`, using the `UPDATES_DISPATCH_TOKEN` secret.
+- Update the README and bump the page cache to `updates-page-v21`.
+
 ### 06:03 ET
 
 - Add blocks `#2026-12-24-0552` and `#2026-12-24-0547` for the 500-character limit and the adaptive picture sizing on `frame.jao.life`.

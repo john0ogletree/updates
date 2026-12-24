@@ -5,7 +5,15 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:52:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:46:00 -0500</lastBuildDate>
+    <item>
+      <title>December 24, 2026, 06:46 ET</title>
+      <link>https://updates.jao.life/#2026-12-24-0646</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0646</guid>
+      <pubDate>Thu, 24 Dec 2026 06:46:00 -0500</pubDate>
+      <description>• Make updates.jao.life build itself from the repo changelogs. A workflow in the updates repo, .github/workflows/sync-updates.yml, reads each source CHANGELOG.md every 15 minutes and on a repository dispatch, adds new time blocks to the page, rebuilds feed.xml with the newest 75 blocks, updates the footer date and bumps the updates-page-v21 cache when something changes.
+• Add .github/workflows/signal-updates.yml to this repo and to the ten child repos with a changelog: banner, calc, check, css, frame, midnight, privacy, resume, review and video. A change to CHANGELOG.md on main sends a repository dispatch named changelog-updated to the updates repo. The instant signal needs the UPDATES_DISPATCH_TOKEN secret in each repo; without it the workflow prints a warning and the 15-minute sync still runs. Update the README.</description>
+    </item>
     <item>
       <title>December 24, 2026, 05:52 ET</title>
       <link>https://updates.jao.life/#2026-12-24-0552</link>
@@ -186,7 +194,7 @@
       <link>https://updates.jao.life/#2026-12-21-2358</link>
       <guid isPermaLink="true">https://updates.jao.life/#2026-12-21-2358</guid>
       <pubDate>Mon, 21 Dec 2026 23:58:00 -0500</pubDate>
-      <description>• Remove the &quot;How I review&quot; box from review.jao.life and delete the unused .page-review .review-note rules from css.jao.life/kernel.css.
+      <description>• Remove the "How I review" box from review.jao.life and delete the unused .page-review .review-note rules from css.jao.life/kernel.css.
 • Bump the review cache to review-page-v4 and update the review README and changelogs.</description>
     </item>
     <item>
@@ -203,7 +211,7 @@
       <link>https://updates.jao.life/#2026-12-21-2325</link>
       <guid isPermaLink="true">https://updates.jao.life/#2026-12-21-2325</guid>
       <pubDate>Mon, 21 Dec 2026 23:25:00 -0500</pubDate>
-      <description>• Add the first review to review.jao.life: the movie Avengers: Doomsday, rated 1.3 / 5, with the summary &quot;How to Dismantle a Legacy in Real Time&quot;, section headings, bullet lists and a spoiler note at the top.
+      <description>• Add the first review to review.jao.life: the movie Avengers: Doomsday, rated 1.3 / 5, with the summary "How to Dismantle a Legacy in Real Time", section headings, bullet lists and a spoiler note at the top.
 • Let review ratings have one decimal place, show the review summary under the title, and show section headings and bullet lists in the review body. Add .review-article-summary, heading and bullet list styles to css.jao.life/kernel.css.
 • Bump the review cache to review-page-v2 and update the review repo README, css README and changelogs.</description>
     </item>
@@ -265,7 +273,7 @@
       <link>https://updates.jao.life/#2026-12-20-1937</link>
       <guid isPermaLink="true">https://updates.jao.life/#2026-12-20-1937</guid>
       <pubDate>Sun, 20 Dec 2026 19:37:00 -0500</pubDate>
-      <description>• Restructure the tip dialog on tip.jao.life into a sheet: a fixed header with the accent mark, title, step subtitle, Light/Dark and Close; a scrolling body; and a sticky footer that keeps the live summary (&quot;Send $15 with PayPal&quot;) and the main button in view. The form step puts the amount presets and the custom field in one block with a large amount readout, and shows the payment methods as tiles with monogram marks beside the selected handle. Continue opens a handoff step (handle or BIP21 URI, Copy, Back and Open) in place of the old panel, and the theme and Close buttons stay in the header.
+      <description>• Restructure the tip dialog on tip.jao.life into a sheet: a fixed header with the accent mark, title, step subtitle, Light/Dark and Close; a scrolling body; and a sticky footer that keeps the live summary ("Send $15 with PayPal") and the main button in view. The form step puts the amount presets and the custom field in one block with a large amount readout, and shows the payment methods as tiles with monogram marks beside the selected handle. Continue opens a handoff step (handle or BIP21 URI, Copy, Back and Open) in place of the old panel, and the theme and Close buttons stay in the header.
 • Use the lime and deep green accent colours in the dialog, keep text at 12 px or larger and every control at 44 px or larger, and fit the dialog to 240 px wide phones and short screens without sideways scroll.
 • Bump the tip widget to version 4.0.0; add tests/modal.test.js for the amount, method, handoff and theme behaviour, and update the Tip README.</description>
     </item>
@@ -310,7 +318,7 @@
       <pubDate>Sun, 20 Dec 2026 10:40:00 -0500</pubDate>
       <description>• Redraw the remaining social link card icons in the media repo as the J ring around their mark: Bluesky, Instagram, Threads, TikTok, X and Twitch. GitHub and Facebook already use the J ring. Update the picture labels on the pictures page and the icon notes in the media README.
 • Make every favicon.ico in the media repo one 32 × 32 image made from the same art as its favicon.svg.
-• Make the gold wreath in the Frame icon a little bolder so it reads at small sizes, and redraw Frame&#x27;s icon, app icons and share card from it.
+• Make the gold wreath in the Frame icon a little bolder so it reads at small sizes, and redraw Frame's icon, app icons and share card from it.
 • Add a table of every icon and card file to the media README.
 • Bump the media page cache to media-page-v26.</description>
     </item>
@@ -368,14 +376,14 @@
       <link>https://updates.jao.life/#2026-12-19-2149</link>
       <guid isPermaLink="true">https://updates.jao.life/#2026-12-19-2149</guid>
       <pubDate>Sat, 19 Dec 2026 21:49:00 -0500</pubDate>
-      <description>• Go back to one global utility-first stylesheet. Remove the local page.css file and load all page styles as utility classes from css.jao.life/kernel.css. Remove the page&#x27;s own stylesheet from the content security policy and the service worker cache. Bump the page cache to jao-page-v27.</description>
+      <description>• Go back to one global utility-first stylesheet. Remove the local page.css file and load all page styles as utility classes from css.jao.life/kernel.css. Remove the page's own stylesheet from the content security policy and the service worker cache. Bump the page cache to jao-page-v27.</description>
     </item>
     <item>
       <title>December 19, 2026, 20:47 ET</title>
       <link>https://updates.jao.life/#2026-12-19-2047</link>
       <guid isPermaLink="true">https://updates.jao.life/#2026-12-19-2047</guid>
       <pubDate>Sat, 19 Dec 2026 20:47:00 -0500</pubDate>
-      <description>• Move the link-in-bio page styles into a local page.css file loaded after the shared kernel.css, so the shared stylesheet stays small for every site. Allow the page&#x27;s own styles in the content security policy. Bump the page cache to jao-page-v26.</description>
+      <description>• Move the link-in-bio page styles into a local page.css file loaded after the shared kernel.css, so the shared stylesheet stays small for every site. Allow the page's own styles in the content security policy. Bump the page cache to jao-page-v26.</description>
     </item>
     <item>
       <title>December 19, 2026, 20:15 ET</title>
@@ -419,7 +427,7 @@
       <guid isPermaLink="true">https://updates.jao.life/#2026-12-19-1800</guid>
       <pubDate>Sat, 19 Dec 2026 18:00:00 -0500</pubDate>
       <description>• Add the tip card and the deadline banner to Frame. The banner sits under the tip card, the tip dialog loads only when the card is tapped, and the page keeps clear space at the end for the dock. Bump the Frame page cache to frame-v13.
-• Clear the Frame banner&#x27;s saved hide choice on each visit in the Frame service worker, so the strip shows again.
+• Clear the Frame banner's saved hide choice on each visit in the Frame service worker, so the strip shows again.
 • Add the tip card colour aliases, the end space for the dock and the white banner text rules for Frame in css.jao.life/kernel.css, and note them in the css changelog.</description>
     </item>
     <item>
@@ -427,7 +435,7 @@
       <link>https://updates.jao.life/#2026-12-19-1302</link>
       <guid isPermaLink="true">https://updates.jao.life/#2026-12-19-1302</guid>
       <pubDate>Sat, 19 Dec 2026 13:02:00 -0500</pubDate>
-      <description>• Add a Share 9:16 PNG button to Frame. On phones that can share files, it opens the phone&#x27;s Share menu with the story image, so it is easy to save to Photos. On browsers that cannot share files, the Share button stays hidden and the Download buttons remain the fallback. Bump the Frame page cache to frame-v12.
+      <description>• Add a Share 9:16 PNG button to Frame. On phones that can share files, it opens the phone's Share menu with the story image, so it is easy to save to Photos. On browsers that cannot share files, the Share button stays hidden and the Download buttons remain the fallback. Bump the Frame page cache to frame-v12.
 • Add .page-frame .download[hidden] to css.jao.life/kernel.css so the Share button stays hidden there, and note it in the css changelog.</description>
     </item>
     <item>
@@ -558,7 +566,7 @@
       <pubDate>Fri, 18 Dec 2026 16:43:00 -0500</pubDate>
       <description>• Add a Frame link card for frame.jao.life, with the Frame favicon and the Android 8.0 Oreo badge.
 • List the frame repo in the README and bump the page cache to v25.
-• Add Frame&#x27;s share card, favicon and app icons to the pictures page and README, and bump the media page cache to v13.</description>
+• Add Frame's share card, favicon and app icons to the pictures page and README, and bump the media page cache to v13.</description>
     </item>
     <item>
       <title>December 18, 2026, 13:25 ET</title>
@@ -601,13 +609,6 @@
       <pubDate>Fri, 18 Dec 2026 12:19:00 -0500</pubDate>
       <description>• Show the site favicon on the Resume, Origin Checker, Calculator and Midnight cards.
 • Bump the page cache to v21.</description>
-    </item>
-    <item>
-      <title>December 18, 2026, 11:49 ET</title>
-      <link>https://updates.jao.life/#2026-12-18-1149</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-18-1149</guid>
-      <pubDate>Fri, 18 Dec 2026 11:49:00 -0500</pubDate>
-      <description>• Switch the SVG tab icon to a dark tile with white art in dark mode.</description>
     </item>
   </channel>
 </rss>
