@@ -9,9 +9,10 @@ The source changelogs use one format:
 
     - One change.
 
-The page keeps its existing blocks. A new block from a changelog is added when
-its time id is not on the page and not in legacy-blocks.json. The root repo
-(Link-in-bio) wins when two repos have a block with the same time id.
+The page keeps its existing blocks. When several source repos have a block with
+the same time id, their entries are merged into one block and an entry that is
+already in the block is not added twice. A new block from a changelog is added
+when its time id is not on the page and not in legacy-blocks.json.
 """
 
 import argparse
@@ -26,7 +27,7 @@ import urllib.request
 OWNER = "john0ogletree"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-# Order matters: the first repo with a new time id wins.
+# Source order sets the order of the entries inside a shared time block.
 SOURCES = [
     "Link-in-bio",
     "storyline",
@@ -314,17 +315,27 @@ def main():
             continue
         parsed = parse_changelog(text)
         for block_id in sorted(parsed):
-            if block_id in blocks or block_id in legacy:
+            if block_id in legacy:
                 continue
             source = parsed[block_id]
-            blocks[block_id] = {
-                "id": source["id"],
-                "date": source["date"],
-                "time": source["time"],
-                "items": [markdown_to_html(item) for item in source["items"]],
-                "feed_items": list(source["items"]),
-            }
-            added.append((block_id, repo))
+            if block_id not in blocks:
+                blocks[block_id] = {
+                    "id": source["id"],
+                    "date": source["date"],
+                    "time": source["time"],
+                    "items": [],
+                    "feed_items": [],
+                }
+            block = blocks[block_id]
+            seen = {plain_to_feed(item).strip() for item in block["feed_items"]}
+            for item in source["items"]:
+                key = plain_to_feed(item).strip()
+                if key in seen:
+                    continue
+                block["items"].append(markdown_to_html(item))
+                block["feed_items"].append(item)
+                seen.add(key)
+                added.append((block_id, repo))
 
     all_blocks = sorted(blocks.values(), key=lambda b: b["id"], reverse=True)
     entries = render_page_entries(all_blocks)

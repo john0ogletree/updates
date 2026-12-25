@@ -4,6 +4,10 @@ Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-24
 
+### 21:00 ET
+
+- Merge the entries from every source repo that shares a time id into one block on the updates page and in `feed.xml`, instead of keeping only the first repo's entry. An entry that matches one already in the block is not added twice. Update the script docstring, source list comment and README.
+
 ### 18:20 ET
 
 - Load the shared helper script from `js.jao.life` as `https://js.jao.life/site.js?v=1`, allow `https://js.jao.life` in the content security policy, bump the cache name and update the README.
