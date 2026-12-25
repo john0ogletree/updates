@@ -5,7 +5,15 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 20:56:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 23:55:00 -0500</lastBuildDate>
+    <item>
+      <title>December 24, 2026, 23:55 ET</title>
+      <link>https://updates.jao.life/#2026-12-24-2355</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-2355</guid>
+      <pubDate>Thu, 24 Dec 2026 23:55:00 -0500</pubDate>
+      <description>• Add a Watermark control to the editor: Add watermark opens the file picker, and Change watermark or Remove watermark replaces or clears it. An image file up to 5 MB draws on top of the post in the corner you pick (Top left, Top right, Bottom left or Bottom right), inside the 4:5 safe zone, so it shows in the story and the feed post. The size is Small, Medium or Large, and Opacity runs from 10% to 100%. The words, the small label and the footer move clear of the watermark.
+• The mark is never uploaded. It stays in this browser in localStorage under storyline-watermark-v1, and the corner, size and opacity stay in the draft and My look. Bump the cache to storyline-v12 and update the README.</description>
+    </item>
     <item>
       <title>December 24, 2026, 20:56 ET</title>
       <link>https://updates.jao.life/#2026-12-24-2056</link>
@@ -775,17 +783,6 @@
       <pubDate>Fri, 18 Dec 2026 23:38:00 -0500</pubDate>
       <description>• Refresh the frame.jao.life install screenshots from the live page. The Theme row now shows the six swatches, including Remembrance.
 • Bump the media page cache to v17.</description>
-    </item>
-    <item>
-      <title>December 18, 2026, 23:37 ET</title>
-      <link>https://updates.jao.life/#2026-12-18-2337</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-18-2337</guid>
-      <pubDate>Fri, 18 Dec 2026 23:37:00 -0500</pubDate>
-      <description>• [Link-in-bio] Add the Remembrance theme to Frame: deep slate with soft ivory text and a candle-gold accent, with its swatch in the Theme row.
-• [Link-in-bio] Put the swatch colours in css.jao.life/kernel.css under .page-frame, note the theme in the css changelog, and bump the Frame page cache to frame-v5.
-• [storyline] Add the Remembrance theme: deep slate #1b1d2a with soft ivory text #f3f1ec and a candle-gold accent #e6c07b.
-• [storyline] Add its swatch to the Theme row and note the six themes in the README.
-• [storyline] Bump the page cache to frame-v5.</description>
     </item>
   </channel>
 </rss>
