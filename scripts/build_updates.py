@@ -11,8 +11,9 @@ The source changelogs use one format:
 
 The page keeps its existing blocks. When several source repos have a block with
 the same time id, their entries are merged into one block and an entry that is
-already in the block is not added twice. A new block from a changelog is added
-when its time id is not on the page and not in legacy-blocks.json.
+already in the block is not added twice. Each entry in a shared block carries
+the name of its source repo. A new block from a changelog is added when its
+time id is not on the page and not in legacy-blocks.json.
 """
 
 import argparse
@@ -134,6 +135,17 @@ def plain_to_feed(text):
     return text.replace("`", "")
 
 
+def html_to_markdown(item_html):
+    """Turn a page list item back into markdown text for the feed."""
+    text = re.sub(r"<code>(.*?)</code>", r"`\1`", item_html)
+    return html.unescape(re.sub(r"<[^>]+>", "", text))
+
+
+def block_has_shared_repos(block):
+    repos = {item.get("repo") for item in block["items"] if item.get("repo")}
+    return len(repos) > 1
+
+
 def read_page_blocks(page):
     blocks = {}
     for m in BLOCK_RE.finditer(page):
@@ -200,11 +212,15 @@ def render_page_entries(blocks):
             f'    <h2 id="d-{date}">{long_date(date)}</h2>',
         ]
         for block in day_blocks:
+            shared = block_has_shared_repos(block)
             lines.append(f'    <div class="updates-block" id="{block["id"]}">')
             lines.append(f'      <h3>{block["time"]} ET</h3>')
             lines.append("      <ul>")
             for item in block["items"]:
-                lines.append(f"      <li>{item}</li>")
+                label = ""
+                if shared and item.get("repo"):
+                    label = f'<strong class="updates-source">{html.escape(item["repo"], quote=False)}</strong>: '
+                lines.append(f"      <li>{label}{item['html']}</li>")
             lines.append("      </ul>")
             lines.append("    </div>")
         lines.append("  </section>")
@@ -230,7 +246,14 @@ def render_feed(blocks):
     ]
     for block in latest:
         title, pub = feed_item_fields(block)
-        desc = "\n".join("• " + plain_to_feed(item) for item in block["feed_items"])
+        shared = block_has_shared_repos(block)
+        parts = []
+        for item in block["items"]:
+            text = plain_to_feed(item["text"])
+            if shared and item.get("repo"):
+                text = f"[{item['repo']}] {text}"
+            parts.append("• " + text)
+        desc = "\n".join(parts)
         link = f"https://updates.jao.life/#{block['id']}"
         lines.extend([
             "    <item>",
@@ -291,23 +314,30 @@ def main():
         with open(legacy_path, encoding="utf-8") as f:
             legacy = set(json.load(f))
 
-    # Keep existing page blocks. Convert them to feed text too.
+    # Keep existing page blocks. Read any saved repo label back too.
     blocks = {}
     for block_id, block in page_blocks.items():
-        items_plain = []
+        items = []
         for item_html in block["html_items"]:
-            text = re.sub(r"<code>(.*?)</code>", r"`\1`", item_html)
-            text = html.unescape(re.sub(r"<[^>]+>", "", text))
-            items_plain.append(text)
+            repo = None
+            m = re.match(r'\s*<strong class="updates-source">(.*?)</strong>:\s*', item_html, re.S)
+            if m:
+                repo = html.unescape(m.group(1))
+                item_html = item_html[m.end():]
+            items.append({
+                "html": item_html,
+                "text": html_to_markdown(item_html),
+                "repo": repo,
+            })
         blocks[block_id] = {
             "id": block["id"],
             "date": block["date"],
             "time": block["time"],
-            "items": block["html_items"],
-            "feed_items": items_plain,
+            "items": items,
         }
 
     added = []
+    first_repo = {}
     for repo in SOURCES:
         text = read_changelog(repo, args.local_root, args.token)
         if text is None:
@@ -318,24 +348,42 @@ def main():
             if block_id in legacy:
                 continue
             source = parsed[block_id]
+            first_repo.setdefault(block_id, repo)
             if block_id not in blocks:
                 blocks[block_id] = {
                     "id": source["id"],
                     "date": source["date"],
                     "time": source["time"],
                     "items": [],
-                    "feed_items": [],
                 }
             block = blocks[block_id]
-            seen = {plain_to_feed(item).strip() for item in block["feed_items"]}
+            seen = {}
+            for item in block["items"]:
+                seen.setdefault(plain_to_feed(item["text"]).strip(), item)
             for item in source["items"]:
                 key = plain_to_feed(item).strip()
                 if key in seen:
+                    if seen[key]["repo"] is None:
+                        seen[key]["repo"] = repo
                     continue
-                block["items"].append(markdown_to_html(item))
-                block["feed_items"].append(item)
-                seen.add(key)
+                entry = {
+                    "html": markdown_to_html(item),
+                    "text": item,
+                    "repo": repo,
+                }
+                block["items"].append(entry)
+                seen[key] = entry
                 added.append((block_id, repo))
+
+    # Old page entries that no longer match a changelog line came from the
+    # first repo that had the block when it was first added.
+    for block in blocks.values():
+        repo = first_repo.get(block["id"])
+        if not repo:
+            continue
+        for item in block["items"]:
+            if item["repo"] is None:
+                item["repo"] = repo
 
     all_blocks = sorted(blocks.values(), key=lambda b: b["id"], reverse=True)
     entries = render_page_entries(all_blocks)

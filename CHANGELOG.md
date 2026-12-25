@@ -4,6 +4,10 @@ Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-24
 
+### 21:10 ET
+
+- Label each entry in a shared time block with its source repo. The page shows the repo name in bold before the entry, and `feed.xml` shows it in square brackets. Entries that match an existing block from the source changelogs get their repo label too. Update the README.
+
 ### 21:00 ET
 
 - Merge the entries from every source repo that shares a time id into one block on the updates page and in `feed.xml`, instead of keeping only the first repo's entry. An entry that matches one already in the block is not added twice. Update the script docstring, source list comment and README.
