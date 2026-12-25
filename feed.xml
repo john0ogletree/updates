@@ -5,7 +5,14 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 20:43:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:56:00 -0500</lastBuildDate>
+    <item>
+      <title>December 24, 2026, 20:56 ET</title>
+      <link>https://updates.jao.life/#2026-12-24-2056</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-2056</guid>
+      <pubDate>Thu, 24 Dec 2026 20:56:00 -0500</pubDate>
+      <description>• Restore the Storyline card text to say 4:5 safe zone and bump the page cache to jao-page-v43, to match the Storyline 4:5 feed post.</description>
+    </item>
     <item>
       <title>December 24, 2026, 20:43 ET</title>
       <link>https://updates.jao.life/#2026-12-24-2043</link>
@@ -592,14 +599,6 @@
       <pubDate>Fri, 18 Dec 2026 23:37:00 -0500</pubDate>
       <description>• Add the Remembrance theme to Frame: deep slate with soft ivory text and a candle-gold accent, with its swatch in the Theme row.
 • Put the swatch colours in css.jao.life/kernel.css under .page-frame, note the theme in the css changelog, and bump the Frame page cache to frame-v5.</description>
-    </item>
-    <item>
-      <title>December 18, 2026, 23:27 ET</title>
-      <link>https://updates.jao.life/#2026-12-18-2327</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-18-2327</guid>
-      <pubDate>Fri, 18 Dec 2026 23:27:00 -0500</pubDate>
-      <description>• Refresh the frame.jao.life install screenshots from the live page. They now show two platform icons, Instagram and TikTok, before the footer handle.
-• Note the two icons in the media README and bump the media page cache to v16.</description>
     </item>
   </channel>
 </rss>

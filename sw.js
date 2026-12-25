@@ -2,7 +2,7 @@
 // so the site opens with no network. The network answers first when there is
 // one, and a changed page shows on the next visit.
 
-const CACHE = 'updates-page-v32';
+const CACHE = 'updates-page-v33';
 const CSS = 'https://css.jao.life/kernel.css';
 const SITE = 'https://js.jao.life/site.js?v=1';
 const FILES = ['./', './index.html', './feed.xml'];
