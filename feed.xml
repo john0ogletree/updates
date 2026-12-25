@@ -5,7 +5,14 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 18:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:24:00 -0500</lastBuildDate>
+    <item>
+      <title>December 24, 2026, 20:24 ET</title>
+      <link>https://updates.jao.life/#2026-12-24-2024</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-2024</guid>
+      <pubDate>Thu, 24 Dec 2026 20:24:00 -0500</pubDate>
+      <description>• Change storyline.jao.life from a 4:5 feed post to a 4:3 feed post, update the Storyline card text to say 4:3 safe zone, and bump the page cache to jao-page-v41.</description>
+    </item>
     <item>
       <title>December 24, 2026, 18:20 ET</title>
       <link>https://updates.jao.life/#2026-12-24-1820</link>
@@ -594,14 +601,6 @@
       <pubDate>Fri, 18 Dec 2026 23:25:00 -0500</pubDate>
       <description>• Let Frame show more than one platform icon before the footer text: tap the platform buttons to add or remove icons, and use None to clear them.
 • Bump the Frame page cache to frame-v4.</description>
-    </item>
-    <item>
-      <title>December 18, 2026, 23:16 ET</title>
-      <link>https://updates.jao.life/#2026-12-18-2316</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-18-2316</guid>
-      <pubDate>Fri, 18 Dec 2026 23:16:00 -0500</pubDate>
-      <description>• Refresh the frame.jao.life install screenshots from the live page. They now show the platform icon row and the Instagram icon before the footer handle.
-• Note what the Frame screenshots show in the media README and bump the media page cache to v15.</description>
     </item>
   </channel>
 </rss>
