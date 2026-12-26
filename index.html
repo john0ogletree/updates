@@ -43,6 +43,13 @@
 
   <section class="updates-entry" aria-labelledby="d-2026-12-25">
     <h2 id="d-2026-12-25">December 25, 2026</h2>
+    <div class="updates-block" id="2026-12-25-2058">
+      <h3>20:58 ET</h3>
+      <ul>
+      <li>Make Storyline a single-file page: <code>index.html</code> now holds the shared stylesheet (<code>kernel.css?v=9</code>), the shared page helpers (<code>site.js?v=1</code>) and the Storyline script inline. The CSP allows the three inline scripts by hash, and the banner reset script that the service worker added is now inline too. Remove <code>storyline.js</code>, <code>sw.js</code>, <code>manifest.webmanifest</code>, <code>404.html</code>, <code>README.md</code> and the GitHub workflow; keep <code>CNAME</code> and <code>CHANGELOG.md</code>.</li>
+      <li>No service worker means no offline opening, no saved cache and no installable app; no manifest means no home screen app. No <code>404.html</code> means the default GitHub 404 page. The changelog check in the workflow and the push signal to the updates repo stop; the scheduled updates sync still reads <code>CHANGELOG.md</code>.</li>
+      </ul>
+    </div>
     <div class="updates-block" id="2026-12-25-2048">
       <h3>20:48 ET</h3>
       <ul>

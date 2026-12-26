@@ -5,7 +5,15 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 20:48:00 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 20:58:00 -0500</lastBuildDate>
+    <item>
+      <title>December 25, 2026, 20:58 ET</title>
+      <link>https://updates.jao.life/#2026-12-25-2058</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2058</guid>
+      <pubDate>Fri, 25 Dec 2026 20:58:00 -0500</pubDate>
+      <description>• Make Storyline a single-file page: index.html now holds the shared stylesheet (kernel.css?v=9), the shared page helpers (site.js?v=1) and the Storyline script inline. The CSP allows the three inline scripts by hash, and the banner reset script that the service worker added is now inline too. Remove storyline.js, sw.js, manifest.webmanifest, 404.html, README.md and the GitHub workflow; keep CNAME and CHANGELOG.md.
+• No service worker means no offline opening, no saved cache and no installable app; no manifest means no home screen app. No 404.html means the default GitHub 404 page. The changelog check in the workflow and the push signal to the updates repo stop; the scheduled updates sync still reads CHANGELOG.md.</description>
+    </item>
     <item>
       <title>December 25, 2026, 20:48 ET</title>
       <link>https://updates.jao.life/#2026-12-25-2048</link>
@@ -770,18 +778,6 @@
       <pubDate>Fri, 18 Dec 2026 23:46:00 -0500</pubDate>
       <description>• Refresh the frame.jao.life install screenshots from the live page. The editor now shows the Allow more than 500 characters box.
 • Bump the media page cache to v18.</description>
-    </item>
-    <item>
-      <title>December 18, 2026, 23:45 ET</title>
-      <link>https://updates.jao.life/#2026-12-18-2345</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-18-2345</guid>
-      <pubDate>Fri, 18 Dec 2026 23:45:00 -0500</pubDate>
-      <description>• [Link-in-bio] Add an Allow more than 500 characters box to Frame. It raises the update limit to 2,000 characters and lets the text shrink to 20 px to stay in the 4:5 safe zone.
-• [Link-in-bio] Bump the Frame page cache to frame-v6.
-• [storyline] Add an Allow more than 500 characters box under the update field. It raises the limit to 2,000 characters, and the text can then shrink to 20 px to stay inside the 4:5 safe zone.
-• [storyline] Keep the box and the long text in the draft. Turning the box off cuts the text back to 500 characters.
-• [storyline] Show the active limit in the counter, such as 0 / 2000.
-• [storyline] Bump the page cache to frame-v6.</description>
     </item>
   </channel>
 </rss>
