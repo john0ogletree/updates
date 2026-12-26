@@ -16,7 +16,7 @@ Bot commits and merge commits are hidden. A bot is an author or committer whose 
 
 The script rebuilds the entries in `index.html` in full each run, writes `feed.xml` with the newest 75 entries, sets the footer Updated date to the day of the newest entry and, when the page or feed changes, bumps the cache name in `sw.js` and this README. It does not read `CHANGELOG.md` files any more.
 
-The workflow `.github/workflows/sync-updates.yml` runs the script and commits the built files when they change. It runs every 15 minutes, on a repository dispatch event named `changelog-updated`, on a push to `scripts/**`, `CHANGELOG.md` or the workflow, and by hand. Child repos still carry `.github/workflows/signal-updates.yml`, which sends the dispatch when their `CHANGELOG.md` changes; a new commit shows on the next 15-minute run without it.
+The workflow `.github/workflows/sync-updates.yml` runs the script and commits the built files when they change. It runs every 15 minutes, on a repository dispatch event named `changelog-updated`, on a push to `scripts/**`, `CHANGELOG.md` or the workflow, and by hand. No child repo has a workflow or a secret for the sync; a new commit shows on the next 15-minute run.
 
 Read local git checkouts with `python3 scripts/build_updates.py --local-root /path/to/checkout`. The tree root is the `Link-in-bio` checkout, and the other repos live under `repos/`. Use `--online` to read the commits from GitHub, as the workflow does.
 
@@ -37,7 +37,6 @@ The page is one centred column. Text stays at 12 px or larger, links are at leas
 - `sw.js` — keeps the page, the feed and the shared files for offline use. The cache is named `updates-page-v42`; the sync script bumps that name when the content changes.
 - `scripts/build_updates.py` — builds the page entries, feed, footer date and cache name from the commit history of the repos.
 - `.github/workflows/sync-updates.yml` — runs the sync on a dispatch, a push, a schedule and by hand, then commits the built files.
-- `templates/signal-updates.yml` — a copy of the child repo workflow that each child repo carries as `.github/workflows/signal-updates.yml`. The sync does not need it; its dispatch still starts a run.
 - `manifest.webmanifest` — the name, colours and app icons used when the site is added to a phone home screen.
 - `404.html` — the shared not-found page.
 - `CNAME` — the subdomain name for GitHub Pages.
