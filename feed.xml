@@ -5,7 +5,14 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 23:55:00 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 20:48:00 -0500</lastBuildDate>
+    <item>
+      <title>December 25, 2026, 20:48 ET</title>
+      <link>https://updates.jao.life/#2026-12-25-2048</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2048</guid>
+      <pubDate>Fri, 25 Dec 2026 20:48:00 -0500</pubDate>
+      <description>• Draw the watermark as a background overlay: it draws after the backdrop and behind the picture, the words, the small label and the footer, so the words stay on top and no longer move clear of the mark. Update the Watermark hint and the README. Bump the cache to storyline-v13.</description>
+    </item>
     <item>
       <title>December 24, 2026, 23:55 ET</title>
       <link>https://updates.jao.life/#2026-12-24-2355</link>
@@ -775,14 +782,6 @@
 • [storyline] Keep the box and the long text in the draft. Turning the box off cuts the text back to 500 characters.
 • [storyline] Show the active limit in the counter, such as 0 / 2000.
 • [storyline] Bump the page cache to frame-v6.</description>
-    </item>
-    <item>
-      <title>December 18, 2026, 23:38 ET</title>
-      <link>https://updates.jao.life/#2026-12-18-2338</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-18-2338</guid>
-      <pubDate>Fri, 18 Dec 2026 23:38:00 -0500</pubDate>
-      <description>• Refresh the frame.jao.life install screenshots from the live page. The Theme row now shows the six swatches, including Remembrance.
-• Bump the media page cache to v17.</description>
     </item>
   </channel>
 </rss>
