@@ -5,7 +5,56 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 22:01:00 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:12:00 -0500</lastBuildDate>
+    <item>
+      <title>css: Keep grids in the same columns on phones and desktop</title>
+      <link>https://updates.jao.life/#2026-12-26-1712-css-5a73e45</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1712-css-5a73e45</guid>
+      <pubDate>Sat, 26 Dec 2026 17:12:00 -0500</pubDate>
+      <description>• [css] Keep grids in the same columns on phones and desktop — https://github.com/john0ogletree/css/commit/5a73e4549971b8668e6b8eef970cb70ef7a8c5e8</description>
+    </item>
+    <item>
+      <title>media: Keep the picture grids in two or three columns at every width</title>
+      <link>https://updates.jao.life/#2026-12-26-1712-media-4ba04fd</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1712-media-4ba04fd</guid>
+      <pubDate>Sat, 26 Dec 2026 17:12:00 -0500</pubDate>
+      <description>• [media] Keep the picture grids in two or three columns at every width — https://github.com/john0ogletree/media/commit/4ba04fde8fa5b42fc1e5826ab0c48b7c520f53d8</description>
+    </item>
+    <item>
+      <title>resume: Keep the language pairs in two columns on small screens</title>
+      <link>https://updates.jao.life/#2026-12-26-1712-resume-065488f</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1712-resume-065488f</guid>
+      <pubDate>Sat, 26 Dec 2026 17:12:00 -0500</pubDate>
+      <description>• [resume] Keep the language pairs in two columns on small screens — https://github.com/john0ogletree/resume/commit/065488fd85f5a75543fdf05afd826aed783a8ec3</description>
+    </item>
+    <item>
+      <title>storyline: Keep the editor and preview side by side on phones</title>
+      <link>https://updates.jao.life/#2026-12-26-1712-storyline-36a2869</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1712-storyline-36a2869</guid>
+      <pubDate>Sat, 26 Dec 2026 17:12:00 -0500</pubDate>
+      <description>• [storyline] Keep the editor and preview side by side on phones — https://github.com/john0ogletree/storyline/commit/36a2869188598afe4047a0a929ab9797d985d2ed</description>
+    </item>
+    <item>
+      <title>video: Keep the keyboard list in two columns on phones</title>
+      <link>https://updates.jao.life/#2026-12-26-1712-video-4623944</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1712-video-4623944</guid>
+      <pubDate>Sat, 26 Dec 2026 17:12:00 -0500</pubDate>
+      <description>• [video] Keep the keyboard list in two columns on phones — https://github.com/john0ogletree/video/commit/46239442b4329c3a482d145f4035eceefd91dc88</description>
+    </item>
+    <item>
+      <title>css: Restyle Storyline for the redesign</title>
+      <link>https://updates.jao.life/#2026-12-26-1651-css-4c7f490</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1651-css-4c7f490</guid>
+      <pubDate>Sat, 26 Dec 2026 16:51:00 -0500</pubDate>
+      <description>• [css] Restyle Storyline for the redesign — https://github.com/john0ogletree/css/commit/4c7f4906666c88aa86ad5f4d999be59155fe4802</description>
+    </item>
+    <item>
+      <title>storyline: Redesign Storyline with preview tools, tabs and theme tint</title>
+      <link>https://updates.jao.life/#2026-12-26-1651-storyline-3bb6b1b</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1651-storyline-3bb6b1b</guid>
+      <pubDate>Sat, 26 Dec 2026 16:51:00 -0500</pubDate>
+      <description>• [storyline] Redesign Storyline with preview tools, tabs and theme tint — https://github.com/john0ogletree/storyline/commit/3bb6b1bce61613c722082adc80e247853e6a53d4</description>
+    </item>
     <item>
       <title>updates: Remove the child repo workflow template</title>
       <link>https://updates.jao.life/#2026-12-25-2201-updates-1af5aa9</link>
@@ -481,55 +530,6 @@
       <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0908-media-12c784e</guid>
       <pubDate>Thu, 24 Dec 2026 09:08:00 -0500</pubDate>
       <description>• [media] Rename the Frame pictures folder to storyline — https://github.com/john0ogletree/media/commit/12c784e2574d4542d45ea6e73c1a8ad23e8a4bbf</description>
-    </item>
-    <item>
-      <title>video: Fail a push that changes site files without a new changelog entry</title>
-      <link>https://updates.jao.life/#2026-12-24-0857-video-8d11354</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-video-8d11354</guid>
-      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
-      <description>• [video] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/video/commit/8d113541bdd0df6a014f9880c17c13f8adf9590d</description>
-    </item>
-    <item>
-      <title>review: Fail a push that changes site files without a new changelog entry</title>
-      <link>https://updates.jao.life/#2026-12-24-0857-review-598e4a0</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-review-598e4a0</guid>
-      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
-      <description>• [review] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/review/commit/598e4a0f5023076e46b154ac1727f2c68f7fde1e</description>
-    </item>
-    <item>
-      <title>resume: Fail a push that changes site files without a new changelog entry</title>
-      <link>https://updates.jao.life/#2026-12-24-0857-resume-6447481</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-resume-6447481</guid>
-      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
-      <description>• [resume] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/resume/commit/64474816082e210cba96d46265c10bd98055ce24</description>
-    </item>
-    <item>
-      <title>privacy: Fail a push that changes site files without a new changelog entry</title>
-      <link>https://updates.jao.life/#2026-12-24-0857-privacy-db68d1f</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-privacy-db68d1f</guid>
-      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
-      <description>• [privacy] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/privacy/commit/db68d1f2de1cfb24d7be71fa59a4ad55eabd6954</description>
-    </item>
-    <item>
-      <title>midnight: Fail a push that changes site files without a new changelog entry</title>
-      <link>https://updates.jao.life/#2026-12-24-0857-midnight-693e922</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-midnight-693e922</guid>
-      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
-      <description>• [midnight] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/midnight/commit/693e9224df4e915cb181a10df14e5cd91381f8a6</description>
-    </item>
-    <item>
-      <title>storyline: Fail a push that changes site files without a new changelog entry</title>
-      <link>https://updates.jao.life/#2026-12-24-0857-storyline-788367e</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-storyline-788367e</guid>
-      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
-      <description>• [storyline] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/storyline/commit/788367ec4a613083ff4f22542e1e0222cc421534</description>
-    </item>
-    <item>
-      <title>css: Fail a push that changes site files without a new changelog entry</title>
-      <link>https://updates.jao.life/#2026-12-24-0857-css-8031870</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-css-8031870</guid>
-      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
-      <description>• [css] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/css/commit/8031870530c9471a0bdf403c886e2a2c3f5e4573</description>
     </item>
   </channel>
 </rss>
