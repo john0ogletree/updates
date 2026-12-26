@@ -5,7 +5,98 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 21:32:00 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 22:01:00 -0500</lastBuildDate>
+    <item>
+      <title>updates: Remove the child repo workflow template</title>
+      <link>https://updates.jao.life/#2026-12-25-2201-updates-1af5aa9</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2201-updates-1af5aa9</guid>
+      <pubDate>Fri, 25 Dec 2026 22:01:00 -0500</pubDate>
+      <description>• [updates] Remove the child repo workflow template — https://github.com/john0ogletree/updates/commit/1af5aa9b8cf387ac3e83f9a1a5f6312980032cc3</description>
+    </item>
+    <item>
+      <title>js: Remove the updates signal workflow and its README rules</title>
+      <link>https://updates.jao.life/#2026-12-25-2201-js-7731afd</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2201-js-7731afd</guid>
+      <pubDate>Fri, 25 Dec 2026 22:01:00 -0500</pubDate>
+      <description>• [js] Remove the updates signal workflow and its README rules — https://github.com/john0ogletree/js/commit/7731afd74e8214a7fd3697ff76605b557c8b48cc</description>
+    </item>
+    <item>
+      <title>video: Remove the updates signal workflow</title>
+      <link>https://updates.jao.life/#2026-12-25-2201-video-66e2fa0</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2201-video-66e2fa0</guid>
+      <pubDate>Fri, 25 Dec 2026 22:01:00 -0500</pubDate>
+      <description>• [video] Remove the updates signal workflow — https://github.com/john0ogletree/video/commit/66e2fa0b95392a514a89c4f6a909b72fa80d35be</description>
+    </item>
+    <item>
+      <title>review: Remove the updates signal workflow</title>
+      <link>https://updates.jao.life/#2026-12-25-2201-review-86c0dc4</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2201-review-86c0dc4</guid>
+      <pubDate>Fri, 25 Dec 2026 22:01:00 -0500</pubDate>
+      <description>• [review] Remove the updates signal workflow — https://github.com/john0ogletree/review/commit/86c0dc454d8210e4e3b0a34964373e535fbe4060</description>
+    </item>
+    <item>
+      <title>resume: Remove the updates signal workflow</title>
+      <link>https://updates.jao.life/#2026-12-25-2201-resume-02196d2</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2201-resume-02196d2</guid>
+      <pubDate>Fri, 25 Dec 2026 22:01:00 -0500</pubDate>
+      <description>• [resume] Remove the updates signal workflow — https://github.com/john0ogletree/resume/commit/02196d2da7376b9b47fcb4e3ee462e3819981a0b</description>
+    </item>
+    <item>
+      <title>privacy: Remove the updates signal workflow</title>
+      <link>https://updates.jao.life/#2026-12-25-2201-privacy-774beac</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2201-privacy-774beac</guid>
+      <pubDate>Fri, 25 Dec 2026 22:01:00 -0500</pubDate>
+      <description>• [privacy] Remove the updates signal workflow — https://github.com/john0ogletree/privacy/commit/774beaca2f5608bc9baabbf24aaa0428b78c6d5b</description>
+    </item>
+    <item>
+      <title>midnight: Remove the updates signal workflow</title>
+      <link>https://updates.jao.life/#2026-12-25-2201-midnight-11a6f5f</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2201-midnight-11a6f5f</guid>
+      <pubDate>Fri, 25 Dec 2026 22:01:00 -0500</pubDate>
+      <description>• [midnight] Remove the updates signal workflow — https://github.com/john0ogletree/midnight/commit/11a6f5f151a99a52c9ef2c0758187adf6a351a13</description>
+    </item>
+    <item>
+      <title>storyline: Remove the updates signal workflow</title>
+      <link>https://updates.jao.life/#2026-12-25-2201-storyline-f3d49d3</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2201-storyline-f3d49d3</guid>
+      <pubDate>Fri, 25 Dec 2026 22:01:00 -0500</pubDate>
+      <description>• [storyline] Remove the updates signal workflow — https://github.com/john0ogletree/storyline/commit/f3d49d3aa9477510e67f88d5852873d7d12a25f4</description>
+    </item>
+    <item>
+      <title>css: Remove the updates signal workflow</title>
+      <link>https://updates.jao.life/#2026-12-25-2201-css-2eedd1d</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2201-css-2eedd1d</guid>
+      <pubDate>Fri, 25 Dec 2026 22:01:00 -0500</pubDate>
+      <description>• [css] Remove the updates signal workflow — https://github.com/john0ogletree/css/commit/2eedd1d877eba0a769b4714bb794a5873f5d2b3b</description>
+    </item>
+    <item>
+      <title>check: Remove the updates signal workflow</title>
+      <link>https://updates.jao.life/#2026-12-25-2201-check-83ce430</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2201-check-83ce430</guid>
+      <pubDate>Fri, 25 Dec 2026 22:01:00 -0500</pubDate>
+      <description>• [check] Remove the updates signal workflow — https://github.com/john0ogletree/check/commit/83ce430c0fc367852bdb45e7185aeb354d3cafa8</description>
+    </item>
+    <item>
+      <title>calc: Remove the updates signal workflow</title>
+      <link>https://updates.jao.life/#2026-12-25-2201-calc-6233e93</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2201-calc-6233e93</guid>
+      <pubDate>Fri, 25 Dec 2026 22:01:00 -0500</pubDate>
+      <description>• [calc] Remove the updates signal workflow — https://github.com/john0ogletree/calc/commit/6233e93dd8a47e4f16d33220ad676fb09dbc4851</description>
+    </item>
+    <item>
+      <title>banner: Remove the updates signal workflow</title>
+      <link>https://updates.jao.life/#2026-12-25-2201-banner-14f17f2</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2201-banner-14f17f2</guid>
+      <pubDate>Fri, 25 Dec 2026 22:01:00 -0500</pubDate>
+      <description>• [banner] Remove the updates signal workflow — https://github.com/john0ogletree/banner/commit/14f17f2c6c885a2200d34674e456408fb317f61e</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Remove the updates signal workflow</title>
+      <link>https://updates.jao.life/#2026-12-25-2200-link-in-bio-999834b</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2200-link-in-bio-999834b</guid>
+      <pubDate>Fri, 25 Dec 2026 22:00:00 -0500</pubDate>
+      <description>• [Link-in-bio] Remove the updates signal workflow — https://github.com/john0ogletree/Link-in-bio/commit/999834b8a3a2e5a8c63ef4af13fc839151fc3217</description>
+    </item>
     <item>
       <title>updates: Build the updates page from the commit history of all repos</title>
       <link>https://updates.jao.life/#2026-12-25-2132-updates-d60252f</link>
@@ -439,97 +530,6 @@
       <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-css-8031870</guid>
       <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
       <description>• [css] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/css/commit/8031870530c9471a0bdf403c886e2a2c3f5e4573</description>
-    </item>
-    <item>
-      <title>check: Fail a push that changes site files without a new changelog entry</title>
-      <link>https://updates.jao.life/#2026-12-24-0857-check-c594010</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-check-c594010</guid>
-      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
-      <description>• [check] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/check/commit/c594010144f0aa2688ae4b4cfe789d886958f2f1</description>
-    </item>
-    <item>
-      <title>calc: Fail a push that changes site files without a new changelog entry</title>
-      <link>https://updates.jao.life/#2026-12-24-0857-calc-a3e4007</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-calc-a3e4007</guid>
-      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
-      <description>• [calc] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/calc/commit/a3e4007a6f085dade2ec3fe55d531132f3128aff</description>
-    </item>
-    <item>
-      <title>banner: Fail a push that changes site files without a new changelog entry</title>
-      <link>https://updates.jao.life/#2026-12-24-0857-banner-0d01047</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-banner-0d01047</guid>
-      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
-      <description>• [banner] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/banner/commit/0d01047535d97d338e74db12eafe9a5ef2aff72a</description>
-    </item>
-    <item>
-      <title>updates: Add a changelog check to the source repo workflow</title>
-      <link>https://updates.jao.life/#2026-12-24-0857-updates-b812dc4</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-updates-b812dc4</guid>
-      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
-      <description>• [updates] Add a changelog check to the source repo workflow — https://github.com/john0ogletree/updates/commit/b812dc4104f0233e896a6b92680dae7d6b1edc65</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Fail a push that changes site files without a new changelog entry</title>
-      <link>https://updates.jao.life/#2026-12-24-0857-link-in-bio-95da6e7</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-link-in-bio-95da6e7</guid>
-      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
-      <description>• [Link-in-bio] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/Link-in-bio/commit/95da6e74cd029574af5b622027fcebd1e1ca2525</description>
-    </item>
-    <item>
-      <title>video: Signal the updates repo when the changelog changes</title>
-      <link>https://updates.jao.life/#2026-12-24-0648-video-a48e3fc</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0648-video-a48e3fc</guid>
-      <pubDate>Thu, 24 Dec 2026 06:48:00 -0500</pubDate>
-      <description>• [video] Signal the updates repo when the changelog changes — https://github.com/john0ogletree/video/commit/a48e3fcf0d701e8ec6efc51154a33bf0822607d9</description>
-    </item>
-    <item>
-      <title>review: Signal the updates repo when the changelog changes</title>
-      <link>https://updates.jao.life/#2026-12-24-0648-review-100e5fd</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0648-review-100e5fd</guid>
-      <pubDate>Thu, 24 Dec 2026 06:48:00 -0500</pubDate>
-      <description>• [review] Signal the updates repo when the changelog changes — https://github.com/john0ogletree/review/commit/100e5fd20aaab59eb7d60b3e25f3b815ea21d5cc</description>
-    </item>
-    <item>
-      <title>resume: Signal the updates repo when the changelog changes</title>
-      <link>https://updates.jao.life/#2026-12-24-0648-resume-a77fbb5</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0648-resume-a77fbb5</guid>
-      <pubDate>Thu, 24 Dec 2026 06:48:00 -0500</pubDate>
-      <description>• [resume] Signal the updates repo when the changelog changes — https://github.com/john0ogletree/resume/commit/a77fbb5f3ce5eea75a72c41e6705b0bab380cd12</description>
-    </item>
-    <item>
-      <title>privacy: Signal the updates repo when the changelog changes</title>
-      <link>https://updates.jao.life/#2026-12-24-0648-privacy-9860421</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0648-privacy-9860421</guid>
-      <pubDate>Thu, 24 Dec 2026 06:48:00 -0500</pubDate>
-      <description>• [privacy] Signal the updates repo when the changelog changes — https://github.com/john0ogletree/privacy/commit/986042166e1185e07f2d71172b63c9ac3e9ea054</description>
-    </item>
-    <item>
-      <title>midnight: Signal the updates repo when the changelog changes</title>
-      <link>https://updates.jao.life/#2026-12-24-0648-midnight-5d16928</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0648-midnight-5d16928</guid>
-      <pubDate>Thu, 24 Dec 2026 06:48:00 -0500</pubDate>
-      <description>• [midnight] Signal the updates repo when the changelog changes — https://github.com/john0ogletree/midnight/commit/5d1692858275d704021ee792a4874bb4db4498bf</description>
-    </item>
-    <item>
-      <title>storyline: Signal the updates repo when the changelog changes</title>
-      <link>https://updates.jao.life/#2026-12-24-0648-storyline-6a7ff12</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0648-storyline-6a7ff12</guid>
-      <pubDate>Thu, 24 Dec 2026 06:48:00 -0500</pubDate>
-      <description>• [storyline] Signal the updates repo when the changelog changes — https://github.com/john0ogletree/storyline/commit/6a7ff12795225a76ccb6788634cc9c76c3417be2</description>
-    </item>
-    <item>
-      <title>css: Signal the updates repo when the changelog changes</title>
-      <link>https://updates.jao.life/#2026-12-24-0648-css-8d30141</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0648-css-8d30141</guid>
-      <pubDate>Thu, 24 Dec 2026 06:48:00 -0500</pubDate>
-      <description>• [css] Signal the updates repo when the changelog changes — https://github.com/john0ogletree/css/commit/8d30141a16fccaf8736bf463f8d1e52b184f1a30</description>
-    </item>
-    <item>
-      <title>check: Signal the updates repo when the changelog changes</title>
-      <link>https://updates.jao.life/#2026-12-24-0648-check-01c12aa</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0648-check-01c12aa</guid>
-      <pubDate>Thu, 24 Dec 2026 06:48:00 -0500</pubDate>
-      <description>• [check] Signal the updates repo when the changelog changes — https://github.com/john0ogletree/check/commit/01c12aabf27ed484cce96a90d3b9194eeac7f3c0</description>
     </item>
   </channel>
 </rss>
