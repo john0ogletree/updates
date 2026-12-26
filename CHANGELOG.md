@@ -4,6 +4,11 @@ Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-25
 
+### 21:32 ET
+
+- Build updates.jao.life from the commit history of all repos. Each commit on the default branch of every repo of the owner becomes one entry with the repo name and the first line of the commit message, grouped by date and minute in Eastern Time, newest first, with an anchor such as `#2026-12-25-2103-storyline-ca72749`. Bot commits and merge commits are hidden, so the sync's own commit does not show. The page is rebuilt in full on each run, the feed lists the newest 75 commits, the footer date follows the newest commit and the cache bumps when the page or feed changes.
+- Rewrite `scripts/build_updates.py` to read commits through the GitHub API (`--online`) or local git checkouts (`--local-root`). Remove `scripts/legacy-blocks.json`. Update the sync workflow name, step name and commit message, the README, and bump the cache to `updates-page-v41`.
+
 ### 21:21 ET
 
 - Make an unreadable heading end the block in `parse_changelog`, so bullets under a heading the sync cannot read (such as the old `### 04:44–05:05 ET` ranges) do not fall into the block above. Remove the three bullets that this placed under the `2026-12-10-2231` block on the page. Bump the cache to `updates-page-v40` and update the README.

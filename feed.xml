@@ -5,778 +5,531 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 21:03:00 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:19:00 -0500</lastBuildDate>
     <item>
-      <title>December 25, 2026, 21:03 ET</title>
-      <link>https://updates.jao.life/#2026-12-25-2103</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2103</guid>
+      <title>updates: Stop unreadable changelog headings from leaking bullets into the block above</title>
+      <link>https://updates.jao.life/#2026-12-25-2119-updates-15de7ad</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2119-updates-15de7ad</guid>
+      <pubDate>Fri, 25 Dec 2026 21:19:00 -0500</pubDate>
+      <description>• [updates] Stop unreadable changelog headings from leaking bullets into the block above — https://github.com/john0ogletree/updates/commit/15de7adb3b5b55900957bfa1b6af4767202ac343</description>
+    </item>
+    <item>
+      <title>updates: Skip a source repo with no changelog in the updates sync</title>
+      <link>https://updates.jao.life/#2026-12-25-2109-updates-5de9ed6</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2109-updates-5de9ed6</guid>
+      <pubDate>Fri, 25 Dec 2026 21:09:00 -0500</pubDate>
+      <description>• [updates] Skip a source repo with no changelog in the updates sync — https://github.com/john0ogletree/updates/commit/5de9ed6cbeeb43b3cdf22438a352b5a2dc5fc924</description>
+    </item>
+    <item>
+      <title>storyline: Undo the Storyline single-file layout</title>
+      <link>https://updates.jao.life/#2026-12-25-2103-storyline-3787016</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2103-storyline-3787016</guid>
       <pubDate>Fri, 25 Dec 2026 21:03:00 -0500</pubDate>
-      <description>• Undo the single-file layout and restore the Storyline files: index.html links the shared stylesheet (kernel.css?v=9) and the shared helpers again and loads storyline.js; sw.js, manifest.webmanifest, 404.html, README.md and the GitHub workflow are back. The service worker is registered again, so offline opening, the home-screen app and the custom 404 page work again. Bump the cache to storyline-v14 and update the README.</description>
+      <description>• [storyline] Undo the Storyline single-file layout — https://github.com/john0ogletree/storyline/commit/37870163888fd28f67242c625ef015367ef70ec3</description>
     </item>
     <item>
-      <title>December 25, 2026, 20:58 ET</title>
-      <link>https://updates.jao.life/#2026-12-25-2058</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2058</guid>
+      <title>storyline: Make Storyline a single-file page</title>
+      <link>https://updates.jao.life/#2026-12-25-2058-storyline-e16e952</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2058-storyline-e16e952</guid>
       <pubDate>Fri, 25 Dec 2026 20:58:00 -0500</pubDate>
-      <description>• Make Storyline a single-file page: index.html now holds the shared stylesheet (kernel.css?v=9), the shared page helpers (site.js?v=1) and the Storyline script inline. The CSP allows the three inline scripts by hash, and the banner reset script that the service worker added is now inline too. Remove storyline.js, sw.js, manifest.webmanifest, 404.html, README.md and the GitHub workflow; keep CNAME and CHANGELOG.md.
-• No service worker means no offline opening, no saved cache and no installable app; no manifest means no home screen app. No 404.html means the default GitHub 404 page. The changelog check in the workflow and the push signal to the updates repo stop; the scheduled updates sync still reads CHANGELOG.md.</description>
+      <description>• [storyline] Make Storyline a single-file page — https://github.com/john0ogletree/storyline/commit/e16e95200c7c54eff7f548d2e02545076081b994</description>
     </item>
     <item>
-      <title>December 25, 2026, 20:48 ET</title>
-      <link>https://updates.jao.life/#2026-12-25-2048</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2048</guid>
-      <pubDate>Fri, 25 Dec 2026 20:48:00 -0500</pubDate>
-      <description>• Draw the watermark as a background overlay: it draws after the backdrop and behind the picture, the words, the small label and the footer, so the words stay on top and no longer move clear of the mark. Update the Watermark hint and the README. Bump the cache to storyline-v13.</description>
+      <title>storyline: Draw the Storyline watermark as a background overlay</title>
+      <link>https://updates.jao.life/#2026-12-25-2049-storyline-ca72749</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2049-storyline-ca72749</guid>
+      <pubDate>Fri, 25 Dec 2026 20:49:00 -0500</pubDate>
+      <description>• [storyline] Draw the Storyline watermark as a background overlay — https://github.com/john0ogletree/storyline/commit/ca7274968ca9cbd3022a3515abb6522402e12765</description>
     </item>
     <item>
-      <title>December 24, 2026, 23:55 ET</title>
-      <link>https://updates.jao.life/#2026-12-24-2355</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-2355</guid>
-      <pubDate>Thu, 24 Dec 2026 23:55:00 -0500</pubDate>
-      <description>• Add a Watermark control to the editor: Add watermark opens the file picker, and Change watermark or Remove watermark replaces or clears it. An image file up to 5 MB draws on top of the post in the corner you pick (Top left, Top right, Bottom left or Bottom right), inside the 4:5 safe zone, so it shows in the story and the feed post. The size is Small, Medium or Large, and Opacity runs from 10% to 100%. The words, the small label and the footer move clear of the watermark.
-• The mark is never uploaded. It stays in this browser in localStorage under storyline-watermark-v1, and the corner, size and opacity stay in the draft and My look. Bump the cache to storyline-v12 and update the README.</description>
+      <title>storyline: Add a watermark upload to Storyline posts</title>
+      <link>https://updates.jao.life/#2026-12-25-0000-storyline-8f4682f</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-0000-storyline-8f4682f</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
+      <description>• [storyline] Add a watermark upload to Storyline posts — https://github.com/john0ogletree/storyline/commit/8f4682fc7ec736fa523fe0dbcd59b91db20c468c</description>
     </item>
     <item>
-      <title>December 24, 2026, 20:56 ET</title>
-      <link>https://updates.jao.life/#2026-12-24-2056</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-2056</guid>
+      <title>updates: Label entries in shared updates blocks with their repo</title>
+      <link>https://updates.jao.life/#2026-12-24-2110-updates-9dc7d0d</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-2110-updates-9dc7d0d</guid>
+      <pubDate>Thu, 24 Dec 2026 21:10:00 -0500</pubDate>
+      <description>• [updates] Label entries in shared updates blocks with their repo — https://github.com/john0ogletree/updates/commit/9dc7d0dcc696ca63ff656ceb9b752d7734b3e83d</description>
+    </item>
+    <item>
+      <title>updates: Merge entries from every repo in a shared time block</title>
+      <link>https://updates.jao.life/#2026-12-24-2101-updates-e1cf73a</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-2101-updates-e1cf73a</guid>
+      <pubDate>Thu, 24 Dec 2026 21:01:00 -0500</pubDate>
+      <description>• [updates] Merge entries from every repo in a shared time block — https://github.com/john0ogletree/updates/commit/e1cf73a45471d47e794f9e6003862afbcb33ae2f</description>
+    </item>
+    <item>
+      <title>css: Restore the Storyline feed preview to 4:5</title>
+      <link>https://updates.jao.life/#2026-12-24-2056-css-5341823</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-2056-css-5341823</guid>
       <pubDate>Thu, 24 Dec 2026 20:56:00 -0500</pubDate>
-      <description>• [Link-in-bio] Restore the Storyline card text to say 4:5 safe zone and bump the page cache to jao-page-v43, to match the Storyline 4:5 feed post.
-• [storyline] Restore the feed post to 4:5 portrait. Instagram's new post screen uses a 4:5 crop frame; a 3:4 or 4:3 image shows bars and the crop control. The feed safe zone is 1080 × 1350 again, centered in the 9:16 story, so the top and bottom 285 px show only in a story. The Feed 4:5 preview crops the stage to the same band, the feed PNG is 1080 × 1350 and its file name uses 4x5. Update the guide, preview notes, labels, manifest and README. Load the shared stylesheet as kernel.css?v=9 and bump the cache to storyline-v11.
-• [css] Restore the Storyline guide trim to 14.84375% and the feed stage to aspect-ratio: 4 / 5 for the 1080 × 1350 safe zone, matching Instagram's 4:5 feed crop frame. The canvas stays centered, so the feed preview shows the middle 4:5 band. Update the README.</description>
+      <description>• [css] Restore the Storyline feed preview to 4:5 — https://github.com/john0ogletree/css/commit/534182321f571b86955f5692b04b4e564b24b906</description>
     </item>
     <item>
-      <title>December 24, 2026, 20:43 ET</title>
-      <link>https://updates.jao.life/#2026-12-24-2043</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-2043</guid>
+      <title>Link-in-bio: Restore the Storyline card to the 4:5 feed</title>
+      <link>https://updates.jao.life/#2026-12-24-2056-link-in-bio-f600d0d</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-2056-link-in-bio-f600d0d</guid>
+      <pubDate>Thu, 24 Dec 2026 20:56:00 -0500</pubDate>
+      <description>• [Link-in-bio] Restore the Storyline card to the 4:5 feed — https://github.com/john0ogletree/Link-in-bio/commit/f600d0d7a60293477f3d9ddf48f4bb47afe46a65</description>
+    </item>
+    <item>
+      <title>storyline: Restore the Storyline feed post to 4:5</title>
+      <link>https://updates.jao.life/#2026-12-24-2056-storyline-35ad8f6</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-2056-storyline-35ad8f6</guid>
+      <pubDate>Thu, 24 Dec 2026 20:56:00 -0500</pubDate>
+      <description>• [storyline] Restore the Storyline feed post to 4:5 — https://github.com/john0ogletree/storyline/commit/35ad8f64eced8121ecbccdd1c5d3db7f5e95c79f</description>
+    </item>
+    <item>
+      <title>css: Switch the Storyline feed preview to 3:4</title>
+      <link>https://updates.jao.life/#2026-12-24-2043-css-d345c64</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-2043-css-d345c64</guid>
       <pubDate>Thu, 24 Dec 2026 20:43:00 -0500</pubDate>
-      <description>• [Link-in-bio] Change the Storyline card text to say 3:4 safe zone and bump the page cache to jao-page-v42, to match the Storyline 3:4 feed post.
-• [storyline] Change the feed post from 4:3 to 3:4 portrait, the tallest shape Instagram takes in the feed without a manual crop. A 4:3 landscape post showed black bars and a crop control in Instagram. The feed safe zone is now 1080 × 1440, centered in the 9:16 story, so the top and bottom 240 px show only in a story. The Feed 3:4 preview crops the stage to the same band, the feed PNG is 1080 × 1440 and its file name uses 3x4. Update the guide, preview notes, labels, manifest and README. Load the shared stylesheet as kernel.css?v=8 and bump the cache to storyline-v10.
-• [css] Switch the Storyline guide trim to 12.5% and the feed stage to aspect-ratio: 3 / 4 for the 1080 × 1440 safe zone. The canvas stays centered, so the feed preview shows the middle 3:4 band. Update the README.</description>
+      <description>• [css] Switch the Storyline feed preview to 3:4 — https://github.com/john0ogletree/css/commit/d345c64b8e1e81e8faa267c4d537771f285902d6</description>
     </item>
     <item>
-      <title>December 24, 2026, 20:24 ET</title>
-      <link>https://updates.jao.life/#2026-12-24-2024</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-2024</guid>
-      <pubDate>Thu, 24 Dec 2026 20:24:00 -0500</pubDate>
-      <description>• [Link-in-bio] Change storyline.jao.life from a 4:5 feed post to a 4:3 feed post, update the Storyline card text to say 4:3 safe zone, and bump the page cache to jao-page-v41.
-• [storyline] Change the feed post from 4:5 to 4:3 so a post needs no manual crop on Instagram. The feed safe zone is now 1080 × 810, centered in the 9:16 story, so the top and bottom 555 px show only in a story. The Feed 4:3 preview crops the stage to the same band, the feed PNG is 1080 × 810 and its file name uses 4x3. Update the guide, preview notes, labels, manifest and README. Load the shared stylesheet as kernel.css?v=7 and bump the cache to storyline-v9.
-• [css] Change the Storyline feed stage and crop to 4:3. Set .page-storyline .stage.stage-feed to aspect-ratio: 4 / 3, center the canvas vertically so the feed shows the middle 1080 × 810 safe zone, and set the guide trim to 28.90625% on .page-storyline .guide. Remove the old one-off trim utility. Update the README.</description>
+      <title>Link-in-bio: Update the Storyline card for the 3:4 feed</title>
+      <link>https://updates.jao.life/#2026-12-24-2043-link-in-bio-b08a8b9</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-2043-link-in-bio-b08a8b9</guid>
+      <pubDate>Thu, 24 Dec 2026 20:43:00 -0500</pubDate>
+      <description>• [Link-in-bio] Update the Storyline card for the 3:4 feed — https://github.com/john0ogletree/Link-in-bio/commit/b08a8b914e355e5b84c69f85c34454efb9becabc</description>
     </item>
     <item>
-      <title>December 24, 2026, 18:20 ET</title>
-      <link>https://updates.jao.life/#2026-12-24-1820</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1820</guid>
+      <title>storyline: Make the Storyline feed post 3:4 portrait</title>
+      <link>https://updates.jao.life/#2026-12-24-2043-storyline-65766d5</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-2043-storyline-65766d5</guid>
+      <pubDate>Thu, 24 Dec 2026 20:43:00 -0500</pubDate>
+      <description>• [storyline] Make the Storyline feed post 3:4 portrait — https://github.com/john0ogletree/storyline/commit/65766d585c565edbad4f41be470d69119a675f00</description>
+    </item>
+    <item>
+      <title>css: Crop the Storyline feed preview to 4:3</title>
+      <link>https://updates.jao.life/#2026-12-24-2029-css-6a03968</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-2029-css-6a03968</guid>
+      <pubDate>Thu, 24 Dec 2026 20:29:00 -0500</pubDate>
+      <description>• [css] Crop the Storyline feed preview to 4:3 — https://github.com/john0ogletree/css/commit/6a03968c8de61260444574169ead5139c6ddb4dd</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Update the Storyline card for the 4:3 feed</title>
+      <link>https://updates.jao.life/#2026-12-24-2029-link-in-bio-1fda21b</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-2029-link-in-bio-1fda21b</guid>
+      <pubDate>Thu, 24 Dec 2026 20:29:00 -0500</pubDate>
+      <description>• [Link-in-bio] Update the Storyline card for the 4:3 feed — https://github.com/john0ogletree/Link-in-bio/commit/1fda21b6d17cff859fce39fbc9048b050828731e</description>
+    </item>
+    <item>
+      <title>storyline: Make the Storyline feed post 4:3</title>
+      <link>https://updates.jao.life/#2026-12-24-2029-storyline-c460823</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-2029-storyline-c460823</guid>
+      <pubDate>Thu, 24 Dec 2026 20:29:00 -0500</pubDate>
+      <description>• [storyline] Make the Storyline feed post 4:3 — https://github.com/john0ogletree/storyline/commit/c46082313941587998193f51796c369d42d20ad7</description>
+    </item>
+    <item>
+      <title>updates: Load the shared helper from js.jao.life</title>
+      <link>https://updates.jao.life/#2026-12-24-1821-updates-c3f9958</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1821-updates-c3f9958</guid>
+      <pubDate>Thu, 24 Dec 2026 18:21:00 -0500</pubDate>
+      <description>• [updates] Load the shared helper from js.jao.life — https://github.com/john0ogletree/updates/commit/c3f995813b9ffb87984f12dab8a468be9eab038d</description>
+    </item>
+    <item>
+      <title>Tip: Load the shared helper from js.jao.life</title>
+      <link>https://updates.jao.life/#2026-12-24-1821-tip-3801051</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1821-tip-3801051</guid>
+      <pubDate>Thu, 24 Dec 2026 18:21:00 -0500</pubDate>
+      <description>• [Tip] Load the shared helper from js.jao.life — https://github.com/john0ogletree/Tip/commit/3801051a9b57ac1cfdeabfb36f490ed8c213e976</description>
+    </item>
+    <item>
+      <title>calc: Load the shared helper from js.jao.life</title>
+      <link>https://updates.jao.life/#2026-12-24-1820-calc-b93096f</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1820-calc-b93096f</guid>
       <pubDate>Thu, 24 Dec 2026 18:20:00 -0500</pubDate>
-      <description>• [Link-in-bio] Move the shared helper script to js.jao.life and load it as https://js.jao.life/site.js?v=1. Allow https://js.jao.life in the content security policy, keep the same address in sw.js, bump the cache to jao-page-v40 and update the README.
-• [storyline] Load the shared helper script from js.jao.life as https://js.jao.life/site.js?v=1, allow https://js.jao.life in the content security policy, bump the cache to storyline-v8 and update the README.
-• [css] Move site.js to the js repo at js.jao.life. Remove the file and its README entry, and update the README to load https://js.jao.life/site.js?v=1 and allow https://js.jao.life in script-src.
-• [review] Load the shared helper script from js.jao.life as https://js.jao.life/site.js?v=1 on every page, allow https://js.jao.life in the content security policy, bump the cache to review-page-v19 and update the README.
-• [calc] Load the shared helper script from js.jao.life as https://js.jao.life/site.js?v=1, allow https://js.jao.life in the content security policy, bump the cache to calc-page-v17 and update the README.
-• [check] Load the shared helper script from js.jao.life as https://js.jao.life/site.js?v=1, allow https://js.jao.life in the content security policy, bump the cache to origin-checker-v35 and update the README.
-• [midnight] Load the shared helper script from js.jao.life as https://js.jao.life/site.js?v=1, allow https://js.jao.life in the content security policy, bump the cache to midnight-page-v13 and update the README.
-• [privacy] Load the shared helper script from js.jao.life as https://js.jao.life/site.js?v=1, allow https://js.jao.life in the content security policy, bump the cache to privacy-page-v29, name js.jao.life in the script note and update the README.
-• [resume] Load the shared helper script from js.jao.life as https://js.jao.life/site.js?v=1, allow https://js.jao.life in the content security policy, bump the cache to resume-page-v17 and update the README.
-• [video] Load the shared helper script from js.jao.life as https://js.jao.life/site.js?v=1, allow https://js.jao.life in the content security policy, bump the cache to video-v20 and update the README.</description>
+      <description>• [calc] Load the shared helper from js.jao.life — https://github.com/john0ogletree/calc/commit/b93096f578257fb49c40f19ce224962225dd1f21</description>
     </item>
     <item>
-      <title>December 24, 2026, 18:05 ET</title>
-      <link>https://updates.jao.life/#2026-12-24-1805</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1805</guid>
-      <pubDate>Thu, 24 Dec 2026 18:05:00 -0500</pubDate>
-      <description>• [Link-in-bio] Make the storyline.jao.life preview panel on wide screens only as wide as the stage and its padding, centered in its column, so it no longer leaves empty dark space around the stage. Update the shared .page-storyline styles in css.jao.life/kernel.css, load the shared stylesheet as kernel.css?v=6 and bump the Storyline cache to storyline-v7. Update the Storyline and css READMEs.
-• [storyline] Make the preview panel on wide screens only as wide as the stage and its padding, centered in its column, so the dark panel no longer leaves empty space around the stage. On phones and tablets the panel still spans the column. Load the shared stylesheet as kernel.css?v=6, bump the cache to storyline-v7 and update the README.
-• [css] Make the Storyline preview panel on wide screens hug the stage: its width follows the stage cap and padding, and it sits centered in the workspace column. On screens under 900 px it still spans the column. Update the README.</description>
+      <title>check: Load the shared helper from js.jao.life</title>
+      <link>https://updates.jao.life/#2026-12-24-1820-check-ebee82f</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1820-check-ebee82f</guid>
+      <pubDate>Thu, 24 Dec 2026 18:20:00 -0500</pubDate>
+      <description>• [check] Load the shared helper from js.jao.life — https://github.com/john0ogletree/check/commit/ebee82f9e2992dd8b09e1668089b3408a9a51036</description>
     </item>
     <item>
-      <title>December 24, 2026, 16:45 ET</title>
-      <link>https://updates.jao.life/#2026-12-24-1645</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1645</guid>
-      <pubDate>Thu, 24 Dec 2026 16:45:00 -0500</pubDate>
-      <description>• [Link-in-bio] Make the storyline.jao.life layout more compact: a smaller masthead and title, studio bar, starter cards, editor, preview, downloads and shelf, with tighter gaps and padding. Update the shared .page-storyline styles in css.jao.life/kernel.css, load the shared stylesheet as kernel.css?v=5 and bump the Storyline cache to storyline-v6. Update the Storyline and css READMEs.
-• [storyline] Make the page more compact: smaller masthead, title, studio bar, starter cards, editor, preview, downloads and shelf, with tighter gaps and padding and slightly narrower panels. Load the shared stylesheet as kernel.css?v=5, bump the cache to storyline-v6 and update the README.
-• [css] Make the Storyline layout in kernel.css more compact: a smaller masthead and title, studio bar, starter cards, editor, preview stage, downloads and shelf, with tighter gaps, padding and radii and a slightly narrower page. Text stays at 12 px or larger and tap targets stay at 44 px or larger. Update the README.</description>
+      <title>css: Move site.js to the js repo</title>
+      <link>https://updates.jao.life/#2026-12-24-1820-css-51d951b</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1820-css-51d951b</guid>
+      <pubDate>Thu, 24 Dec 2026 18:20:00 -0500</pubDate>
+      <description>• [css] Move site.js to the js repo — https://github.com/john0ogletree/css/commit/51d951b2548e6c18e819c294fc709e6cdad17f88</description>
     </item>
     <item>
-      <title>December 24, 2026, 11:03 ET</title>
-      <link>https://updates.jao.life/#2026-12-24-1103</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1103</guid>
+      <title>media: Load the shared helper from js.jao.life</title>
+      <link>https://updates.jao.life/#2026-12-24-1820-media-d19c453</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1820-media-d19c453</guid>
+      <pubDate>Thu, 24 Dec 2026 18:20:00 -0500</pubDate>
+      <description>• [media] Load the shared helper from js.jao.life — https://github.com/john0ogletree/media/commit/d19c4535c73c31a0b0e03d365e1c01e42db5a42b</description>
+    </item>
+    <item>
+      <title>midnight: Load the shared helper from js.jao.life</title>
+      <link>https://updates.jao.life/#2026-12-24-1820-midnight-759eb9f</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1820-midnight-759eb9f</guid>
+      <pubDate>Thu, 24 Dec 2026 18:20:00 -0500</pubDate>
+      <description>• [midnight] Load the shared helper from js.jao.life — https://github.com/john0ogletree/midnight/commit/759eb9f10b04484510c316441c831081d0438ff7</description>
+    </item>
+    <item>
+      <title>privacy: Load the shared helper from js.jao.life</title>
+      <link>https://updates.jao.life/#2026-12-24-1820-privacy-c851087</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1820-privacy-c851087</guid>
+      <pubDate>Thu, 24 Dec 2026 18:20:00 -0500</pubDate>
+      <description>• [privacy] Load the shared helper from js.jao.life — https://github.com/john0ogletree/privacy/commit/c8510871de31aa13d505a4a96dedf8eb49e41da6</description>
+    </item>
+    <item>
+      <title>resume: Load the shared helper from js.jao.life</title>
+      <link>https://updates.jao.life/#2026-12-24-1820-resume-47f7e59</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1820-resume-47f7e59</guid>
+      <pubDate>Thu, 24 Dec 2026 18:20:00 -0500</pubDate>
+      <description>• [resume] Load the shared helper from js.jao.life — https://github.com/john0ogletree/resume/commit/47f7e598a3b48a9eff2268665db797a1087aac5c</description>
+    </item>
+    <item>
+      <title>review: Load the shared helper from js.jao.life</title>
+      <link>https://updates.jao.life/#2026-12-24-1820-review-ea5eb5f</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1820-review-ea5eb5f</guid>
+      <pubDate>Thu, 24 Dec 2026 18:20:00 -0500</pubDate>
+      <description>• [review] Load the shared helper from js.jao.life — https://github.com/john0ogletree/review/commit/ea5eb5ff88bb6dfa9df915885d58f3c9538c5c2a</description>
+    </item>
+    <item>
+      <title>storyline: Load the shared helper from js.jao.life</title>
+      <link>https://updates.jao.life/#2026-12-24-1820-storyline-320fa86</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1820-storyline-320fa86</guid>
+      <pubDate>Thu, 24 Dec 2026 18:20:00 -0500</pubDate>
+      <description>• [storyline] Load the shared helper from js.jao.life — https://github.com/john0ogletree/storyline/commit/320fa86f28c10e0a06ee21bd5dc9096e1023ae81</description>
+    </item>
+    <item>
+      <title>video: Load the shared helper from js.jao.life</title>
+      <link>https://updates.jao.life/#2026-12-24-1820-video-f0a5ba9</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1820-video-f0a5ba9</guid>
+      <pubDate>Thu, 24 Dec 2026 18:20:00 -0500</pubDate>
+      <description>• [video] Load the shared helper from js.jao.life — https://github.com/john0ogletree/video/commit/f0a5ba96d4c623f2f2308256f3ed4aea0f972e84</description>
+    </item>
+    <item>
+      <title>js: Move site.js here and serve it at js.jao.life</title>
+      <link>https://updates.jao.life/#2026-12-24-1819-js-b19a9a6</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1819-js-b19a9a6</guid>
+      <pubDate>Thu, 24 Dec 2026 18:19:00 -0500</pubDate>
+      <description>• [js] Move site.js here and serve it at js.jao.life — https://github.com/john0ogletree/js/commit/b19a9a638ce03714901fa20150483d3a7bfb1f49</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Load the shared helper from js.jao.life</title>
+      <link>https://updates.jao.life/#2026-12-24-1819-link-in-bio-183b06b</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1819-link-in-bio-183b06b</guid>
+      <pubDate>Thu, 24 Dec 2026 18:19:00 -0500</pubDate>
+      <description>• [Link-in-bio] Load the shared helper from js.jao.life — https://github.com/john0ogletree/Link-in-bio/commit/183b06b748d36b1db34e38e5eea09f4f892ea6d6</description>
+    </item>
+    <item>
+      <title>js: Publish js.jao.life: domain, 404 page, README, changelog and updates workflow</title>
+      <link>https://updates.jao.life/#2026-12-24-1811-js-116aacb</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1811-js-116aacb</guid>
+      <pubDate>Thu, 24 Dec 2026 18:11:00 -0500</pubDate>
+      <description>• [js] Publish js.jao.life: domain, 404 page, README, changelog and updates workflow — https://github.com/john0ogletree/js/commit/116aacb484219d55561687213027eaeb328e046c</description>
+    </item>
+    <item>
+      <title>css: Make the Storyline preview panel hug the stage on wide screens</title>
+      <link>https://updates.jao.life/#2026-12-24-1803-css-ca5c104</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1803-css-ca5c104</guid>
+      <pubDate>Thu, 24 Dec 2026 18:03:00 -0500</pubDate>
+      <description>• [css] Make the Storyline preview panel hug the stage on wide screens — https://github.com/john0ogletree/css/commit/ca5c104533c333f9f05755a15c94f16bc317727e</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Log the tighter Storyline preview panel</title>
+      <link>https://updates.jao.life/#2026-12-24-1803-link-in-bio-ff7f38d</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1803-link-in-bio-ff7f38d</guid>
+      <pubDate>Thu, 24 Dec 2026 18:03:00 -0500</pubDate>
+      <description>• [Link-in-bio] Log the tighter Storyline preview panel — https://github.com/john0ogletree/Link-in-bio/commit/ff7f38d73f8b44ff567e4630657997f3a4b278d8</description>
+    </item>
+    <item>
+      <title>storyline: Fit the preview panel to the stage and load kernel.css?v=6</title>
+      <link>https://updates.jao.life/#2026-12-24-1803-storyline-2ced5b6</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1803-storyline-2ced5b6</guid>
+      <pubDate>Thu, 24 Dec 2026 18:03:00 -0500</pubDate>
+      <description>• [storyline] Fit the preview panel to the stage and load kernel.css?v=6 — https://github.com/john0ogletree/storyline/commit/2ced5b64b680c9f9394642898949cf1d717e1d60</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Log the compact Storyline layout</title>
+      <link>https://updates.jao.life/#2026-12-24-1642-link-in-bio-f3cc431</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1642-link-in-bio-f3cc431</guid>
+      <pubDate>Thu, 24 Dec 2026 16:42:00 -0500</pubDate>
+      <description>• [Link-in-bio] Log the compact Storyline layout — https://github.com/john0ogletree/Link-in-bio/commit/f3cc431b52eb5195c22b1263e613b7473d8010a6</description>
+    </item>
+    <item>
+      <title>storyline: Make the layout compact and load kernel.css?v=5</title>
+      <link>https://updates.jao.life/#2026-12-24-1642-storyline-65f495c</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1642-storyline-65f495c</guid>
+      <pubDate>Thu, 24 Dec 2026 16:42:00 -0500</pubDate>
+      <description>• [storyline] Make the layout compact and load kernel.css?v=5 — https://github.com/john0ogletree/storyline/commit/65f495c54298c3e20541c32e4faca2045d6247ed</description>
+    </item>
+    <item>
+      <title>css: Make the Storyline layout compact</title>
+      <link>https://updates.jao.life/#2026-12-24-1642-css-44dace9</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1642-css-44dace9</guid>
+      <pubDate>Thu, 24 Dec 2026 16:42:00 -0500</pubDate>
+      <description>• [css] Make the Storyline layout compact — https://github.com/john0ogletree/css/commit/44dace9e47ca6e56cde67f630e655f9040687763</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Record the Storyline title size fix</title>
+      <link>https://updates.jao.life/#2026-12-24-1103-link-in-bio-3e946b7</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1103-link-in-bio-3e946b7</guid>
       <pubDate>Thu, 24 Dec 2026 11:03:00 -0500</pubDate>
-      <description>• [Link-in-bio] Fix the Storyline masthead title size so the new large serif title shows on phones, shrink the editor heading on small screens, load the shared stylesheet as kernel.css?v=4 and bump the Storyline cache to storyline-v5.
-• [storyline] Make the big serif masthead title show at full size; a more specific .brand rule kept it at 24 px on phones. Load the shared stylesheet as kernel.css?v=4 and bump the cache to storyline-v5.
-• [css] Make the Storyline masthead title rule more specific so the large serif title shows at full size, and lower the editor heading size on small screens so it fits on one line.</description>
+      <description>• [Link-in-bio] Record the Storyline title size fix — https://github.com/john0ogletree/Link-in-bio/commit/3e946b7e3a43aefffa8ff99072b764b800c12152</description>
     </item>
     <item>
-      <title>December 24, 2026, 10:58 ET</title>
-      <link>https://updates.jao.life/#2026-12-24-1058</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1058</guid>
-      <pubDate>Thu, 24 Dec 2026 10:58:00 -0500</pubDate>
-      <description>• [Link-in-bio] Give storyline.jao.life a clearly new look: an ink masthead with a large serif title, studio bar and intro, a warm paper backdrop, an ink preview panel, cream editor and shelf cards, serif headings and field labels, round platform buttons, pill controls and a lime main download button. Update the shared .page-storyline styles and colour tokens in css.jao.life/kernel.css, the Storyline markup, manifest and meta theme colours, load the shared stylesheet as kernel.css?v=3 and bump the Storyline cache to storyline-v4. Update the Storyline and css READMEs.
-• [storyline] Give the page a clearly new look: an ink masthead with a large serif title, studio bar and intro, a warm paper backdrop, an ink preview panel, cream editor and shelf cards, serif headings, field labels and textarea, round platform buttons, pill controls and a lime main download button. Wrap the header, studio bar and intro in one .masthead section.
-• [storyline] Change the light and dark colours and the theme-color meta tags. Update the manifest colours. Load the shared stylesheet as kernel.css?v=3, bump the cache to storyline-v4 and update the README.
-• [css] Give Storyline a clearly new look in kernel.css: new light and dark colour tokens with a serif display font, an ink masthead and preview panel, a warm paper backdrop, cream editor and shelf cards, serif titles, field labels and textarea, round platform buttons, pill segmented controls, ghost buttons and download buttons, and a lime primary download button. Update the README.</description>
+      <title>storyline: Bump Storyline stylesheet to v4 and cache to storyline-v5</title>
+      <link>https://updates.jao.life/#2026-12-24-1103-storyline-937cc26</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1103-storyline-937cc26</guid>
+      <pubDate>Thu, 24 Dec 2026 11:03:00 -0500</pubDate>
+      <description>• [storyline] Bump Storyline stylesheet to v4 and cache to storyline-v5 — https://github.com/john0ogletree/storyline/commit/937cc26a58638ecdba63614be553d08cb8710532</description>
     </item>
     <item>
-      <title>December 24, 2026, 10:03 ET</title>
-      <link>https://updates.jao.life/#2026-12-24-1003</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1003</guid>
-      <pubDate>Thu, 24 Dec 2026 10:03:00 -0500</pubDate>
-      <description>• [Link-in-bio] Load the Storyline shared stylesheet as css.jao.life/kernel.css?v=2 and bump the Storyline cache to storyline-v3, so browsers show the new studio look at once instead of a cached copy. Update the Storyline README.
-• [storyline] Load the shared stylesheet as kernel.css?v=2 and bump the cache to storyline-v3, so the new studio look shows at once and browsers do not keep the old stylesheet. Update the README.</description>
+      <title>css: Keep the Storyline masthead title large</title>
+      <link>https://updates.jao.life/#2026-12-24-1103-css-33203da</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1103-css-33203da</guid>
+      <pubDate>Thu, 24 Dec 2026 11:03:00 -0500</pubDate>
+      <description>• [css] Keep the Storyline masthead title large — https://github.com/john0ogletree/css/commit/33203dace051de7f065f098af4625302388a6ae7</description>
     </item>
     <item>
-      <title>December 24, 2026, 09:29 ET</title>
-      <link>https://updates.jao.life/#2026-12-24-0929</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0929</guid>
+      <title>Link-in-bio: Record the Storyline editorial redesign</title>
+      <link>https://updates.jao.life/#2026-12-24-1059-link-in-bio-28e5b31</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1059-link-in-bio-28e5b31</guid>
+      <pubDate>Thu, 24 Dec 2026 10:59:00 -0500</pubDate>
+      <description>• [Link-in-bio] Record the Storyline editorial redesign — https://github.com/john0ogletree/Link-in-bio/commit/28e5b3123d4ce49e95e975da7e089270679797fc</description>
+    </item>
+    <item>
+      <title>storyline: Add masthead markup and bump Storyline to the new look</title>
+      <link>https://updates.jao.life/#2026-12-24-1059-storyline-222a853</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1059-storyline-222a853</guid>
+      <pubDate>Thu, 24 Dec 2026 10:59:00 -0500</pubDate>
+      <description>• [storyline] Add masthead markup and bump Storyline to the new look — https://github.com/john0ogletree/storyline/commit/222a8535e081761cba68cdbe1808c4f237f42898</description>
+    </item>
+    <item>
+      <title>css: Give Storyline a clearly new editorial studio look</title>
+      <link>https://updates.jao.life/#2026-12-24-1059-css-77577fe</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1059-css-77577fe</guid>
+      <pubDate>Thu, 24 Dec 2026 10:59:00 -0500</pubDate>
+      <description>• [css] Give Storyline a clearly new editorial studio look — https://github.com/john0ogletree/css/commit/77577fe718f32f765af9ecbd024423e435dc47fa</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Note the Storyline stylesheet cache fix</title>
+      <link>https://updates.jao.life/#2026-12-24-1001-link-in-bio-b10b2d6</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1001-link-in-bio-b10b2d6</guid>
+      <pubDate>Thu, 24 Dec 2026 10:01:00 -0500</pubDate>
+      <description>• [Link-in-bio] Note the Storyline stylesheet cache fix — https://github.com/john0ogletree/Link-in-bio/commit/b10b2d605b9b7b486f27a9092169dbaa22939397</description>
+    </item>
+    <item>
+      <title>storyline: Bust the stylesheet cache so the new look shows</title>
+      <link>https://updates.jao.life/#2026-12-24-1001-storyline-195cb56</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1001-storyline-195cb56</guid>
+      <pubDate>Thu, 24 Dec 2026 10:01:00 -0500</pubDate>
+      <description>• [storyline] Bust the stylesheet cache so the new look shows — https://github.com/john0ogletree/storyline/commit/195cb56bcb6910a572924ca9d272e97eda76eea8</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Record the Storyline look refresh</title>
+      <link>https://updates.jao.life/#2026-12-24-0929-link-in-bio-6d36dcc</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0929-link-in-bio-6d36dcc</guid>
       <pubDate>Thu, 24 Dec 2026 09:29:00 -0500</pubDate>
-      <description>• [Link-in-bio] Give storyline.jao.life a new studio look: soft gradient backdrop, rounded cards, pill controls, restyled fields, platform icons, swatches and download buttons, and a preview that stays in view on wide screens. Update the shared .page-storyline styles and colour tokens in css.jao.life/kernel.css, the Storyline meta theme colours, and bump the Storyline cache to storyline-v2. Update the Storyline and css READMEs.
-• [storyline] Give the page a new studio look: soft gradient backdrop, rounded card panels, pill segmented controls and buttons, restyled fields, platform icons, theme swatches and download buttons, and a gradient main action button. On wide screens the preview stays in view beside the editor.
-• [storyline] Update the light and dark colours and the theme-color meta tags. Bump the cache to storyline-v2 and update the README.
-• [css] Refresh the Storyline page look in kernel.css: new light and dark colour tokens, soft gradient backdrop, glass studio bar, sticky preview, rounded card panels, pill segmented controls and buttons, restyled fields, platform icons, theme swatches, downloads and shelf. Update the README.</description>
+      <description>• [Link-in-bio] Record the Storyline look refresh — https://github.com/john0ogletree/Link-in-bio/commit/6d36dcc7ebcf6f0a55328ddfc2c900ffa979c7b7</description>
     </item>
     <item>
-      <title>December 24, 2026, 09:05 ET</title>
-      <link>https://updates.jao.life/#2026-12-24-0905</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0905</guid>
-      <pubDate>Thu, 24 Dec 2026 09:05:00 -0500</pubDate>
-      <description>• [Link-in-bio] Rename the Frame tool to Storyline at storyline.jao.life and the repo john0ogletree/frame to john0ogletree/storyline. Update its title, text, file name (storyline.js), local storage keys, cache name (storyline-v1) and README. The old frame.jao.life links stop working.
-• [Link-in-bio] Update the Storyline card on jao.life with the new link and favicon, update sitemap.xml, and bump the page cache to jao-page-v39. Update the README.
-• [Link-in-bio] Move the icons, share card and screenshots from media.jao.life/frame/ to media.jao.life/storyline/ in the media repo, update its index and README, and bump its cache to media-page-v34.
-• [Link-in-bio] Rename the shared stylesheet hooks in css.jao.life/kernel.css from .page-frame to .page-storyline and .motion-off-frame to .motion-off-storyline, and update the css README.
-• [Link-in-bio] Change the updates repo sync source from frame to storyline and update its README.
-• [storyline] Rename the site from Frame to Storyline at storyline.jao.life. Change the title, heading, manifest, meta tags, share links and README.
-• [storyline] Rename frame.js to storyline.js. Change the page hooks to .page-storyline, .motion-off-storyline and .storyline-app, the local storage keys to storyline-draft-v1, storyline-look-v1 and storyline-posts-v1, and the PNG names to storyline-.
-• [storyline] Move the icons, share card and screenshots from media.jao.life/frame/ to media.jao.life/storyline/. Set the cache to storyline-v1. The old frame.jao.life links stop working.
-• [css] Rename the Frame page styles to Storyline: .page-frame to .page-storyline and .motion-off-frame to .motion-off-storyline. Update the README.</description>
+      <title>storyline: Give the page a new studio look</title>
+      <link>https://updates.jao.life/#2026-12-24-0929-storyline-e932a99</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0929-storyline-e932a99</guid>
+      <pubDate>Thu, 24 Dec 2026 09:29:00 -0500</pubDate>
+      <description>• [storyline] Give the page a new studio look — https://github.com/john0ogletree/storyline/commit/e932a99f7a45fee88ad80fd7f9ec8765f23d02e7</description>
     </item>
     <item>
-      <title>December 24, 2026, 08:56 ET</title>
-      <link>https://updates.jao.life/#2026-12-24-0856</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0856</guid>
-      <pubDate>Thu, 24 Dec 2026 08:56:00 -0500</pubDate>
-      <description>• Add a changelog check to .github/workflows/signal-updates.yml in this repo and in the ten child repos with a changelog: banner, calc, check, css, frame, midnight, privacy, resume, review and video. The workflow now runs on every push to main. If a push changes a site file (any file except .github/, README.md and CHANGELOG.md), the check fails unless CHANGELOG.md also gets a new ### HH:MM ET block. It sends the dispatch only when CHANGELOG.md changed. On a first push or a force push, it prints a warning and skips the check.
-• Update the template in templates/signal-updates.yml in the updates repo and update the README.</description>
+      <title>css: Refresh the Storyline page look</title>
+      <link>https://updates.jao.life/#2026-12-24-0929-css-8356f4d</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0929-css-8356f4d</guid>
+      <pubDate>Thu, 24 Dec 2026 09:29:00 -0500</pubDate>
+      <description>• [css] Refresh the Storyline page look — https://github.com/john0ogletree/css/commit/8356f4d94e3711d967f82760db2ab0b6cec12be6</description>
     </item>
     <item>
-      <title>December 24, 2026, 06:46 ET</title>
-      <link>https://updates.jao.life/#2026-12-24-0646</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0646</guid>
-      <pubDate>Thu, 24 Dec 2026 06:46:00 -0500</pubDate>
-      <description>• Make updates.jao.life build itself from the repo changelogs. A workflow in the updates repo, .github/workflows/sync-updates.yml, reads each source CHANGELOG.md every 15 minutes and on a repository dispatch, adds new time blocks to the page, rebuilds feed.xml with the newest 75 blocks, updates the footer date and bumps the updates-page-v21 cache when something changes.
-• Add .github/workflows/signal-updates.yml to this repo and to the ten child repos with a changelog: banner, calc, check, css, frame, midnight, privacy, resume, review and video. A change to CHANGELOG.md on main sends a repository dispatch named changelog-updated to the updates repo. The instant signal needs the UPDATES_DISPATCH_TOKEN secret in each repo; without it the workflow prints a warning and the 15-minute sync still runs. Update the README.</description>
+      <title>css: Rename the Frame page styles to Storyline</title>
+      <link>https://updates.jao.life/#2026-12-24-0911-css-211b2b2</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0911-css-211b2b2</guid>
+      <pubDate>Thu, 24 Dec 2026 09:11:00 -0500</pubDate>
+      <description>• [css] Rename the Frame page styles to Storyline — https://github.com/john0ogletree/css/commit/211b2b20441ac8068610d4a9a5dbd0d4fc89ba01</description>
     </item>
     <item>
-      <title>December 24, 2026, 05:52 ET</title>
-      <link>https://updates.jao.life/#2026-12-24-0552</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0552</guid>
-      <pubDate>Thu, 24 Dec 2026 05:52:00 -0500</pubDate>
-      <description>• Set a limit of 500 characters on the update text on frame.jao.life. The field stops at 500 characters, pasted text and opened shelf posts are cut at 500, and the counter reads x / 500. Bump the frame page cache to frame-v29.
-• Set a limit of 500 characters on the update text. The field stops at 500 characters, pasted text is cut at 500, an opened shelf post is cut at 500, the counter reads x / 500, and the starter cards stay under the limit. Update the README and bump the page cache to frame-v29.</description>
+      <title>updates: Rename the frame source repo to storyline</title>
+      <link>https://updates.jao.life/#2026-12-24-0909-updates-3620f49</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0909-updates-3620f49</guid>
+      <pubDate>Thu, 24 Dec 2026 09:09:00 -0500</pubDate>
+      <description>• [updates] Rename the frame source repo to storyline — https://github.com/john0ogletree/updates/commit/3620f49b6b4cb3879dee5f2762e687b50155d929</description>
     </item>
     <item>
-      <title>December 24, 2026, 05:47 ET</title>
-      <link>https://updates.jao.life/#2026-12-24-0547</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0547</guid>
-      <pubDate>Thu, 24 Dec 2026 05:47:00 -0500</pubDate>
-      <description>• Make the picture box on frame.jao.life shrink first when the words are long, so the words keep a minimum size of 34 px on the canvas. The box takes up to 58% of the safe zone height for short words and shrinks to 22% for long words. If the words still do not fit, they shrink more and the editor shows its small-text note. Bump the frame page cache to frame-v28.
-• Make the picture box shrink first when the words are long, so the words keep a minimum size of 34 px on the canvas. The box still takes up to 58% of the safe zone height for short words and shrinks as far as 22% for long words. If the words still do not fit at the smallest box, they shrink more and the editor shows its small-text note. Update the hint text, README and the page cache to frame-v28.</description>
+      <title>Link-in-bio: Rename Frame to Storyline at storyline.jao.life</title>
+      <link>https://updates.jao.life/#2026-12-24-0909-link-in-bio-62d8af3</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0909-link-in-bio-62d8af3</guid>
+      <pubDate>Thu, 24 Dec 2026 09:09:00 -0500</pubDate>
+      <description>• [Link-in-bio] Rename Frame to Storyline at storyline.jao.life — https://github.com/john0ogletree/Link-in-bio/commit/62d8af36ef009baaf810dd02f385f55e9554b25a</description>
     </item>
     <item>
-      <title>December 24, 2026, 05:42 ET</title>
-      <link>https://updates.jao.life/#2026-12-24-0542</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0542</guid>
-      <pubDate>Thu, 24 Dec 2026 05:42:00 -0500</pubDate>
-      <description>• Remove every submodule link from jao.life: delete the thirteen repos/ entries, the .gitmodules file and the workflow at .github/workflows/update-submodules.yml. The thirteen child repos stay as separate repos, with no pointer in this repo. Update the README for the separate repos.
-• Remove every submodule link from this repo: delete the thirteen repos/ entries, the .gitmodules file and the workflow at .github/workflows/update-submodules.yml. The thirteen child repos stay as separate repos, with no pointer in this repo. Update the README for the separate repos.</description>
+      <title>storyline: Rename Frame to Storyline at storyline.jao.life</title>
+      <link>https://updates.jao.life/#2026-12-24-0909-storyline-91a17f7</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0909-storyline-91a17f7</guid>
+      <pubDate>Thu, 24 Dec 2026 09:09:00 -0500</pubDate>
+      <description>• [storyline] Rename Frame to Storyline at storyline.jao.life — https://github.com/john0ogletree/storyline/commit/91a17f7ebd0a49d5a8d613000749f2ebf6f024c8</description>
     </item>
     <item>
-      <title>December 24, 2026, 05:32 ET</title>
-      <link>https://updates.jao.life/#2026-12-24-0532</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0532</guid>
-      <pubDate>Thu, 24 Dec 2026 05:32:00 -0500</pubDate>
-      <description>• [Link-in-bio] Add a Picture control to frame.jao.life: add an image with your post, up to 20 MB. The picture shows whole in a rounded box above the words inside the 4:5 safe zone, and the words shrink to fit below it. The picture stays on the device and is not saved in the draft, My look or the shelf. Update the Updated date on frame.jao.life to December 24, 2026 and bump its page cache to frame-v27.
-• [storyline] Update the Updated date to December 24, 2026 and bump the page cache to frame-v27.</description>
+      <title>media: Rename the Frame pictures folder to storyline</title>
+      <link>https://updates.jao.life/#2026-12-24-0908-media-12c784e</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0908-media-12c784e</guid>
+      <pubDate>Thu, 24 Dec 2026 09:08:00 -0500</pubDate>
+      <description>• [media] Rename the Frame pictures folder to storyline — https://github.com/john0ogletree/media/commit/12c784e2574d4542d45ea6e73c1a8ad23e8a4bbf</description>
     </item>
     <item>
-      <title>December 24, 2026, 05:06 ET</title>
-      <link>https://updates.jao.life/#2026-12-24-0506</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0506</guid>
-      <pubDate>Thu, 24 Dec 2026 05:06:00 -0500</pubDate>
-      <description>• Move pointer updates to one workflow in this repo, .github/workflows/update-submodules.yml. It now runs every five minutes, and can still be started by hand. It uses only the built-in token of this repo.
-• Remove the workflow .github/workflows/update-root-submodule.yml from all thirteen child repos, remove the ROOT_DEPLOY_KEY secret from each child repo, and delete the deploy key "Submodule pointer updates" in this repo. The same private key is no longer saved in any child repo. Update the README.</description>
+      <title>video: Fail a push that changes site files without a new changelog entry</title>
+      <link>https://updates.jao.life/#2026-12-24-0857-video-8d11354</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-video-8d11354</guid>
+      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
+      <description>• [video] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/video/commit/8d113541bdd0df6a014f9880c17c13f8adf9590d</description>
     </item>
     <item>
-      <title>December 24, 2026, 04:58 ET</title>
-      <link>https://updates.jao.life/#2026-12-24-0458</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0458</guid>
-      <pubDate>Thu, 24 Dec 2026 04:58:00 -0500</pubDate>
-      <description>• Make the child workflow at .github/workflows/update-root-submodule.yml fail when this repo has no repos/&lt;name&gt; submodule entry, so a wrong folder name cannot add a new pointer by mistake.
-• Add a daily run at 11:23 UTC (6:23 ET) to .github/workflows/update-submodules.yml. If a run fails, the workflow opens an issue titled "Submodule pointer update failed" with a link to the run log, or adds a comment to the open issue if there is one. Update the README for both workflows.</description>
+      <title>review: Fail a push that changes site files without a new changelog entry</title>
+      <link>https://updates.jao.life/#2026-12-24-0857-review-598e4a0</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-review-598e4a0</guid>
+      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
+      <description>• [review] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/review/commit/598e4a0f5023076e46b154ac1727f2c68f7fde1e</description>
     </item>
     <item>
-      <title>December 24, 2026, 04:10 ET</title>
-      <link>https://updates.jao.life/#2026-12-24-0410</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0410</guid>
-      <pubDate>Thu, 24 Dec 2026 04:10:00 -0500</pubDate>
-      <description>• Add a workflow at .github/workflows/update-root-submodule.yml to each of the thirteen child repos. When main changes in a child repo, it moves that repo's repos/ pointer in this repo right away. It uses the deploy key "Submodule pointer updates" in this repo; the private key is the ROOT_DEPLOY_KEY secret in each child repo.
-• Remove the 15-minute schedule from .github/workflows/update-submodules.yml, so it now runs only on a manual run. Update the README for both workflows.</description>
+      <title>resume: Fail a push that changes site files without a new changelog entry</title>
+      <link>https://updates.jao.life/#2026-12-24-0857-resume-6447481</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-resume-6447481</guid>
+      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
+      <description>• [resume] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/resume/commit/64474816082e210cba96d46265c10bd98055ce24</description>
     </item>
     <item>
-      <title>December 24, 2026, 03:55 ET</title>
-      <link>https://updates.jao.life/#2026-12-24-0355</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0355</guid>
-      <pubDate>Thu, 24 Dec 2026 03:55:00 -0500</pubDate>
-      <description>• Add a GitHub Actions workflow at .github/workflows/update-submodules.yml that moves the thirteen repos/ submodule pointers to the latest commit on each child repo's main branch. It runs every 15 minutes and can be started by hand. Update the README for the workflow.</description>
+      <title>privacy: Fail a push that changes site files without a new changelog entry</title>
+      <link>https://updates.jao.life/#2026-12-24-0857-privacy-db68d1f</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-privacy-db68d1f</guid>
+      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
+      <description>• [privacy] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/privacy/commit/db68d1f2de1cfb24d7be71fa59a4ad55eabd6954</description>
     </item>
     <item>
-      <title>December 24, 2026, 03:50 ET</title>
-      <link>https://updates.jao.life/#2026-12-24-0350</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0350</guid>
-      <pubDate>Thu, 24 Dec 2026 03:50:00 -0500</pubDate>
-      <description>• Add the other thirteen repos as git submodules under repos/: banner, calc, check, css, frame, media, midnight, privacy, resume, review, Tip, updates and video. Update the README for the submodules and the clone and update steps.</description>
+      <title>midnight: Fail a push that changes site files without a new changelog entry</title>
+      <link>https://updates.jao.life/#2026-12-24-0857-midnight-693e922</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-midnight-693e922</guid>
+      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
+      <description>• [midnight] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/midnight/commit/693e9224df4e915cb181a10df14e5cd91381f8a6</description>
     </item>
     <item>
-      <title>December 24, 2026, 00:48 ET</title>
-      <link>https://updates.jao.life/#2026-12-24-0048</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0048</guid>
-      <pubDate>Thu, 24 Dec 2026 00:48:00 -0500</pubDate>
-      <description>• [Link-in-bio] Remove the optional date field from review.jao.life: no date on cards or review pages, no month headings, no reviews-by-year line, no datePublished in the Review data and no date sorting. The default sort is now Title A–Z, then Highest rated and Lowest rated. Bump the review cache to review-page-v18.
-• [review] Remove the optional date field: take out the date on cards and review pages, the month headings, the reviews-by-year line, the datePublished field in the Review data and date sorting. The list now sorts by Title A–Z by default, then Highest rated and Lowest rated.
-• [review] Bump the cache to review-page-v18.</description>
+      <title>storyline: Fail a push that changes site files without a new changelog entry</title>
+      <link>https://updates.jao.life/#2026-12-24-0857-storyline-788367e</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-storyline-788367e</guid>
+      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
+      <description>• [storyline] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/storyline/commit/788367ec4a613083ff4f22542e1e0222cc421534</description>
     </item>
     <item>
-      <title>December 24, 2026, 00:42 ET</title>
-      <link>https://updates.jao.life/#2026-12-24-0042</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0042</guid>
-      <pubDate>Thu, 24 Dec 2026 00:42:00 -0500</pubDate>
-      <description>• [Link-in-bio] Fix the share, copy and image links on the review pages of review.jao.life, so each link has one slash, as in https://review.jao.life/r/frasier-1993-2004/. Bump the review cache to review-page-v17.
-• [review] Fix the share, copy and image links on the review pages, so each link has one slash, as in https://review.jao.life/r/frasier-1993-2004/.
-• [review] Bump the cache to review-page-v17.</description>
+      <title>css: Fail a push that changes site files without a new changelog entry</title>
+      <link>https://updates.jao.life/#2026-12-24-0857-css-8031870</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-css-8031870</guid>
+      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
+      <description>• [css] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/css/commit/8031870530c9471a0bdf403c886e2a2c3f5e4573</description>
     </item>
     <item>
-      <title>December 24, 2026, 00:29 ET</title>
-      <link>https://updates.jao.life/#2026-12-24-0029</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0029</guid>
-      <pubDate>Thu, 24 Dec 2026 00:29:00 -0500</pubDate>
-      <description>• [Link-in-bio] Add a static page for each review on review.jao.life at r/frasier-1993-2004/ and r/avengers-doomsday-2026/. Each page has the review title, summary, cover picture and Review data in its HTML, so a shared review link shows the review card. Links and share buttons now use these pages, and review.html?slug= still works. Bump the review cache to review-page-v16.
-• [Link-in-bio] Add sitemap.xml and robots.txt to review.jao.life. Give each review feed item a link to its page and a pubDate. Show part scores with one decimal place, so 1.0 reads "1.0 / 5".
-• [Link-in-bio] Update the Updated date on review.jao.life to December 24, 2026.
-• [review] Add a static page for each review at r/frasier-1993-2004/ and r/avengers-doomsday-2026/, with the review title, summary, cover picture and Review data in the HTML, so a shared review link shows the review card. List and share links now use these pages, and review.html?slug= still works. Add the pages to the offline cache and bump it to review-page-v16.
-• [review] Add sitemap.xml and robots.txt. Give each review feed item a link to its page and a pubDate.
-• [review] Show part scores with one decimal place, so 1.0 reads "1.0 / 5".
-• [review] Update the Updated date to December 24, 2026.</description>
+      <title>check: Fail a push that changes site files without a new changelog entry</title>
+      <link>https://updates.jao.life/#2026-12-24-0857-check-c594010</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-check-c594010</guid>
+      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
+      <description>• [check] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/check/commit/c594010144f0aa2688ae4b4cfe789d886958f2f1</description>
     </item>
     <item>
-      <title>December 23, 2026, 22:25 ET</title>
-      <link>https://updates.jao.life/#2026-12-23-2225</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-23-2225</guid>
-      <pubDate>Wed, 23 Dec 2026 22:25:00 -0500</pubDate>
-      <description>• [Link-in-bio] Add part scores to the Frasier and Avengers: Doomsday reviews on review.jao.life, so the Score by part table shows on both review pages. Bump the review cache to review-page-v15.
-• [review] Add scores to the Frasier and Avengers: Doomsday reviews, so the Score by part table shows on both review pages. Frasier: Writing 5 / 5, Cast 5 / 5, Comedy 4.8 / 5, Heart 4.6 / 5. Avengers: Doomsday: Story 0.8 / 5, Characters 1.5 / 5, Action 1.2 / 5, Visuals 1.0 / 5.
-• [review] Bump the cache to review-page-v15.</description>
+      <title>calc: Fail a push that changes site files without a new changelog entry</title>
+      <link>https://updates.jao.life/#2026-12-24-0857-calc-a3e4007</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-calc-a3e4007</guid>
+      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
+      <description>• [calc] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/calc/commit/a3e4007a6f085dade2ec3fe55d531132f3128aff</description>
     </item>
     <item>
-      <title>December 23, 2026, 21:45 ET</title>
-      <link>https://updates.jao.life/#2026-12-23-2145</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-23-2145</guid>
-      <pubDate>Wed, 23 Dec 2026 21:45:00 -0500</pubDate>
-      <description>• [Link-in-bio] Fix the kind headings on the Best of page on review.jao.life and bump the review cache to review-page-v14.
-• [review] Fix the kind headings on the Best of page, so Movies and TV show above their top review.
-• [review] Bump the cache to review-page-v14.</description>
+      <title>banner: Fail a push that changes site files without a new changelog entry</title>
+      <link>https://updates.jao.life/#2026-12-24-0857-banner-0d01047</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-banner-0d01047</guid>
+      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
+      <description>• [banner] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/banner/commit/0d01047535d97d338e74db12eafe9a5ef2aff72a</description>
     </item>
     <item>
-      <title>December 23, 2026, 21:40 ET</title>
-      <link>https://updates.jao.life/#2026-12-23-2140</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-23-2140</guid>
-      <pubDate>Wed, 23 Dec 2026 21:40:00 -0500</pubDate>
-      <description>• [Link-in-bio] Add text size buttons, reading time, a reading progress bar, previous and next review links, related reviews, a spoiler fold, sort chips, a 4 stars and up filter, a / search key chip, a Clear search button, reviews-by-year and month headings, Copy review and Share image buttons, card Share buttons, a listening outline, the Best of page at best.html, the RSS feed at feed.xml, optional part scores, Review structured data and print styles to review.jao.life.
-• [Link-in-bio] Add the matching .page-review styles to css.jao.life/kernel.css and bump the review cache to review-page-v13.
-• [css] Add .page-review styles for the new review features: .review-card-link (card text link beside the Share button), .review-search-key (/ key chip), .review-month (month and Best of headings), .review-empty .site-btn (Clear search), .review-progress (reading progress bar), .review-spoiler (spoiler fold), .review-scores (score-by-part table), .review-article-actions (Copy review and Share image), .review-article-nav (previous and next links), .review-related (related reviews), .review-reading (listening outline), .review-best-group (Best of groups), .text-size-switch and the Small and Large text size rules.
-• [css] Add print styles for the review pages, so buttons, navigation and the banner stay off paper, and note the new pieces in the README.
-• [review] Add Small, Medium and Large text size buttons to the footer on every page, saved in this browser only under jao-review-text.
-• [review] Add a reading time beside the date, a thin reading progress bar at the top, previous and next review links, up to three related reviews of the same kind, and a spoiler fold when a review sets spoiler: true.
-• [review] Add sort chips (Newest, Oldest, Highest rated, Lowest rated), a 4 stars and up filter, a / key chip in the search box, a Clear search button, a reviews-by-year line and month headings in the list.
-• [review] Add Copy review and Share image buttons at the end of each review. Share image draws a 9:16 review card and shares it as a file where the phone allows it, or saves a PNG file where it does not.
-• [review] Add a Share button on each review card, and outline the part of the review that Listen to review is reading aloud where the browser reports word positions.
-• [review] Add the Best of page at best.html and the RSS feed at feed.xml, with links from the pages and the feed link in the page heads.
-• [review] Add an optional scores field for a Score by part table, and a Review block of structured data on each review page.
-• [review] Add print styles for the review pages.
-• [review] Bump the cache to review-page-v13.</description>
+      <title>updates: Add a changelog check to the source repo workflow</title>
+      <link>https://updates.jao.life/#2026-12-24-0857-updates-b812dc4</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-updates-b812dc4</guid>
+      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
+      <description>• [updates] Add a changelog check to the source repo workflow — https://github.com/john0ogletree/updates/commit/b812dc4104f0233e896a6b92680dae7d6b1edc65</description>
     </item>
     <item>
-      <title>December 23, 2026, 21:25 ET</title>
-      <link>https://updates.jao.life/#2026-12-23-2125</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-23-2125</guid>
-      <pubDate>Wed, 23 Dec 2026 21:25:00 -0500</pubDate>
-      <description>• [Link-in-bio] Add a Listen to review button in the review title row on review.jao.life, beside the Share this review button. It reads the review aloud with the browser's built-in speech voice, with no network request from the site, and hides on a browser with no speech. Bump the review cache to review-page-v12.
-• [review] Add a Listen to review button beside the title, in the same row as the Share this review button. It reads the title, summary, details and body aloud with the browser's built-in speech voice, changes to Stop listening while it speaks, and stops when the page is left. It stays hidden on a browser with no speech.
-• [review] Bump the cache to review-page-v12.</description>
+      <title>Link-in-bio: Fail a push that changes site files without a new changelog entry</title>
+      <link>https://updates.jao.life/#2026-12-24-0857-link-in-bio-95da6e7</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-link-in-bio-95da6e7</guid>
+      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
+      <description>• [Link-in-bio] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/Link-in-bio/commit/95da6e74cd029574af5b622027fcebd1e1ca2525</description>
     </item>
     <item>
-      <title>December 23, 2026, 21:20 ET</title>
-      <link>https://updates.jao.life/#2026-12-23-2120</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-23-2120</guid>
-      <pubDate>Wed, 23 Dec 2026 21:20:00 -0500</pubDate>
-      <description>• [Link-in-bio] Put the review title and the Share this review button in one row at the top of each review article on review.jao.life.
-• [Link-in-bio] Add .review-article-title-row in css.jao.life/kernel.css and bump the review cache to review-page-v11.
-• [css] Add .review-article-title-row under .page-review, so the review title and the Share this review button share one row. The title shrinks and the button wraps below when the row is full. Remove the space and border from .review-article-share.
-• [review] Put the review title and the Share this review button in one row at the top of each review. The button sits beside the title and wraps below it when the row is full.
-• [review] Bump the cache to review-page-v11.</description>
+      <title>video: Signal the updates repo when the changelog changes</title>
+      <link>https://updates.jao.life/#2026-12-24-0648-video-a48e3fc</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0648-video-a48e3fc</guid>
+      <pubDate>Thu, 24 Dec 2026 06:48:00 -0500</pubDate>
+      <description>• [video] Signal the updates repo when the changelog changes — https://github.com/john0ogletree/video/commit/a48e3fcf0d701e8ec6efc51154a33bf0822607d9</description>
     </item>
     <item>
-      <title>December 23, 2026, 21:15 ET</title>
-      <link>https://updates.jao.life/#2026-12-23-2115</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-23-2115</guid>
-      <pubDate>Wed, 23 Dec 2026 21:15:00 -0500</pubDate>
-      <description>• [Link-in-bio] Move the Share this review button to the top of each review article on review.jao.life, above the title.
-• [Link-in-bio] Move the .review-article-share row in css.jao.life/kernel.css to match and bump the review cache to review-page-v10.
-• [css] Move the .review-article-share row to the top of each review article: a bottom border and space below it, in place of the top border and space above.
-• [review] Move the Share this review button to the top of each review article, above the title.
-• [review] Bump the cache to review-page-v10.</description>
+      <title>review: Signal the updates repo when the changelog changes</title>
+      <link>https://updates.jao.life/#2026-12-24-0648-review-100e5fd</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0648-review-100e5fd</guid>
+      <pubDate>Thu, 24 Dec 2026 06:48:00 -0500</pubDate>
+      <description>• [review] Signal the updates repo when the changelog changes — https://github.com/john0ogletree/review/commit/100e5fd20aaab59eb7d60b3e25f3b815ea21d5cc</description>
     </item>
     <item>
-      <title>December 23, 2026, 20:40 ET</title>
-      <link>https://updates.jao.life/#2026-12-23-2040</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-23-2040</guid>
-      <pubDate>Wed, 23 Dec 2026 20:40:00 -0500</pubDate>
-      <description>• [Link-in-bio] Add a Share this review button at the end of each review article on review.jao.life. It shares the review link and title, with a copy fallback.
-• [Link-in-bio] Add .review-article-share styles under .page-review in css.jao.life/kernel.css and bump the review cache to review-page-v9.
-• [css] Add .review-article-share under .page-review for the Share this review row at the end of each review article, and note it in the README.
-• [review] Add a Share this review button at the end of each review article. It shares the review link and title, with a copy fallback.
-• [review] Bump the cache to review-page-v9.</description>
+      <title>resume: Signal the updates repo when the changelog changes</title>
+      <link>https://updates.jao.life/#2026-12-24-0648-resume-a77fbb5</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0648-resume-a77fbb5</guid>
+      <pubDate>Thu, 24 Dec 2026 06:48:00 -0500</pubDate>
+      <description>• [resume] Signal the updates repo when the changelog changes — https://github.com/john0ogletree/resume/commit/a77fbb5f3ce5eea75a72c41e6705b0bab380cd12</description>
     </item>
     <item>
-      <title>December 23, 2026, 20:00 ET</title>
-      <link>https://updates.jao.life/#2026-12-23-2000</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-23-2000</guid>
-      <pubDate>Wed, 23 Dec 2026 20:00:00 -0500</pubDate>
-      <description>• [Link-in-bio] Add cover art for the Frasier review at media.jao.life/review/covers/frasier.jpg (1200 × 675), from a cast photo of the show. List it on media.jao.life and keep it in the media offline cache. Bump the media cache to media-page-v33 and update the media Updated date to December 23, 2026.
-• [Link-in-bio] Show the cover on the Frasier review card and page on review.jao.life, and bump the review cache to review-page-v8.
-• [review] Add cover art for the Frasier review at https://media.jao.life/review/covers/frasier.jpg.
-• [review] Bump the cache to review-page-v8.</description>
+      <title>privacy: Signal the updates repo when the changelog changes</title>
+      <link>https://updates.jao.life/#2026-12-24-0648-privacy-9860421</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0648-privacy-9860421</guid>
+      <pubDate>Thu, 24 Dec 2026 06:48:00 -0500</pubDate>
+      <description>• [privacy] Signal the updates repo when the changelog changes — https://github.com/john0ogletree/privacy/commit/986042166e1185e07f2d71172b63c9ac3e9ea054</description>
     </item>
     <item>
-      <title>December 23, 2026, 19:55 ET</title>
-      <link>https://updates.jao.life/#2026-12-23-1955</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-23-1955</guid>
-      <pubDate>Wed, 23 Dec 2026 19:55:00 -0500</pubDate>
-      <description>• [Link-in-bio] Add a TV review of Frasier (1993–2004), rated 4.8 / 5, with the summary "The Golden Standard of the Sophisticated Farce", section headings and bullet lists, to review.jao.life.
-• [Link-in-bio] Update the Updated date on review.jao.life to December 23, 2026 and bump the review cache to review-page-v7.
-• [review] Add a TV review of Frasier (1993–2004), rated 4.8 / 5, with the summary "The Golden Standard of the Sophisticated Farce".
-• [review] Update the Updated date to December 23, 2026 and bump the cache to review-page-v7.</description>
+      <title>midnight: Signal the updates repo when the changelog changes</title>
+      <link>https://updates.jao.life/#2026-12-24-0648-midnight-5d16928</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0648-midnight-5d16928</guid>
+      <pubDate>Thu, 24 Dec 2026 06:48:00 -0500</pubDate>
+      <description>• [midnight] Signal the updates repo when the changelog changes — https://github.com/john0ogletree/midnight/commit/5d1692858275d704021ee792a4874bb4db4498bf</description>
     </item>
     <item>
-      <title>December 22, 2026, 01:12 ET</title>
-      <link>https://updates.jao.life/#2026-12-22-0112</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-22-0112</guid>
-      <pubDate>Tue, 22 Dec 2026 01:12:00 -0500</pubDate>
-      <description>• [Link-in-bio] Move the Updates page and RSS feed into a new updates repo at updates.jao.life: the page is at the root of that site and the feed is at https://updates.jao.life/feed.xml. Remove updates/ from the jao.life repo.
-• [Link-in-bio] Point the Updates card, the RSS link and the footer link on jao.life, the footers and 404 pages of every site, the sitemap and the README at updates.jao.life. Add updates.jao.life to the privacy policy.
-• [Link-in-bio] Add a web manifest, offline worker (updates-page-v1), 404 page, README and changelog to the updates repo. Bump the page caches: jao-page-v38, calc-page-v16, origin-checker-v34, frame-v24, media-page-v32, midnight-page-v12, privacy-page-v28, resume-page-v16, review-page-v6, video-v19. Update the Updated dates to December 22, 2026.
-• [Link-in-bio] Move the Updates page and RSS feed into a new updates repo at updates.jao.life. The page is at the root of that site and the feed is at updates.jao.life/feed.xml. Remove updates/ from this repo.
-• [storyline] Point the Updates link in the footer and 404.html at updates.jao.life, and update the Updated date to December 22, 2026.
-• [storyline] Bump the page cache to frame-v24.
-• [css] Point the Updates link in 404.html at updates.jao.life.
-• [review] Point the Updates links in the footers of index.html, review.html and 404.html at updates.jao.life.
-• [review] Bump the review cache to review-page-v6.
-• [calc] Bump the page cache to calc-page-v16.
-• [check] Bump the page cache to origin-checker-v34.
-• [midnight] Bump the page cache to midnight-page-v12.
-• [privacy] Add updates.jao.life to the list of sites this policy covers, point the Updates link in the footer and 404.html at updates.jao.life, and update the last-updated and footer dates to 22 December 2026.
-• [privacy] Bump the page cache to privacy-page-v28.
-• [resume] Bump the page cache to resume-page-v16.
-• [video] Bump the page cache to video-v19.</description>
+      <title>storyline: Signal the updates repo when the changelog changes</title>
+      <link>https://updates.jao.life/#2026-12-24-0648-storyline-6a7ff12</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0648-storyline-6a7ff12</guid>
+      <pubDate>Thu, 24 Dec 2026 06:48:00 -0500</pubDate>
+      <description>• [storyline] Signal the updates repo when the changelog changes — https://github.com/john0ogletree/storyline/commit/6a7ff12795225a76ccb6788634cc9c76c3417be2</description>
     </item>
     <item>
-      <title>December 22, 2026, 00:22 ET</title>
-      <link>https://updates.jao.life/#2026-12-22-0022</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-22-0022</guid>
-      <pubDate>Tue, 22 Dec 2026 00:22:00 -0500</pubDate>
-      <description>• [Link-in-bio] Remove the date from the Avengers: Doomsday review on review.jao.life, make the review date field optional, and bump the review cache to review-page-v5.
-• [Link-in-bio] Update the Updated date on review.jao.life, jao.life and the Updates page to December 22, 2026, update the READMEs, and bump the jao.life page cache to jao-page-v37.
-• [review] Remove the date field from the Avengers: Doomsday review, so the card and the review page no longer show a date.
-• [review] Make the date field optional in the docs and bump the review cache to review-page-v5.</description>
+      <title>css: Signal the updates repo when the changelog changes</title>
+      <link>https://updates.jao.life/#2026-12-24-0648-css-8d30141</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0648-css-8d30141</guid>
+      <pubDate>Thu, 24 Dec 2026 06:48:00 -0500</pubDate>
+      <description>• [css] Signal the updates repo when the changelog changes — https://github.com/john0ogletree/css/commit/8d30141a16fccaf8736bf463f8d1e52b184f1a30</description>
     </item>
     <item>
-      <title>December 21, 2026, 23:58 ET</title>
-      <link>https://updates.jao.life/#2026-12-21-2358</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-21-2358</guid>
-      <pubDate>Mon, 21 Dec 2026 23:58:00 -0500</pubDate>
-      <description>• [Link-in-bio] Remove the "How I review" box from review.jao.life and delete the unused .page-review .review-note rules from css.jao.life/kernel.css.
-• [Link-in-bio] Bump the review cache to review-page-v4 and update the review README and changelogs.
-• [css] Remove the unused .page-review .review-note rules after the "How I review" box was removed from review.jao.life.
-• [review] Remove the "How I review" box from the home page.
-• [review] Bump the review cache to review-page-v4.</description>
+      <title>check: Signal the updates repo when the changelog changes</title>
+      <link>https://updates.jao.life/#2026-12-24-0648-check-01c12aa</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0648-check-01c12aa</guid>
+      <pubDate>Thu, 24 Dec 2026 06:48:00 -0500</pubDate>
+      <description>• [check] Signal the updates repo when the changelog changes — https://github.com/john0ogletree/check/commit/01c12aabf27ed484cce96a90d3b9194eeac7f3c0</description>
     </item>
     <item>
-      <title>December 21, 2026, 23:45 ET</title>
-      <link>https://updates.jao.life/#2026-12-21-2345</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-21-2345</guid>
-      <pubDate>Mon, 21 Dec 2026 23:45:00 -0500</pubDate>
-      <description>• [Link-in-bio] Add cover image support to review.jao.life: a review can set cover to a URL on media.jao.life. The card and the top of the review show it in a 16:9 frame.
-• [Link-in-bio] Add cover art for Avengers: Doomsday at media.jao.life/review/covers/avengers-doomsday.jpg, list it on media.jao.life and keep it in the media offline cache. Bump the media cache to media-page-v31.
-• [Link-in-bio] Add .review-card-cover and .review-article-cover styles to css.jao.life/kernel.css. Bump the review cache to review-page-v3 and update the review repo README and changelogs.
-• [css] Add .review-card-cover and .review-article-cover styles under .page-review, so review cover art keeps a 16:9 shape and rounded edges on the card and at the top of the review. Note the cover art in the README.
-• [review] Add cover image support: a review can set cover to a URL on media.jao.life. The card and the top of the review show it in a 16:9 frame.
-• [review] Add cover art for Avengers: Doomsday at media/review/covers/avengers-doomsday.jpg in the media repo, and use it on the review.
-• [review] Bump the review cache to review-page-v3.</description>
-    </item>
-    <item>
-      <title>December 21, 2026, 23:25 ET</title>
-      <link>https://updates.jao.life/#2026-12-21-2325</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-21-2325</guid>
-      <pubDate>Mon, 21 Dec 2026 23:25:00 -0500</pubDate>
-      <description>• [Link-in-bio] Add the first review to review.jao.life: the movie Avengers: Doomsday, rated 1.3 / 5, with the summary "How to Dismantle a Legacy in Real Time", section headings, bullet lists and a spoiler note at the top.
-• [Link-in-bio] Let review ratings have one decimal place, show the review summary under the title, and show section headings and bullet lists in the review body. Add .review-article-summary, heading and bullet list styles to css.jao.life/kernel.css.
-• [Link-in-bio] Bump the review cache to review-page-v2 and update the review repo README, css README and changelogs.
-• [css] Add .review-article-summary and heading and bullet list styles for the single review view under .page-review. Make the last list end without extra bottom space, and note the summary, headings and lists in the README.
-• [review] Add the first review: the movie Avengers: Doomsday, rated 1.3 / 5, with the summary "How to Dismantle a Legacy in Real Time", section headings, bullet lists and a spoiler note at the top.
-• [review] Let ratings have one decimal place. Show the summary under the review title, and show section headings and bullet lists in the review body.
-• [review] Bump the review cache to review-page-v2.</description>
-    </item>
-    <item>
-      <title>December 21, 2026, 15:20 ET</title>
-      <link>https://updates.jao.life/#2026-12-21-1520</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-21-1520</guid>
-      <pubDate>Mon, 21 Dec 2026 15:20:00 -0500</pubDate>
-      <description>• [Link-in-bio] Add a new review repo and the review site at review.jao.life for movie, TV, book, game and music reviews. It has a review list with search and category filter chips, a single review page at review.html?slug=, an empty state until the first review is added, the shared footer, banner, tip card, theme switch, 404 page, web manifest and offline worker. The reviews live in reviews.js in that repo.
-• [Link-in-bio] Add Reviews page styles to css.jao.life/kernel.css and a review favicon, app icons and share card at media.jao.life/review/. List them on media.jao.life and bump its cache to media-page-v30.
-• [Link-in-bio] Add a Reviews card to jao.life, list the new repo in the README, add review.jao.life to sitemap.xml, and cover it in the privacy policy. Bump the privacy cache to privacy-page-v27 and the jao.life page cache to jao-page-v36.
-• [Link-in-bio] Update the Updated date on the media page and the privacy policy to December 21, 2026.
-• [css] Add .page-review rules for review.jao.life: the page background and link page colours, the header with icon, search box, category chips, review cards with rating stars, the empty state and the single review view with body paragraphs and back link. The rules reuse the link page light and dark tokens and stay in the utilities layer.
-• [review] Add the review site at review.jao.life: a home page with search and category filter chips (Movies, TV, Books, Games, Music and Other), and a single review page at review.html?slug=.
-• [review] Add reviews.js to hold the reviews, and app.js to build the review list, cards, ratings, dates, single review view and not-found message. The list starts empty and shows a "No reviews yet" note until the first review is added.
-• [review] Add the shared footer, banner, tip card, theme switch, 404 page, web manifest and offline service worker (review-page-v1).
-• [review] Add the Reviews page styles to css.jao.life/kernel.css in the css repo.
-• [review] Add the review favicon, app icons and share card to the media repo at media.jao.life/review/.
-• [review] Add a Reviews card to jao.life, list the site in the root README and sitemap, and cover it in the privacy policy.
-• [privacy] Add review.jao.life to the list of sites this policy covers, and update the last-updated and footer dates to 21 December 2026.
-• [privacy] Bump the page cache to privacy-page-v27.</description>
-    </item>
-    <item>
-      <title>December 21, 2026, 14:45 ET</title>
-      <link>https://updates.jao.life/#2026-12-21-1445</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-21-1445</guid>
-      <pubDate>Mon, 21 Dec 2026 14:45:00 -0500</pubDate>
-      <description>• [Link-in-bio] Add a Christmas countdown to the banner strip. From 1 December to 25 December the strip shows a line above the Android notice, such as Christmas is in 4 days, 5 hours, 14 minutes. It updates every 30 seconds, shows Merry Christmas on 25 December, and hides outside December. Add .jao-banner-count to css.jao.life/kernel.css.
-• [Link-in-bio] Update the Updated date on jao.life, the Updates page and the README to December 21, 2026, and bump the jao.life page cache to jao-page-v35.
-• [css] Add .jao-banner-count for the Christmas countdown line at the top of the banner strip: bold white text at 12 px or more, with tighter top padding on short screens and tighter side padding on 240 px phones.
-• [banner] Add a Christmas countdown line above the notice from 1 December to 25 December, such as Christmas is in 4 days, 5 hours, 14 minutes, and Merry Christmas on 25 December. It updates every 30 seconds and hides outside December.
-• [banner] Add .jao-banner-count styles in css.jao.life/kernel.css and note the countdown in the README.</description>
-    </item>
-    <item>
-      <title>December 20, 2026, 22:10 ET</title>
-      <link>https://updates.jao.life/#2026-12-20-2210</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-20-2210</guid>
-      <pubDate>Sun, 20 Dec 2026 22:10:00 -0500</pubDate>
-      <description>• Add a contact bar to jao.life under the Resume card: an Email me link to the public email address and a Copy email button that copies it and flashes Email copied.
-• Add an Updates card to jao.life and a public Updates page at jao.life/updates/ built from this changelog file: every day and time block, newest first, with a link to the RSS feed. Add updates/feed.xml (RSS 2.0) and an RSS link in the head of jao.life and the Updates page.
-• Add filter chips above the link cards on jao.life: All, Projects, Social and Support. The chips work together with the search box, and each card now has a data-group.
-• Add a shared footer to jao.life and every site: an About this site note, an Updated December 20, 2026 line, links to jao.life, Updates and the privacy policy, and an Auto, Light and Dark theme switch. The switch is part of the shared site script at css.jao.life/site.js and saves the choice in this browser only, under jao-theme in local storage.
-• Add Share this page buttons (native share sheet with a copy link fallback) to frame.jao.life, midnight.jao.life, video.jao.life, media.jao.life and tip.jao.life.
-• Add 404.html to jao.life and every site, using the shared not-found page from css.jao.life.
-• Add robots.txt and sitemap.xml to jao.life, with the sitemap listing jao.life, Updates and every site.
-• Add a Person entry in JSON-LD to jao.life and resume.jao.life, with the name, job title, public email and social links.
-• Make tip.jao.life a real page: title, description, share card and a how-to page with three steps and a Send a tip button that opens the tip dialog. Add media/tip/og.png as its 1200 x 630 share card and list it on media.jao.life.
-• Add Save as PDF, Copy email and an Open to work line to resume.jao.life. Add a paragraph about the saved theme choice to privacy.jao.life. Add the About note, updated date and footer to check.jao.life, calc.jao.life, frame.jao.life, midnight.jao.life, video.jao.life, media.jao.life and tip.jao.life, and the link home that check, resume and Tip were missing.
-• Bump the page caches: jao-page-v34, resume-page-v15, privacy-page-v26, origin-checker-v33, calc-page-v15, frame-v23, midnight-page-v11, video-v18, media-page-v29. Tip has no service worker.
-• Add shared page pieces to css.jao.life: manual light and dark theme overrides in kernel.css, .site-foot, .theme-switch, .site-btn, .filter-chip, .contact-bar, .error-page and .updates-page, plus site.js for the theme switch, copy, share and print buttons, and the shared 404.html.
-• Every page loads one small shared script from css.jao.life and allows it in its content security policy. The pages still have no cookies, no accounts, no tracking and no build step.</description>
-    </item>
-    <item>
-      <title>December 20, 2026, 19:51 ET</title>
-      <link>https://updates.jao.life/#2026-12-20-1951</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-20-1951</guid>
-      <pubDate>Sun, 20 Dec 2026 19:51:00 -0500</pubDate>
-      <description>• Make the Tip repo fully vanilla: delete package.json and the jsdom tests, so there is no npm, no build step and no server. The widget is still one plain script, tip.embed.js, loaded with one script tag.
-• Update the Tip README: drop the Tests section and note that the files are plain static files.</description>
-    </item>
-    <item>
-      <title>December 20, 2026, 19:43 ET</title>
-      <link>https://updates.jao.life/#2026-12-20-1943</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-20-1943</guid>
-      <pubDate>Sun, 20 Dec 2026 19:43:00 -0500</pubDate>
-      <description>• Make the backdrop behind the tip dialog much lighter, so the page it sits on stays visible: a 10% tint in both themes and no blur. The dialog keeps its solid surface, border and shadow.
-• Bump the tip widget to version 4.0.1.</description>
-    </item>
-    <item>
-      <title>December 20, 2026, 19:37 ET</title>
-      <link>https://updates.jao.life/#2026-12-20-1937</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-20-1937</guid>
-      <pubDate>Sun, 20 Dec 2026 19:37:00 -0500</pubDate>
-      <description>• Restructure the tip dialog on tip.jao.life into a sheet: a fixed header with the accent mark, title, step subtitle, Light/Dark and Close; a scrolling body; and a sticky footer that keeps the live summary ("Send $15 with PayPal") and the main button in view. The form step puts the amount presets and the custom field in one block with a large amount readout, and shows the payment methods as tiles with monogram marks beside the selected handle. Continue opens a handoff step (handle or BIP21 URI, Copy, Back and Open) in place of the old panel, and the theme and Close buttons stay in the header.
-• Use the lime and deep green accent colours in the dialog, keep text at 12 px or larger and every control at 44 px or larger, and fit the dialog to 240 px wide phones and short screens without sideways scroll.
-• Bump the tip widget to version 4.0.0; add tests/modal.test.js for the amount, method, handoff and theme behaviour, and update the Tip README.</description>
-    </item>
-    <item>
-      <title>December 20, 2026, 18:55 ET</title>
-      <link>https://updates.jao.life/#2026-12-20-1855</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-20-1855</guid>
-      <pubDate>Sun, 20 Dec 2026 18:55:00 -0500</pubDate>
-      <description>• [Link-in-bio] Review and simplify the Frame creator space script: share one look clean-up helper across the draft, My look and the shelf, apply starter cards and shelf posts through the same look helper, reuse the shelf save helper and remove an extra canvas redraw before a shelf thumbnail.
-• [Link-in-bio] Raise the phone context text in the Frame preview to the 12 px text floor, delete a duplicate CSS rule for it, and note the backdrop in the My look note.
-• [Link-in-bio] Refresh the frame.jao.life install screenshots from the live page for the larger context text. Bump the Frame page cache to frame-v22 and the media page cache to media-page-v28.
-• [storyline] Simplify the script: one look clean-up helper now serves the draft, My look and the shelf, and starter cards and shelf posts apply their look through the same helper. Remove the extra redraw before a shelf thumbnail and reuse the shelf save helper.
-• [storyline] Raise the phone context text in the preview to the 12 px text floor, so it matches the other small text on the page.
-• [storyline] Note the backdrop in the My look note.
-• [storyline] Refresh the install screenshots in the media repo to match, and bump the page cache to frame-v22.
-• [css] Raise the phone context text in the Frame preview to the 12 px text floor under .page-frame, and delete the duplicate .context-user strong rule. Bump the Frame page cache to frame-v22.</description>
-    </item>
-    <item>
-      <title>December 20, 2026, 18:48 ET</title>
-      <link>https://updates.jao.life/#2026-12-20-1848</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-20-1848</guid>
-      <pubDate>Sun, 20 Dec 2026 18:48:00 -0500</pubDate>
-      <description>• [Link-in-bio] Refresh the frame.jao.life install screenshots from the live page. They now show the creator space: the branded header, the studio bar, the starter cards, the preview switch and the Story 9:16 preview with a DAY 1 small label and matching highlight words, in the Night theme with the Instagram and TikTok icons. The phone picture shows the starter cards and the preview with the phone context and the 4:5 safe zone; the desktop picture shows the editor beside the preview. Both show the Send a tip card and the deadline banner at the bottom.
-• [Link-in-bio] Update the phone screenshot label in the Frame manifest and note the new screenshots in the media README.
-• [Link-in-bio] Bump the media page cache to media-page-v27.
-• [storyline] Update the phone install screenshot label in manifest.webmanifest to match the new page: the starter cards and the Story 9:16 preview with the 4:5 safe zone. The install screenshots in the media repo now show the current page.</description>
-    </item>
-    <item>
-      <title>December 20, 2026, 10:46 ET</title>
-      <link>https://updates.jao.life/#2026-12-20-1046</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-20-1046</guid>
-      <pubDate>Sun, 20 Dec 2026 10:46:00 -0500</pubDate>
-      <description>• Add a / key shortcut to the jao.life search box, with a small / chip inside the box on devices that have a keyboard and a mouse or trackpad. The chip hides while the box has text, and the shortcut does nothing while the visitor types in a field or holds a modifier key. Note the shortcut in the README and bump the page cache to jao-page-v33.</description>
-    </item>
-    <item>
-      <title>December 20, 2026, 10:43 ET</title>
-      <link>https://updates.jao.life/#2026-12-20-1043</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-20-1043</guid>
-      <pubDate>Sun, 20 Dec 2026 10:43:00 -0500</pubDate>
-      <description>• Refresh the jao.life pictures in the media repo from the live page: the six-phone and four-Android strips and the phone and desktop install screenshots. They now show the current link cards, without the Locked Phone card, with the new link card icons and the / chip in the desktop search box. The page pictures use a sans font that looks like the one on phones.
-• Add the Video share card and favicon to the pictures page and the media offline cache.
-• Note the refreshed pictures in the media README.</description>
-    </item>
-    <item>
-      <title>December 20, 2026, 10:40 ET</title>
-      <link>https://updates.jao.life/#2026-12-20-1040</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-20-1040</guid>
-      <pubDate>Sun, 20 Dec 2026 10:40:00 -0500</pubDate>
-      <description>• Redraw the remaining social link card icons in the media repo as the J ring around their mark: Bluesky, Instagram, Threads, TikTok, X and Twitch. GitHub and Facebook already use the J ring. Update the picture labels on the pictures page and the icon notes in the media README.
-• Make every favicon.ico in the media repo one 32 × 32 image made from the same art as its favicon.svg.
-• Make the gold wreath in the Frame icon a little bolder so it reads at small sizes, and redraw Frame's icon, app icons and share card from it.
-• Add a table of every icon and card file to the media README.
-• Bump the media page cache to media-page-v26.</description>
-    </item>
-    <item>
-      <title>December 20, 2026, 10:24 ET</title>
-      <link>https://updates.jao.life/#2026-12-20-1024</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-20-1024</guid>
-      <pubDate>Sun, 20 Dec 2026 10:24:00 -0500</pubDate>
-      <description>• Redraw the Facebook link card icon in the media repo as the J ring around a disc with the f mark. Update the picture label on the pictures page, and bump the media page cache to media-page-v25.</description>
-    </item>
-    <item>
-      <title>December 20, 2026, 10:21 ET</title>
-      <link>https://updates.jao.life/#2026-12-20-1021</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-20-1021</guid>
-      <pubDate>Sun, 20 Dec 2026 10:21:00 -0500</pubDate>
-      <description>• Redraw the GitHub link card icon in the media repo as the J ring around a diamond with three connected dots, in place of the cat mark. Update the picture label on the pictures page, and bump the media page cache to media-page-v24.</description>
-    </item>
-    <item>
-      <title>December 20, 2026, 10:20 ET</title>
-      <link>https://updates.jao.life/#2026-12-20-1020</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-20-1020</guid>
-      <pubDate>Sun, 20 Dec 2026 10:20:00 -0500</pubDate>
-      <description>• [Link-in-bio] New icons and share card for Frame in the media repo: the J ring now holds a laurel wreath around a sunny hill landscape, in place of the phone frame, and the share card shows the mark in a white tile next to the title. Update the Frame favicon description on the pictures page and in the media README, and note the new icons in the frame README and changelog. Bump the media page cache to media-page-v23.
-• [storyline] New icons and share card for Frame. The tab icon and app icons now show the J ring around a laurel wreath with a sunny hill landscape, in place of the phone frame. Redraw frame/favicon.svg, frame/favicon.ico, frame/icon-192.png, frame/icon-512.png, frame/apple-touch-icon.png and frame/og.png in the media repo. The share card now shows the mark in a white tile next to the title. Update the icon notes in both READMEs.</description>
-    </item>
-    <item>
-      <title>December 20, 2026, 09:54 ET</title>
-      <link>https://updates.jao.life/#2026-12-20-0954</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-20-0954</guid>
-      <pubDate>Sun, 20 Dec 2026 09:54:00 -0500</pubDate>
-      <description>• Remove the Help Replace a Locked Phone GoFundMe card. Bump the page cache to jao-page-v32.</description>
-    </item>
-    <item>
-      <title>December 19, 2026, 23:48 ET</title>
-      <link>https://updates.jao.life/#2026-12-19-2348</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-19-2348</guid>
-      <pubDate>Sat, 19 Dec 2026 23:48:00 -0500</pubDate>
-      <description>• [Link-in-bio] Use colon responsive class names on the link page and the shared banner script, such as max-w-240:hidden, print:hidden, motion-reduce:hide and can-hover:hover-bg-key-hover. The page and banner look the same. Bump the page cache to jao-page-v30.
-• [storyline] Use colon responsive class names on the Frame page, such as min-w-900:order-1, min-w-600-max-w-899:max-w-min-100pct-340px, max-w-240:var-card-gap, light:shadow-2 and motion-reduce:text. The page looks the same. Bump the cache to frame-v20.
-• [css] Use colon responsive variants in kernel.css: replace old prefixes such as maxw240-, maxh480-, minw900-, compact-, print-, motion-reduce-, light- and can-hover- with max-w-240:, max-h-480:, min-w-900:, compact:, print:, motion-reduce:, light: and can-hover:. Escape the colon in CSS selectors. The media conditions and every page render stay the same. Document the full variant list in the css README.
-• [calc] Use colon responsive class names on the calculator page, such as max-w-300:text-23, max-h-480:gap-4, compact:p-35rem, print:hidden, motion-reduce:transition-none-2 and can-hover:hover-bg-key-hover. The page looks the same. Bump the cache to calc-page-v14.
-• [check] Use colon responsive class names on the Origin Checker page, such as max-w-300:p-15, max-h-480:gap-4, print:hidden, motion-reduce:transition-none-2 and can-hover:hover-bg-key-hover. The page looks the same. Bump the cache to origin-checker-v32.
-• [midnight] Use colon responsive class names on the countdown page, such as compact:p-4rem, compact:text-15vmin and print:hidden. The page looks the same. Bump the cache to midnight-page-v10.
-• [privacy] Use colon responsive class names on the privacy page, such as max-w-300:text-23, max-w-240:var-card-gap, max-h-480:gap-4, print:pb-0 and light:shadow-2. The page looks the same. Bump the cache to privacy-page-v25.
-• [resume] Use colon responsive class names on the resume page, such as min-w-1600:pt-4, max-w-300:flex-col, print:inline, print:before-content-1 and max-w-239:wrap-break-word. The page looks the same. Bump the cache to resume-page-v14.
-• [banner] Use the colon responsive class names from css.jao.life/kernel.css in banner.js, such as max-h-480:py-strip, max-w-240:gap-strip, motion-reduce:text and motion-reduce:hide. The strip looks the same.
-• [video] Use colon responsive class names on the demo page, such as max-w-480:grid-template-columns-1fr. The page looks the same. Bump the cache to video-v6.</description>
-    </item>
-    <item>
-      <title>December 19, 2026, 23:05 ET</title>
-      <link>https://updates.jao.life/#2026-12-19-2305</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-19-2305</guid>
-      <pubDate>Sat, 19 Dec 2026 23:05:00 -0500</pubDate>
-      <description>• [Link-in-bio] Share more duplicate utility classes in css.jao.life/kernel.css, so the link page uses fewer class names and the shared stylesheet is smaller. The page looks the same. Bump the page cache to jao-page-v29.
-• [storyline] Share more duplicate utility classes in css.jao.life/kernel.css, so the Frame page and the username fields that the script adds use fewer class names and the shared stylesheet is smaller. The page looks the same. Bump the cache to frame-v19.
-• [css] Share 144 more duplicate utility classes in kernel.css: merge repeated base, page and scoped utility rules into one class name, and update the page markup and frame.js to use the shared classes. Cut kernel.css from 79.5 KB to 69.6 KB. Every page renders the same.
-• [calc] Share more duplicate utility classes in css.jao.life/kernel.css, so the calculator page uses fewer class names and the shared stylesheet is smaller. The page looks the same. Bump the cache to calc-page-v13.
-• [check] Share more duplicate utility classes in css.jao.life/kernel.css, so the page uses fewer class names and the shared stylesheet is smaller. The page looks the same. Bump the cache to origin-checker-v31.
-• [midnight] Share more duplicate utility classes in css.jao.life/kernel.css, so the page uses fewer class names and the shared stylesheet is smaller. The page looks the same. Bump the cache to midnight-page-v9.
-• [privacy] Share more duplicate utility classes in css.jao.life/kernel.css, so the page uses fewer class names and the shared stylesheet is smaller. The page looks the same. Bump the cache to privacy-page-v24.
-• [resume] Share more duplicate utility classes in css.jao.life/kernel.css, so the page uses fewer class names and the shared stylesheet is smaller. The page looks the same. Bump the cache to resume-page-v13.
-• [video] Share more duplicate utility classes in css.jao.life/kernel.css, so the demo page uses fewer class names and the shared stylesheet is smaller. The page looks the same. Bump the cache to video-v5.</description>
-    </item>
-    <item>
-      <title>December 19, 2026, 22:08 ET</title>
-      <link>https://updates.jao.life/#2026-12-19-2208</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-19-2208</guid>
-      <pubDate>Sat, 19 Dec 2026 22:08:00 -0500</pubDate>
-      <description>• [Link-in-bio] Share duplicate utility classes in css.jao.life/kernel.css, so the link page uses fewer class names and the shared stylesheet is smaller. The page looks the same. Bump the page cache to jao-page-v28.
-• [storyline] Share duplicate utility classes in css.jao.life/kernel.css, so the Frame page and the username fields that the script adds use fewer class names and the shared stylesheet is smaller. The page looks the same. Bump the cache to frame-v18.
-• [css] Share 449 duplicate utility classes in kernel.css: 159 groups of identical rules now use one class name. Remove the duplicate rules, cut kernel.css from 108.8 KB to 79.5 KB, and update the page markup and frame.js to the shared class names. Every page renders the same.
-• [calc] Share duplicate utility classes in css.jao.life/kernel.css, so the calculator page uses fewer class names and the shared stylesheet is smaller. The page looks the same. Bump the cache to calc-page-v12.
-• [check] Share duplicate utility classes in css.jao.life/kernel.css, so the page uses fewer class names and the shared stylesheet is smaller. The page looks the same. Bump the cache to origin-checker-v30.
-• [midnight] Share duplicate utility classes in css.jao.life/kernel.css, so the page uses fewer class names and the shared stylesheet is smaller. The page looks the same. Bump the cache to midnight-page-v8.
-• [privacy] Share duplicate utility classes in css.jao.life/kernel.css, so the page uses fewer class names and the shared stylesheet is smaller. The page looks the same. Bump the cache to privacy-page-v23.
-• [resume] Share duplicate utility classes in css.jao.life/kernel.css, so the page uses fewer class names and the shared stylesheet is smaller. The page looks the same. Bump the cache to resume-page-v12.
-• [video] Share duplicate utility classes in css.jao.life/kernel.css, so the demo page uses fewer class names and the shared stylesheet is smaller. The page looks the same. Bump the cache to video-v4.</description>
-    </item>
-    <item>
-      <title>December 19, 2026, 21:49 ET</title>
-      <link>https://updates.jao.life/#2026-12-19-2149</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-19-2149</guid>
-      <pubDate>Sat, 19 Dec 2026 21:49:00 -0500</pubDate>
-      <description>• [Link-in-bio] Go back to one global utility-first stylesheet. Remove the local page.css file and load all page styles as utility classes from css.jao.life/kernel.css. Remove the page's own stylesheet from the content security policy and the service worker cache. Bump the page cache to jao-page-v27.
-• [storyline] Go back to one global utility-first stylesheet. Remove the local page.css file, put the Frame page styles in css.jao.life/kernel.css as utility classes, and load only the shared stylesheet. Give the username fields that the script adds the same utility classes as the static fields. Remove the page's own stylesheet from the content security policy and the service worker cache. Bump the cache to frame-v17.
-• [css] Make kernel.css one global utility-first stylesheet again. Move every page style back from the per-site page.css files into kernel.css as single-purpose utility classes on the page elements, plus the page theme tokens under each page class in the base layer. Remove the page.css files and the .links component rule.
-• [css] Update the css README for the single stylesheet and the utility classes. Every site removes its page.css link and keeps the shared stylesheet only.
-• [calc] Go back to one global utility-first stylesheet. Remove the local page.css file, put the calculator page styles in css.jao.life/kernel.css as utility classes, and load only the shared stylesheet. Remove the page's own stylesheet from the content security policy and the service worker cache. Bump the cache to calc-page-v11.
-• [check] Go back to one global utility-first stylesheet. Remove the local page.css file, put the page colours and print rules in css.jao.life/kernel.css as utility classes, and load only the shared stylesheet. Remove the page's own stylesheet from the content security policy and the service worker cache. Bump the cache to origin-checker-v29.
-• [midnight] Go back to one global utility-first stylesheet. Remove the local page.css file, put the Midnight page styles in css.jao.life/kernel.css as utility classes, and load only the shared stylesheet. Remove the page's own stylesheet from the content security policy and the service worker cache. Bump the cache to midnight-page-v7.
-• [privacy] Go back to one global utility-first stylesheet. Remove the local page.css file, put the page colours and print rules in css.jao.life/kernel.css as utility classes, and load only the shared stylesheet. Remove the page's own stylesheet from the content security policy and the service worker cache. Update the policy text to say service workers keep the page and the shared stylesheet only. Bump the cache to privacy-page-v22.
-• [resume] Go back to one global utility-first stylesheet. Remove the local page.css file, put the page colours, narrow-screen email line and print rules in css.jao.life/kernel.css as utility classes, and load only the shared stylesheet. Remove the page's own stylesheet from the content security policy and the service worker cache. Bump the cache to resume-page-v11.
-• [video] Go back to one global utility-first stylesheet for the demo page. Remove the local page.css file, put the demo page styles in css.jao.life/kernel.css as utility classes, and keep only player.css as the local stylesheet. Remove page.css from the service worker cache and bump the cache to video-v3.</description>
-    </item>
-    <item>
-      <title>December 19, 2026, 20:47 ET</title>
-      <link>https://updates.jao.life/#2026-12-19-2047</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-19-2047</guid>
-      <pubDate>Sat, 19 Dec 2026 20:47:00 -0500</pubDate>
-      <description>• [Link-in-bio] Move the link-in-bio page styles into a local page.css file loaded after the shared kernel.css, so the shared stylesheet stays small for every site. Allow the page's own styles in the content security policy. Bump the page cache to jao-page-v26.
-• [storyline] Move the Frame page styles (.page-frame) into a local page.css file loaded after kernel.css. Allow the page's own stylesheet in the content security policy and keep it in the service worker cache. Bump the cache to frame-v16. The page looks the same.
-• [css] Split kernel.css into a small shared base and one page stylesheet per site. kernel.css keeps the base tokens, reset and focus rules, shared utility classes, banner styles, state hooks and shared components (.badge, .badge-version, .links, .privacy-foot), and drops from about 68 KB to 23 KB.
-• [css] Move the page styles into a page.css file in each site's own repo: the link-in-bio styles in the root repo, and .page-calc, .page-check, .page-frame, .page-midnight, .page-privacy, .page-resume and .page-video in their site repos. Each page loads kernel.css first and its page.css second, and keeps the same cascade layers. Every page renders the same.
-• [calc] Move the calculator page styles (.page-calc) into a local page.css file loaded after kernel.css. Allow the page's own stylesheet in the content security policy and keep it in the service worker cache. Bump the cache to calc-page-v10. The page looks the same.
-• [check] Move the page colours and print rules (.page-check) into a local page.css file loaded after kernel.css. Allow the page's own stylesheet in the content security policy and keep it in the service worker cache. Bump the cache to origin-checker-v28. The page looks the same.
-• [midnight] Move the Midnight page styles (.page-midnight) into a local page.css file loaded after kernel.css. Allow the page's own stylesheet in the content security policy and keep it in the service worker cache. Bump the cache to midnight-page-v6. The page looks the same.
-• [privacy] Move the page colours and print rules (.page-privacy) into a local page.css file loaded after kernel.css. Allow the page's own stylesheet in the content security policy and keep it in the service worker cache. Bump the cache to privacy-page-v20. The page looks the same.
-• [resume] Move the page colours, narrow-screen email line and print rules (.page-resume) into a local page.css file loaded after kernel.css. Allow the page's own stylesheet in the content security policy and keep it in the service worker cache. Bump the cache to resume-page-v10. The page looks the same.
-• [video] Move the demo page styles (.page-video) into a local page.css file loaded after kernel.css. Allow the page's own stylesheet in the content security policy and keep it in the service worker cache. Bump the cache to video-v2. The page looks the same.</description>
-    </item>
-    <item>
-      <title>December 19, 2026, 20:15 ET</title>
-      <link>https://updates.jao.life/#2026-12-19-2015</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-19-2015</guid>
-      <pubDate>Sat, 19 Dec 2026 20:15:00 -0500</pubDate>
-      <description>• [Link-in-bio] Publish the vanilla video player utility at video.jao.life: one script tag and a data-player attribute build custom controls for any video, with captions, speed, picture in picture, fullscreen and keyboard shortcuts. Add the demo page, its icons and share card in the media repo, the .page-video page styles in the css repo, and list the repo in the README.
-• [css] Add .page-video styles for the Video page at video.jao.life: the demo player shell, the usage code block, the feature list, the keyboard list and the footer, in light and dark colours.
-• [video] Publish the vanilla video player utility at video.jao.life: player.js adds custom controls to any video[data-player] tag, and player.css holds the self-contained styles under .vp.
-• [video] Add play and pause, a big center play button, a timeline with drag and keyboard seek, time and length, mute and volume, captions, playback speed, picture in picture and fullscreen, plus keyboard shortcuts and a small script API.
-• [video] Add the demo page with a 6-second clip, its captions and poster, the usage notes and the keyboard list.
-• [video] Add the web manifest, service worker (video-v1), CNAME, README and this changelog.
-• [video] Load the tab icon, app icons and share card from media.jao.life/video/.</description>
-    </item>
-    <item>
-      <title>December 19, 2026, 19:30 ET</title>
-      <link>https://updates.jao.life/#2026-12-19-1930</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-19-1930</guid>
-      <pubDate>Sat, 19 Dec 2026 19:30:00 -0500</pubDate>
-      <description>• Show the time of every changelog in Eastern Time (Augusta, Georgia) instead of UTC. Past entries keep their order and text, and dates follow the new local time.</description>
-    </item>
-    <item>
-      <title>December 19, 2026, 19:10 ET</title>
-      <link>https://updates.jao.life/#2026-12-19-1910</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-19-1910</guid>
-      <pubDate>Sat, 19 Dec 2026 19:10:00 -0500</pubDate>
-      <description>• [Link-in-bio] Add a close and reload warning to Frame when the update field has text, so an update is not lost by accident now that the update text is not saved in the draft. Bump the Frame page cache to frame-v15.
-• [storyline] Ask before the page closes or reloads when the update field has text, so an update is not lost by accident. The browser shows its own short message. With an empty update field, the page closes or reloads as before.
-• [storyline] Bump the page cache to frame-v15.</description>
-    </item>
-    <item>
-      <title>December 19, 2026, 18:55 ET</title>
-      <link>https://updates.jao.life/#2026-12-19-1855</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-19-1855</guid>
-      <pubDate>Sat, 19 Dec 2026 18:55:00 -0500</pubDate>
-      <description>• [Link-in-bio] Stop saving the Frame update text in the local draft, so the update field is empty when the visitor comes back. All other draft settings stay the same, and an older saved update text is removed when the page loads. Bump the Frame page cache to frame-v14.
-• [storyline] Stop saving the update text in the local draft, so the update field is empty when you come back. The theme, font, weight, align, footer, platform icons, usernames and Different username box still stay as you left them.
-• [storyline] Remove the update text from an older saved draft when it loads.
-• [storyline] Bump the page cache to frame-v14.</description>
-    </item>
-    <item>
-      <title>December 19, 2026, 18:10 ET</title>
-      <link>https://updates.jao.life/#2026-12-19-1810</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-19-1810</guid>
-      <pubDate>Sat, 19 Dec 2026 18:10:00 -0500</pubDate>
-      <description>• Refresh the frame.jao.life install screenshots from the live page. Both now show the Send a tip card and the deadline banner at the bottom.
-• Note the tip card and banner in the media README and bump the media page cache to v22.</description>
-    </item>
-    <item>
-      <title>December 19, 2026, 18:00 ET</title>
-      <link>https://updates.jao.life/#2026-12-19-1800</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-19-1800</guid>
-      <pubDate>Sat, 19 Dec 2026 18:00:00 -0500</pubDate>
-      <description>• Add the tip card and the deadline banner to Frame. The banner sits under the tip card, the tip dialog loads only when the card is tapped, and the page keeps clear space at the end for the dock. Bump the Frame page cache to frame-v13.
-• Clear the Frame banner's saved hide choice on each visit in the Frame service worker, so the strip shows again.
-• Add the tip card colour aliases, the end space for the dock and the white banner text rules for Frame in css.jao.life/kernel.css, and note them in the css changelog.</description>
-    </item>
-    <item>
-      <title>December 19, 2026, 13:02 ET</title>
-      <link>https://updates.jao.life/#2026-12-19-1302</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-19-1302</guid>
-      <pubDate>Sat, 19 Dec 2026 13:02:00 -0500</pubDate>
-      <description>• Add a Share 9:16 PNG button to Frame. On phones that can share files, it opens the phone's Share menu with the story image, so it is easy to save to Photos. On browsers that cannot share files, the Share button stays hidden and the Download buttons remain the fallback. Bump the Frame page cache to frame-v12.
-• Add .page-frame .download[hidden] to css.jao.life/kernel.css so the Share button stays hidden there, and note it in the css changelog.</description>
-    </item>
-    <item>
-      <title>December 19, 2026, 12:10 ET</title>
-      <link>https://updates.jao.life/#2026-12-19-1210</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-19-1210</guid>
-      <pubDate>Sat, 19 Dec 2026 12:10:00 -0500</pubDate>
-      <description>• Add per-icon usernames to Frame: tick Different username for an icon to show a username field for each selected icon, up to 40 characters. An empty field uses the footer text. Icons with their own username draw as an icon and username pair after the icons that share the footer, and the footer wraps to more lines when it does not fit one line. Keep the usernames and the box in the draft, and bump the Frame page cache to frame-v11.
-• Add .page-frame .field[hidden] and .page-frame .handle-fields styles in css.jao.life/kernel.css, and note them in the css changelog.
-• Refresh the frame.jao.life wide install screenshot from the live page. It now shows the Different username for an icon box.
-• Note the box in the media README and bump the media page cache to v21.</description>
-    </item>
-    <item>
-      <title>December 19, 2026, 11:47 ET</title>
-      <link>https://updates.jao.life/#2026-12-19-1147</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-19-1147</guid>
-      <pubDate>Sat, 19 Dec 2026 11:47:00 -0500</pubDate>
-      <description>• Add YouTube, Snapchat, LinkedIn and Website icons to the Frame footer, for 12 platform icons in all. Keep a footer with many icons and a long text inside the 88 px side padding. Bump the Frame page cache to frame-v10.
-• Refresh the frame.jao.life wide install screenshot from the live page. It now shows the 12 platform icon buttons in two rows.
-• Note the wider platform row in the media README and bump the media page cache to v20.</description>
-    </item>
-    <item>
-      <title>December 19, 2026, 01:46 ET</title>
-      <link>https://updates.jao.life/#2026-12-19-0146</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-19-0146</guid>
-      <pubDate>Sat, 19 Dec 2026 01:46:00 -0500</pubDate>
-      <description>• [Link-in-bio] Show a short note under the Frame update field when the fitted text is so small that it is hard to read in the image. The note hides again when the text fits larger. Bump the Frame page cache to frame-v9.
-• [storyline] Show a short note under the update field when the fitted text is under 34 px on the 1080-wide canvas, which shows at about 12 px on a 390 px wide phone and is hard to read in the image. The note hides again when the text fits larger.
-• [storyline] Bump the page cache to frame-v9.</description>
-    </item>
-    <item>
-      <title>December 19, 2026, 01:16 ET</title>
-      <link>https://updates.jao.life/#2026-12-19-0116</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-19-0116</guid>
-      <pubDate>Sat, 19 Dec 2026 01:16:00 -0500</pubDate>
-      <description>• Refresh the frame.jao.life install screenshots from the live page. The editor now shows the character count, with no long text box.
-• Bump the media page cache to v19.</description>
-    </item>
-    <item>
-      <title>December 19, 2026, 01:14 ET</title>
-      <link>https://updates.jao.life/#2026-12-19-0114</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-19-0114</guid>
-      <pubDate>Sat, 19 Dec 2026 01:14:00 -0500</pubDate>
-      <description>• [Link-in-bio] Remove the Frame character limit and the long text box. Frame now shrinks the text until every line fits the 4:5 safe zone, so no line is cut. Bump the Frame page cache to frame-v8.
-• [storyline] Remove the character limits and the Allow more than 500 characters box. The update now has no character limit, and a paste of any length stays whole.
-• [storyline] Shrink the text until every line fits the 4:5 safe zone, from 150 px down to 1 px, and below 1 px for very many line breaks. No line is cut and there is no ellipsis or cut note.
-• [storyline] Show the character count under Your update, such as 600 characters.
-• [storyline] Keep the text of older drafts, including drafts over 500 characters.
-• [storyline] Bump the page cache to frame-v8.</description>
+      <title>calc: Signal the updates repo when the changelog changes</title>
+      <link>https://updates.jao.life/#2026-12-24-0648-calc-c205972</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0648-calc-c205972</guid>
+      <pubDate>Thu, 24 Dec 2026 06:48:00 -0500</pubDate>
+      <description>• [calc] Signal the updates repo when the changelog changes — https://github.com/john0ogletree/calc/commit/c20597218254f3abbadc10ac9b9aa593ee919d49</description>
     </item>
   </channel>
 </rss>

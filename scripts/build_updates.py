@@ -1,21 +1,17 @@
 #!/usr/bin/env python3
-"""Build the updates page, RSS feed and cache name from the repo changelogs.
+"""Build the updates page, RSS feed and cache name from the commit history of all repos.
 
-The source changelogs use one format:
+Each commit on the default branch of every repo of the owner becomes one
+entry: the repo name and the commit subject. Bot commits (the sync's own
+commit too) and merge commits are hidden, so the page does not feed on itself
+and carries no merge noise. Entries group by date and then by minute in
+Eastern Time, newest first, with an anchor such as
+`#2026-12-25-2103-storyline-ca72749`.
 
-    ## 2026-12-24
-
-    ### 05:52 ET
-
-    - One change.
-
-The page keeps its existing blocks. When several source repos have a block with
-the same time id, their entries are merged into one block and an entry that is
-already in the block is not added twice. Each entry in a shared block carries
-the name of its source repo. A new block from a changelog is added when its
-time id is not on the page and not in legacy-blocks.json. A source repo with
-no CHANGELOG.md is skipped with a warning, so the sync still runs for the
-other repos.
+The script rebuilds the entries in index.html in full, writes feed.xml with
+the newest 75 entries, sets the footer Updated date to the newest entry's day
+and, when the page or feed changes, bumps the cache name in sw.js and
+README.md.
 """
 
 import argparse
@@ -24,174 +20,29 @@ import html
 import json
 import os
 import re
+import subprocess
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 
 OWNER = "john0ogletree"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-
-# Source order sets the order of the entries inside a shared time block.
-SOURCES = [
-    "Link-in-bio",
-    "storyline",
-    "css",
-    "review",
-    "calc",
-    "check",
-    "midnight",
-    "privacy",
-    "resume",
-    "banner",
-    "video",
-]
+API = "https://api.github.com"
+PER_PAGE = 100
+FEED_LIMIT = 75
 
 MONTHS = [
     "January", "February", "March", "April", "May", "June",
     "July", "August", "September", "October", "November", "December",
 ]
-DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
-MONTHS_SHORT = ["Jan", "Feb", "Mar", "Apr", "May", "Jun",
-                "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
-
-BLOCK_RE = re.compile(
-    r'<div class="updates-block" id="([^"]+)">\s*'
-    r'<h3>([^<]+)</h3>\s*<ul>\s*(.*?)\s*</ul>\s*</div>',
-    re.S,
-)
 
 
-def fetch_changelog(repo, token):
-    """Read CHANGELOG.md through the GitHub API so the copy is never stale.
-
-    A repo with no CHANGELOG.md gets None, so the sync skips that repo with a
-    warning instead of stopping the run for every repo.
-    """
-    url = f"https://api.github.com/repos/{OWNER}/{repo}/contents/CHANGELOG.md?ref=main"
-    headers = {
-        "User-Agent": "updates-sync",
-        "Accept": "application/vnd.github.raw+json",
-        "X-GitHub-Api-Version": "2022-11-28",
-    }
-    if token:
-        headers["Authorization"] = f"Bearer {token}"
-    req = urllib.request.Request(url, headers=headers)
-    try:
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            return resp.read().decode("utf-8")
-    except urllib.error.HTTPError as error:
-        if error.code == 404:
-            return None
-        raise
-
-
-def read_changelog(repo, local_root, token):
-    if local_root:
-        if repo == "Link-in-bio":
-            path = os.path.join(local_root, "CHANGELOG.md")
-        else:
-            path = os.path.join(local_root, "repos", repo, "CHANGELOG.md")
-        if not os.path.exists(path):
-            return None
-        with open(path, encoding="utf-8") as f:
-            return f.read()
-    return fetch_changelog(repo, token)
-
-
-def parse_changelog(text):
-    """Return {id: {'id', 'date', 'time', 'items'}} for exact time blocks."""
-    blocks = {}
-    cur = None
-    date = None
-    for line in text.splitlines():
-        m = re.match(r"^## (\d{4}-\d{2}-\d{2})\s*$", line)
-        if m:
-            if cur is not None:
-                blocks[cur["id"]] = cur
-            cur = None
-            date = m.group(1)
-            continue
-        m = re.match(r"^### (\d{2}:\d{2}) ET\s*$", line)
-        if m:
-            if cur is not None:
-                blocks[cur["id"]] = cur
-            time = m.group(1)
-            cur = {
-                "id": f"{date}-{time.replace(':', '')}",
-                "date": date,
-                "time": time,
-                "items": [],
-            }
-            continue
-        if line.startswith("##"):
-            # A heading the sync cannot read ends the block, so its bullets do
-            # not fall into the block above.
-            if cur is not None:
-                blocks[cur["id"]] = cur
-            cur = None
-            continue
-        if cur is not None and line.startswith("- "):
-            cur["items"].append(line[2:].strip())
-    if cur is not None:
-        blocks[cur["id"]] = cur
-    return blocks
-
-
-def markdown_to_html(text):
-    """Turn inline code and HTML-special characters into page HTML."""
-    out = []
-    pos = 0
-    for m in re.finditer(r"`([^`]+)`", text):
-        out.append(html.escape(text[pos:m.start()], quote=False))
-        out.append("<code>" + html.escape(m.group(1), quote=False) + "</code>")
-        pos = m.end()
-    out.append(html.escape(text[pos:], quote=False))
-    return "".join(out)
-
-
-def plain_to_feed(text):
-    """Turn markdown text from a changelog bullet into feed description text."""
-    return text.replace("`", "")
-
-
-def html_to_markdown(item_html):
-    """Turn a page list item back into markdown text for the feed."""
-    text = re.sub(r"<code>(.*?)</code>", r"`\1`", item_html)
-    return html.unescape(re.sub(r"<[^>]+>", "", text))
-
-
-def block_has_shared_repos(block):
-    repos = {item.get("repo") for item in block["items"] if item.get("repo")}
-    return len(repos) > 1
-
-
-def read_page_blocks(page):
-    blocks = {}
-    for m in BLOCK_RE.finditer(page):
-        block_id, time, ul = m.group(1), m.group(2).replace(" ET", ""), m.group(3)
-        items = re.findall(r"<li>(.*?)</li>", ul, re.S)
-        date = block_id[:10]
-        blocks[block_id] = {
-            "id": block_id,
-            "date": date,
-            "time": time,
-            "html_items": items,
-        }
-    return blocks
-
-
-def block_date(block):
-    y, m, d = (int(x) for x in block["date"].split("-"))
-    return dt.date(y, m, d)
-
-
-def long_date(date_str):
-    y, m, d = (int(x) for x in date_str.split("-"))
-    return f"{MONTHS[m - 1]} {d}, {y}"
+def esc(text):
+    return html.escape(text, quote=False)
 
 
 def esc_xml(text):
-    """Escape the characters that XML needs."""
     return (
         text.replace("&", "&amp;")
         .replace("<", "&lt;")
@@ -199,47 +50,243 @@ def esc_xml(text):
     )
 
 
-def feed_item_fields(block, page_block=None):
-    y, m, d = (int(x) for x in block["date"].split("-"))
-    hour, minute = (int(x) for x in block["time"].replace(" ET", "").split(":"))
-    day = dt.date(y, m, d)
-    tz = dt.timezone.utc
+def long_date(date_str):
+    y, m, d = (int(x) for x in date_str.split("-"))
+    return f"{MONTHS[m - 1]} {d}, {y}"
+
+
+def to_et(stamp):
+    """Turn an ISO date into an Eastern Time datetime."""
+    value = dt.datetime.fromisoformat(stamp.replace("Z", "+00:00"))
     try:
         from zoneinfo import ZoneInfo
-        tz = ZoneInfo("America/New_York")
+        zone = ZoneInfo("America/New_York")
     except Exception:
-        pass
-    local = dt.datetime(y, m, d, hour, minute, tzinfo=tz)
-    offset = local.utcoffset() or dt.timedelta(0)
-    total_min = int(offset.total_seconds() // 60)
-    sign = "+" if total_min >= 0 else "-"
-    total_min = abs(total_min)
-    pub = local.strftime("%a, %d %b %Y %H:%M:00 ") + f"{sign}{total_min // 60:02d}{total_min % 60:02d}"
-    title = f"{MONTHS[m - 1]} {d}, {y}, {block['time'].replace(' ET', '')} ET"
-    return title, pub
+        zone = dt.timezone(dt.timedelta(hours=-5))
+    return value.astimezone(zone)
 
 
-def render_page_entries(blocks):
-    by_date = {}
-    for block in blocks:
-        by_date.setdefault(block["date"], []).append(block)
+def rss_date(when):
+    return when.strftime("%a, %d %b %Y %H:%M:00 %z")
+
+
+def slug(name):
+    return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+
+
+def is_bot(names):
+    """True for a bot identity such as github-actions[bot] or dependabot."""
+    for value in names:
+        text = (value or "").strip().lower()
+        if not text:
+            continue
+        if "[bot]" in text:
+            return True
+        if text.startswith("github-actions") or text.startswith("dependabot"):
+            return True
+    return False
+
+
+def api_get(url, token):
+    headers = {
+        "User-Agent": "updates-sync",
+        "Accept": "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28",
+    }
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    request = urllib.request.Request(url, headers=headers)
+    with urllib.request.urlopen(request, timeout=30) as response:
+        return json.loads(response.read().decode("utf-8"))
+
+
+def list_repos_online(token):
+    """All repos of the owner except forks, sorted by name."""
+    repos = []
+    page = 1
+    while True:
+        batch = api_get(f"{API}/users/{OWNER}/repos?per_page={PER_PAGE}&page={page}", token)
+        if not batch:
+            break
+        repos.extend(batch)
+        if len(batch) < PER_PAGE:
+            break
+        page += 1
+    found = []
+    for item in repos:
+        if item.get("fork") or item.get("archived"):
+            continue
+        found.append((item["name"], item.get("default_branch") or "main"))
+    return sorted(found, key=lambda pair: pair[0].lower())
+
+
+def commits_online(name, branch, token):
+    """Every commit on the default branch of one repo, newest first."""
+    commits = []
+    page = 1
+    query_branch = urllib.parse.quote(branch, safe="")
+    while True:
+        url = (
+            f"{API}/repos/{OWNER}/{urllib.parse.quote(name)}/commits"
+            f"?per_page={PER_PAGE}&sha={query_branch}&page={page}"
+        )
+        try:
+            batch = api_get(url, token)
+        except urllib.error.HTTPError as error:
+            if error.code == 409:
+                return []
+            raise
+        if not batch:
+            break
+        for item in batch:
+            info = item.get("commit") or {}
+            message = (info.get("message") or "").strip()
+            author = info.get("author") or {}
+            committer = info.get("committer") or {}
+            commits.append({
+                "repo": name,
+                "sha": item.get("sha") or "",
+                "subject": message.splitlines()[0].strip() if message else "(no commit message)",
+                "when": committer.get("date") or author.get("date") or "",
+                "names": [
+                    (item.get("author") or {}).get("login"),
+                    (item.get("committer") or {}).get("login"),
+                    author.get("name"), author.get("email"),
+                    committer.get("name"), committer.get("email"),
+                ],
+                "merge": len(item.get("parents") or []) > 1,
+            })
+        if len(batch) < PER_PAGE:
+            break
+        page += 1
+    return commits
+
+
+def git_output(path, args):
+    command = ["git", "-c", "safe.directory=*", "-C", path] + args
+    result = subprocess.run(command, capture_output=True, text=True)
+    return result.returncode, result.stdout
+
+
+def git_repo_name(path, fallback):
+    code, out = git_output(path, ["remote", "get-url", "origin"])
+    if code == 0 and out.strip():
+        url = out.strip()
+        name = url.rstrip("/").split("/")[-1]
+        if name.endswith(".git"):
+            name = name[:-4]
+        if name:
+            return name
+    return fallback
+
+
+def local_ref(path):
+    for ref in ("main", "origin/main", "upstream/main", "HEAD"):
+        code, _ = git_output(path, ["rev-parse", "--verify", "--quiet", ref + "^{commit}"])
+        if code == 0:
+            return ref
+    return None
+
+
+def repos_local(root):
+    """Local checkouts: Link-in-bio at the tree root, the other repos under repos/."""
+    root = os.path.abspath(root)
+    found = {}
+    if os.path.isdir(os.path.join(root, ".git")):
+        found.setdefault(git_repo_name(root, "Link-in-bio"), root)
+    shared = os.path.join(root, "repos")
+    if os.path.isdir(shared):
+        for entry in sorted(os.listdir(shared)):
+            path = os.path.join(shared, entry)
+            if not os.path.isdir(path) or not os.path.exists(os.path.join(path, ".git")):
+                continue
+            found.setdefault(git_repo_name(path, entry), path)
+    result = []
+    for name in sorted(found, key=str.lower):
+        ref = local_ref(found[name])
+        if ref:
+            result.append((name, found[name], ref))
+    return result
+
+
+def commits_local(name, path, ref):
+    """Every commit on one local branch, newest first."""
+    code, out = git_output(
+        path,
+        ["log", ref, "--format=%H%x1f%s%x1f%cI%x1f%an%x1f%ae%x1f%cn%x1f%ce%x1f%P%x1e"],
+    )
+    if code != 0:
+        return []
+    commits = []
+    for record in out.split("\x1e"):
+        record = record.strip("\n")
+        if not record:
+            continue
+        parts = record.split("\x1f")
+        if len(parts) < 8:
+            continue
+        sha, subject, when, an, ae, cn, ce, parents = parts[:8]
+        commits.append({
+            "repo": name,
+            "sha": sha,
+            "subject": subject.strip() or "(no commit message)",
+            "when": when,
+            "names": [an, ae, cn, ce],
+            "merge": len(parents.split()) > 1,
+        })
+    return commits
+
+
+def build_entries(commits):
+    """Keep real commits, hide bots and merges, add ET fields and anchors."""
+    kept = []
+    hidden_bot = 0
+    hidden_merge = 0
+    for item in commits:
+        if is_bot(item["names"]):
+            hidden_bot += 1
+            continue
+        if item["merge"]:
+            hidden_merge += 1
+            continue
+        try:
+            when = to_et(item["when"])
+        except ValueError:
+            continue
+        entry = dict(item)
+        entry["et"] = when
+        entry["day"] = when.strftime("%Y-%m-%d")
+        entry["time"] = when.strftime("%H:%M")
+        entry["id"] = f"{entry['day']}-{when.strftime('%H%M')}-{slug(entry['repo'])}-{entry['sha'][:7]}"
+        kept.append(entry)
+    kept.sort(key=lambda entry: (-entry["et"].timestamp(), entry["repo"].lower(), entry["sha"]))
+    return kept, hidden_bot, hidden_merge
+
+
+def commit_url(entry):
+    return f"https://github.com/{OWNER}/{entry['repo']}/commit/{entry['sha']}"
+
+
+def render_entries(entries):
+    """Page HTML: a section per day, a block per minute, one list item per commit."""
+    by_day = {}
+    for entry in entries:
+        by_day.setdefault(entry["day"], {}).setdefault(entry["time"], []).append(entry)
     sections = []
-    for date in sorted(by_date, reverse=True):
-        day_blocks = sorted(by_date[date], key=lambda b: b["time"], reverse=True)
+    for day in sorted(by_day, reverse=True):
         lines = [
-            f'  <section class="updates-entry" aria-labelledby="d-{date}">',
-            f'    <h2 id="d-{date}">{long_date(date)}</h2>',
+            f'  <section class="updates-entry" aria-labelledby="d-{day}">',
+            f'    <h2 id="d-{day}">{long_date(day)}</h2>',
         ]
-        for block in day_blocks:
-            shared = block_has_shared_repos(block)
-            lines.append(f'    <div class="updates-block" id="{block["id"]}">')
-            lines.append(f'      <h3>{block["time"]} ET</h3>')
+        for minute in sorted(by_day[day], reverse=True):
+            block_id = f"{day}-{minute.replace(':', '')}"
+            lines.append(f'    <div class="updates-block" id="{block_id}">')
+            lines.append(f'      <h3>{minute} ET</h3>')
             lines.append("      <ul>")
-            for item in block["items"]:
-                label = ""
-                if shared and item.get("repo"):
-                    label = f'<strong class="updates-source">{html.escape(item["repo"], quote=False)}</strong>: '
-                lines.append(f"      <li>{label}{item['html']}</li>")
+            for entry in by_day[day][minute]:
+                lines.append(
+                    f'      <li id="{entry["id"]}"><strong>{esc(entry["repo"])}</strong>: {esc(entry["subject"])}</li>'
+                )
             lines.append("      </ul>")
             lines.append("    </div>")
         lines.append("  </section>")
@@ -247,12 +294,10 @@ def render_page_entries(blocks):
     return "\n\n".join(sections)
 
 
-def render_feed(blocks):
-    latest = blocks[:75]
+def render_feed(entries):
+    latest = entries[:FEED_LIMIT]
     if not latest:
-        raise SystemExit("No blocks to put in the feed")
-    newest_title, newest_pub = feed_item_fields(latest[0])
-    del newest_title
+        raise SystemExit("No commits to put in the feed")
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<rss version="2.0">',
@@ -261,26 +306,17 @@ def render_feed(blocks):
         "    <link>https://updates.jao.life/</link>",
         "    <description>What changed on jao.life and its sites, newest first.</description>",
         "    <language>en</language>",
-        f"    <lastBuildDate>{esc_xml(newest_pub)}</lastBuildDate>",
+        f"    <lastBuildDate>{esc_xml(rss_date(latest[0]['et']))}</lastBuildDate>",
     ]
-    for block in latest:
-        title, pub = feed_item_fields(block)
-        shared = block_has_shared_repos(block)
-        parts = []
-        for item in block["items"]:
-            text = plain_to_feed(item["text"])
-            if shared and item.get("repo"):
-                text = f"[{item['repo']}] {text}"
-            parts.append("• " + text)
-        desc = "\n".join(parts)
-        link = f"https://updates.jao.life/#{block['id']}"
+    for entry in latest:
+        anchor = f"https://updates.jao.life/#{entry['id']}"
         lines.extend([
             "    <item>",
-            f"      <title>{esc_xml(title)}</title>",
-            f"      <link>{esc_xml(link)}</link>",
-            f'      <guid isPermaLink="true">{esc_xml(link)}</guid>',
-            f"      <pubDate>{esc_xml(pub)}</pubDate>",
-            f"      <description>{esc_xml(desc)}</description>",
+            f"      <title>{esc_xml(entry['repo'] + ': ' + entry['subject'])}</title>",
+            f"      <link>{esc_xml(anchor)}</link>",
+            f'      <guid isPermaLink="true">{esc_xml(anchor)}</guid>',
+            f"      <pubDate>{esc_xml(rss_date(entry['et']))}</pubDate>",
+            f"      <description>{esc_xml('• [' + entry['repo'] + '] ' + entry['subject'] + ' — ' + commit_url(entry))}</description>",
             "    </item>",
         ])
     lines.extend(["  </channel>", "</rss>"])
@@ -300,8 +336,8 @@ def bump_cache(sw_text, readme_text):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--local-root", help="Read changelogs from a local checkout tree")
-    ap.add_argument("--online", action="store_true", help="Read changelogs from GitHub")
+    ap.add_argument("--local-root", help="Read git history from a local checkout tree")
+    ap.add_argument("--online", action="store_true", help="Read git history from GitHub")
     ap.add_argument("--token", default=os.environ.get("GITHUB_TOKEN", ""))
     args = ap.parse_args()
     if not args.local_root and not args.online:
@@ -313,7 +349,6 @@ def main():
     feed_path = os.path.join(ROOT, "feed.xml")
     sw_path = os.path.join(ROOT, "sw.js")
     readme_path = os.path.join(ROOT, "README.md")
-    legacy_path = os.path.join(ROOT, "scripts", "legacy-blocks.json")
 
     with open(index_path, encoding="utf-8") as f:
         page = f.read()
@@ -324,90 +359,24 @@ def main():
     with open(readme_path, encoding="utf-8") as f:
         readme_before = f.read()
 
-    page_blocks = read_page_blocks(page)
-    if not page_blocks:
-        raise SystemExit("No existing updates blocks found in index.html")
+    all_commits = []
+    if args.online:
+        for name, branch in list_repos_online(args.token):
+            commits = commits_online(name, branch, args.token)
+            all_commits.extend(commits)
+            print(f"{name}: {len(commits)} commits")
+    else:
+        for name, path, ref in repos_local(args.local_root):
+            commits = commits_local(name, path, ref)
+            all_commits.extend(commits)
+            print(f"{name}: {len(commits)} commits")
 
-    legacy = set()
-    if os.path.exists(legacy_path):
-        with open(legacy_path, encoding="utf-8") as f:
-            legacy = set(json.load(f))
+    entries, hidden_bot, hidden_merge = build_entries(all_commits)
+    if not entries:
+        raise SystemExit("No commits to show")
+    print(f"{len(entries)} entries, {hidden_bot} bot commits hidden, {hidden_merge} merge commits hidden")
 
-    # Keep existing page blocks. Read any saved repo label back too.
-    blocks = {}
-    for block_id, block in page_blocks.items():
-        items = []
-        for item_html in block["html_items"]:
-            repo = None
-            m = re.match(r'\s*<strong class="updates-source">(.*?)</strong>:\s*', item_html, re.S)
-            if m:
-                repo = html.unescape(m.group(1))
-                item_html = item_html[m.end():]
-            items.append({
-                "html": item_html,
-                "text": html_to_markdown(item_html),
-                "repo": repo,
-            })
-        blocks[block_id] = {
-            "id": block["id"],
-            "date": block["date"],
-            "time": block["time"],
-            "items": items,
-        }
-
-    added = []
-    first_repo = {}
-    for repo in SOURCES:
-        text = read_changelog(repo, args.local_root, args.token)
-        if text is None:
-            print(f"::warning::skip {repo}: no CHANGELOG.md")
-            continue
-        parsed = parse_changelog(text)
-        for block_id in sorted(parsed):
-            if block_id in legacy:
-                continue
-            source = parsed[block_id]
-            first_repo.setdefault(block_id, repo)
-            if block_id not in blocks:
-                blocks[block_id] = {
-                    "id": source["id"],
-                    "date": source["date"],
-                    "time": source["time"],
-                    "items": [],
-                }
-            block = blocks[block_id]
-            seen = {}
-            for item in block["items"]:
-                seen.setdefault(plain_to_feed(item["text"]).strip(), item)
-            for item in source["items"]:
-                key = plain_to_feed(item).strip()
-                if key in seen:
-                    if seen[key]["repo"] is None:
-                        seen[key]["repo"] = repo
-                    continue
-                entry = {
-                    "html": markdown_to_html(item),
-                    "text": item,
-                    "repo": repo,
-                }
-                block["items"].append(entry)
-                seen[key] = entry
-                added.append((block_id, repo))
-
-    # Old page entries that no longer match a changelog line came from the
-    # first repo that had the block when it was first added.
-    for block in blocks.values():
-        repo = first_repo.get(block["id"])
-        if not repo:
-            continue
-        for item in block["items"]:
-            if item["repo"] is None:
-                item["repo"] = repo
-
-    all_blocks = sorted(blocks.values(), key=lambda b: b["id"], reverse=True)
-    entries = render_page_entries(all_blocks)
-    feed_text = render_feed(all_blocks)
-
+    entries_html = render_entries(entries)
     start_marker = '  <section class="updates-entry"'
     footer_marker = '\n\n    <footer class="site-foot">'
     start = page.find(start_marker)
@@ -415,21 +384,18 @@ def main():
     if start == -1 or end == -1:
         raise SystemExit("Could not find the entries or footer in index.html")
     page_before = page
-    page = page[:start] + entries + page[end:]
-
-    newest_date = all_blocks[0]["date"]
+    page = page[:start] + entries_html + page[end:]
     page = re.sub(
         r"Updated [A-Z][a-z]+ \d{1,2}, \d{4}\.",
-        f"Updated {long_date(newest_date)}.",
+        f"Updated {long_date(entries[0]['day'])}.",
         page,
         count=1,
     )
 
+    feed_text = render_feed(entries)
     changed = page != page_before or feed_text != feed_before
     if not changed:
-        print("No new changelog blocks.")
-        for block_id, repo in added:
-            print(f"Added {block_id} from {repo}")
+        print("No new commits to show.")
         return
 
     with open(index_path, "w", encoding="utf-8") as f:
@@ -441,8 +407,6 @@ def main():
         f.write(sw_text)
     with open(readme_path, "w", encoding="utf-8") as f:
         f.write(readme_text)
-    for block_id, repo in added:
-        print(f"Added {block_id} from {repo}")
     print(f"Cache is now {cache}")
 
 

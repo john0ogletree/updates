@@ -1,4 +1,4 @@
-name: Sync updates from changelogs
+name: Sync updates from repo commits
 
 on:
   repository_dispatch:
@@ -6,9 +6,9 @@ on:
   push:
     branches: [main]
     paths:
-      - CHANGELOG.md
       - scripts/**
       - .github/workflows/sync-updates.yml
+      - CHANGELOG.md
   schedule:
     - cron: '*/15 * * * *'
   workflow_dispatch:
@@ -26,7 +26,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Build the page, feed and cache from the repo changelogs
+      - name: Build the page and feed from repo commit history
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/build_updates.py --online --token "$GITHUB_TOKEN"
@@ -40,6 +40,6 @@ jobs:
             echo "No changes to commit."
             exit 0
           fi
-          git commit -m "Sync the updates page and feed from repo changelogs"
+          git commit -m "Sync the updates page and feed from repo commits"
           git pull --rebase origin main
           git push
