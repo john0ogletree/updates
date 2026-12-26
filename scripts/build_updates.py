@@ -123,6 +123,13 @@ def parse_changelog(text):
                 "items": [],
             }
             continue
+        if line.startswith("##"):
+            # A heading the sync cannot read ends the block, so its bullets do
+            # not fall into the block above.
+            if cur is not None:
+                blocks[cur["id"]] = cur
+            cur = None
+            continue
         if cur is not None and line.startswith("- "):
             cur["items"].append(line[2:].strip())
     if cur is not None:

@@ -4,6 +4,10 @@ Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-25
 
+### 21:21 ET
+
+- Make an unreadable heading end the block in `parse_changelog`, so bullets under a heading the sync cannot read (such as the old `### 04:44–05:05 ET` ranges) do not fall into the block above. Remove the three bullets that this placed under the `2026-12-10-2231` block on the page. Bump the cache to `updates-page-v40` and update the README.
+
 ### 21:09 ET
 
 - Skip a source repo with no `CHANGELOG.md`: `fetch_changelog` returns `None` on a 404, and the sync prints a warning and continues with the other repos, so one missing changelog cannot stop the updates sync. Other HTTP errors still fail the run. Update the script docstring and the README.
