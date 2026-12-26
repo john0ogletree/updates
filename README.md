@@ -10,7 +10,7 @@ The page lists every day and time block from the source repo `CHANGELOG.md` file
 
 ## Automatic sync
 
-`scripts/build_updates.py` builds the page blocks, the feed, the footer Updated date and the cache name from the source changelogs. It keeps the blocks that are already on the page, merges the entries from every source repo that shares a time id into one block, adds only new time blocks, and leaves alone the old source blocks listed in `scripts/legacy-blocks.json`. An entry that matches one already in the block is not added twice. A block that has entries from more than one repo labels each entry with its repo name: in bold on the page and in square brackets in the feed. The source list also sets the order of the entries:
+`scripts/build_updates.py` builds the page blocks, the feed, the footer Updated date and the cache name from the source changelogs. It keeps the blocks that are already on the page, merges the entries from every source repo that shares a time id into one block, adds only new time blocks, and leaves alone the old source blocks listed in `scripts/legacy-blocks.json`. An entry that matches one already in the block is not added twice. A block that has entries from more than one repo labels each entry with its repo name: in bold on the page and in square brackets in the feed. A source repo with no `CHANGELOG.md` is skipped with a warning, so the sync still adds the other repos' blocks. The source list also sets the order of the entries:
 
 `Link-in-bio`, `storyline`, `css`, `review`, `calc`, `check`, `midnight`, `privacy`, `resume`, `banner`, `video`.
 

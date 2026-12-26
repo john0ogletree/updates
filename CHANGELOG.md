@@ -2,6 +2,12 @@
 
 Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2026-12-25
+
+### 21:09 ET
+
+- Skip a source repo with no `CHANGELOG.md`: `fetch_changelog` returns `None` on a 404, and the sync prints a warning and continues with the other repos, so one missing changelog cannot stop the updates sync. Other HTTP errors still fail the run. Update the script docstring and the README.
+
 ## 2026-12-24
 
 ### 21:10 ET

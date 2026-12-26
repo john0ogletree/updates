@@ -13,7 +13,9 @@ The page keeps its existing blocks. When several source repos have a block with
 the same time id, their entries are merged into one block and an entry that is
 already in the block is not added twice. Each entry in a shared block carries
 the name of its source repo. A new block from a changelog is added when its
-time id is not on the page and not in legacy-blocks.json.
+time id is not on the page and not in legacy-blocks.json. A source repo with
+no CHANGELOG.md is skipped with a warning, so the sync still runs for the
+other repos.
 """
 
 import argparse
@@ -23,6 +25,7 @@ import json
 import os
 import re
 import sys
+import urllib.error
 import urllib.request
 
 OWNER = "john0ogletree"
@@ -59,7 +62,11 @@ BLOCK_RE = re.compile(
 
 
 def fetch_changelog(repo, token):
-    """Read CHANGELOG.md through the GitHub API so the copy is never stale."""
+    """Read CHANGELOG.md through the GitHub API so the copy is never stale.
+
+    A repo with no CHANGELOG.md gets None, so the sync skips that repo with a
+    warning instead of stopping the run for every repo.
+    """
     url = f"https://api.github.com/repos/{OWNER}/{repo}/contents/CHANGELOG.md?ref=main"
     headers = {
         "User-Agent": "updates-sync",
@@ -69,8 +76,13 @@ def fetch_changelog(repo, token):
     if token:
         headers["Authorization"] = f"Bearer {token}"
     req = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return resp.read().decode("utf-8")
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            return resp.read().decode("utf-8")
+    except urllib.error.HTTPError as error:
+        if error.code == 404:
+            return None
+        raise
 
 
 def read_changelog(repo, local_root, token):
@@ -341,7 +353,7 @@ def main():
     for repo in SOURCES:
         text = read_changelog(repo, args.local_root, args.token)
         if text is None:
-            print(f"skip {repo}: no CHANGELOG.md", file=sys.stderr)
+            print(f"::warning::skip {repo}: no CHANGELOG.md")
             continue
         parsed = parse_changelog(text)
         for block_id in sorted(parsed):
