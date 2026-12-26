@@ -5,7 +5,14 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 21:19:00 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:32:00 -0500</lastBuildDate>
+    <item>
+      <title>updates: Build the updates page from the commit history of all repos</title>
+      <link>https://updates.jao.life/#2026-12-25-2132-updates-d60252f</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2132-updates-d60252f</guid>
+      <pubDate>Fri, 25 Dec 2026 21:32:00 -0500</pubDate>
+      <description>• [updates] Build the updates page from the commit history of all repos — https://github.com/john0ogletree/updates/commit/d60252f1aefbe351f8c24cdb7646840173b2cecb</description>
+    </item>
     <item>
       <title>updates: Stop unreadable changelog headings from leaking bullets into the block above</title>
       <link>https://updates.jao.life/#2026-12-25-2119-updates-15de7ad</link>
@@ -523,13 +530,6 @@
       <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0648-check-01c12aa</guid>
       <pubDate>Thu, 24 Dec 2026 06:48:00 -0500</pubDate>
       <description>• [check] Signal the updates repo when the changelog changes — https://github.com/john0ogletree/check/commit/01c12aabf27ed484cce96a90d3b9194eeac7f3c0</description>
-    </item>
-    <item>
-      <title>calc: Signal the updates repo when the changelog changes</title>
-      <link>https://updates.jao.life/#2026-12-24-0648-calc-c205972</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0648-calc-c205972</guid>
-      <pubDate>Thu, 24 Dec 2026 06:48:00 -0500</pubDate>
-      <description>• [calc] Signal the updates repo when the changelog changes — https://github.com/john0ogletree/calc/commit/c20597218254f3abbadc10ac9b9aa593ee919d49</description>
     </item>
   </channel>
 </rss>
