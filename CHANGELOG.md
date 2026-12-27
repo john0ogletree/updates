@@ -2,6 +2,12 @@
 
 Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2026-12-27
+
+### 09:12 ET
+
+- Add a work in progress notice under the header links and a line in the footer. The notice uses the `.site-wip` rule in `kernel.css`. Bump the cache to `updates-page-v43` and update the README.
+
 ## 2026-12-25
 
 ### 21:32 ET
