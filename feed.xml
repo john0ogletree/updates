@@ -5,7 +5,42 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 03:53:00 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 09:13:00 -0500</lastBuildDate>
+    <item>
+      <title>css: Add the shared work in progress notice style</title>
+      <link>https://updates.jao.life/#2026-12-27-0913-css-c9a62e9</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0913-css-c9a62e9</guid>
+      <pubDate>Sun, 27 Dec 2026 09:13:00 -0500</pubDate>
+      <description>• [css] Add the shared work in progress notice style — https://github.com/john0ogletree/css/commit/c9a62e91e70816575efe53c783a1c82ecb0e703d</description>
+    </item>
+    <item>
+      <title>privacy: Add a work in progress notice to the privacy policy</title>
+      <link>https://updates.jao.life/#2026-12-27-0913-privacy-f856f2d</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0913-privacy-f856f2d</guid>
+      <pubDate>Sun, 27 Dec 2026 09:13:00 -0500</pubDate>
+      <description>• [privacy] Add a work in progress notice to the privacy policy — https://github.com/john0ogletree/privacy/commit/f856f2de83619d1fad4f844612d61dfee966e52c</description>
+    </item>
+    <item>
+      <title>review: Add a work in progress notice to the review site</title>
+      <link>https://updates.jao.life/#2026-12-27-0913-review-856f351</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0913-review-856f351</guid>
+      <pubDate>Sun, 27 Dec 2026 09:13:00 -0500</pubDate>
+      <description>• [review] Add a work in progress notice to the review site — https://github.com/john0ogletree/review/commit/856f35180d40b27298a2ba7523fec7e67ac380d3</description>
+    </item>
+    <item>
+      <title>updates: Add a work in progress notice to the updates page</title>
+      <link>https://updates.jao.life/#2026-12-27-0913-updates-da21dea</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0913-updates-da21dea</guid>
+      <pubDate>Sun, 27 Dec 2026 09:13:00 -0500</pubDate>
+      <description>• [updates] Add a work in progress notice to the updates page — https://github.com/john0ogletree/updates/commit/da21deac62aa43c7108cc0843c430d0db03449d6</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Add a work in progress notice to jao.life</title>
+      <link>https://updates.jao.life/#2026-12-27-0913-link-in-bio-48780a0</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0913-link-in-bio-48780a0</guid>
+      <pubDate>Sun, 27 Dec 2026 09:13:00 -0500</pubDate>
+      <description>• [Link-in-bio] Add a work in progress notice to jao.life — https://github.com/john0ogletree/Link-in-bio/commit/48780a0d6c23faace46ca05505f185c408bc4c0c</description>
+    </item>
     <item>
       <title>css: Style the work in progress notice on the search site</title>
       <link>https://updates.jao.life/#2026-12-27-0353-css-69ccab8</link>
@@ -495,41 +530,6 @@
       <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-2110-updates-9dc7d0d</guid>
       <pubDate>Thu, 24 Dec 2026 21:10:00 -0500</pubDate>
       <description>• [updates] Label entries in shared updates blocks with their repo — https://github.com/john0ogletree/updates/commit/9dc7d0dcc696ca63ff656ceb9b752d7734b3e83d</description>
-    </item>
-    <item>
-      <title>updates: Merge entries from every repo in a shared time block</title>
-      <link>https://updates.jao.life/#2026-12-24-2101-updates-e1cf73a</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-2101-updates-e1cf73a</guid>
-      <pubDate>Thu, 24 Dec 2026 21:01:00 -0500</pubDate>
-      <description>• [updates] Merge entries from every repo in a shared time block — https://github.com/john0ogletree/updates/commit/e1cf73a45471d47e794f9e6003862afbcb33ae2f</description>
-    </item>
-    <item>
-      <title>css: Restore the Storyline feed preview to 4:5</title>
-      <link>https://updates.jao.life/#2026-12-24-2056-css-5341823</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-2056-css-5341823</guid>
-      <pubDate>Thu, 24 Dec 2026 20:56:00 -0500</pubDate>
-      <description>• [css] Restore the Storyline feed preview to 4:5 — https://github.com/john0ogletree/css/commit/534182321f571b86955f5692b04b4e564b24b906</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Restore the Storyline card to the 4:5 feed</title>
-      <link>https://updates.jao.life/#2026-12-24-2056-link-in-bio-f600d0d</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-2056-link-in-bio-f600d0d</guid>
-      <pubDate>Thu, 24 Dec 2026 20:56:00 -0500</pubDate>
-      <description>• [Link-in-bio] Restore the Storyline card to the 4:5 feed — https://github.com/john0ogletree/Link-in-bio/commit/f600d0d7a60293477f3d9ddf48f4bb47afe46a65</description>
-    </item>
-    <item>
-      <title>storyline: Restore the Storyline feed post to 4:5</title>
-      <link>https://updates.jao.life/#2026-12-24-2056-storyline-35ad8f6</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-2056-storyline-35ad8f6</guid>
-      <pubDate>Thu, 24 Dec 2026 20:56:00 -0500</pubDate>
-      <description>• [storyline] Restore the Storyline feed post to 4:5 — https://github.com/john0ogletree/storyline/commit/35ad8f64eced8121ecbccdd1c5d3db7f5e95c79f</description>
-    </item>
-    <item>
-      <title>css: Switch the Storyline feed preview to 3:4</title>
-      <link>https://updates.jao.life/#2026-12-24-2043-css-d345c64</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-2043-css-d345c64</guid>
-      <pubDate>Thu, 24 Dec 2026 20:43:00 -0500</pubDate>
-      <description>• [css] Switch the Storyline feed preview to 3:4 — https://github.com/john0ogletree/css/commit/d345c64b8e1e81e8faa267c4d537771f285902d6</description>
     </item>
   </channel>
 </rss>
