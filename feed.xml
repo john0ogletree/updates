@@ -5,7 +5,98 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 09:13:00 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:04:00 -0500</lastBuildDate>
+    <item>
+      <title>search: Fill in Other films and TV for 77 Game of Thrones and Stranger Things cast members</title>
+      <link>https://updates.jao.life/#2026-12-27-1104-search-ada42ba</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1104-search-ada42ba</guid>
+      <pubDate>Sun, 27 Dec 2026 11:04:00 -0500</pubDate>
+      <description>• [search] Fill in Other films and TV for 77 Game of Thrones and Stranger Things cast members — https://github.com/john0ogletree/search/commit/ada42ba4770ff641a12a671850d3e691ff1c6571</description>
+    </item>
+    <item>
+      <title>search: Add 14 more film and TV work pages from IMDb cast lists</title>
+      <link>https://updates.jao.life/#2026-12-27-1043-search-48530ac</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1043-search-48530ac</guid>
+      <pubDate>Sun, 27 Dec 2026 10:43:00 -0500</pubDate>
+      <description>• [search] Add 14 more film and TV work pages from IMDb cast lists — https://github.com/john0ogletree/search/commit/48530ace6bcd9008209aab81ea5f572e022b8c5f</description>
+    </item>
+    <item>
+      <title>search: Add the full IMDb cast for Stranger Things and Game of Thrones</title>
+      <link>https://updates.jao.life/#2026-12-27-1031-search-729510e</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1031-search-729510e</guid>
+      <pubDate>Sun, 27 Dec 2026 10:31:00 -0500</pubDate>
+      <description>• [search] Add the full IMDb cast for Stranger Things and Game of Thrones — https://github.com/john0ogletree/search/commit/729510e1f2347342126dce11ef1cf4707783aaf2</description>
+    </item>
+    <item>
+      <title>search: Add Stranger Things, The Martian, Game of Thrones and The Dark Knight work pages</title>
+      <link>https://updates.jao.life/#2026-12-27-1021-search-e642eaf</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1021-search-e642eaf</guid>
+      <pubDate>Sun, 27 Dec 2026 10:21:00 -0500</pubDate>
+      <description>• [search] Add Stranger Things, The Martian, Game of Thrones and The Dark Knight work pages — https://github.com/john0ogletree/search/commit/e642eaf85be7f609e681ad757888f0732d23f533</description>
+    </item>
+    <item>
+      <title>search: Update search page text for the other films and TV pages</title>
+      <link>https://updates.jao.life/#2026-12-27-1006-search-7c1f3f3</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1006-search-7c1f3f3</guid>
+      <pubDate>Sun, 27 Dec 2026 10:06:00 -0500</pubDate>
+      <description>• [search] Update search page text for the other films and TV pages — https://github.com/john0ogletree/search/commit/7c1f3f3667e107fd48639b4eba6d7ddae175858a</description>
+    </item>
+    <item>
+      <title>Tip: Add the work in progress notice to the tip page</title>
+      <link>https://updates.jao.life/#2026-12-27-0953-tip-aa9cc8d</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0953-tip-aa9cc8d</guid>
+      <pubDate>Sun, 27 Dec 2026 09:53:00 -0500</pubDate>
+      <description>• [Tip] Add the work in progress notice to the tip page — https://github.com/john0ogletree/Tip/commit/aa9cc8dcb9f2fcf3feb22d0367f920f7d3cd84ab</description>
+    </item>
+    <item>
+      <title>video: Add the work in progress notice to the video page</title>
+      <link>https://updates.jao.life/#2026-12-27-0953-video-882740d</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0953-video-882740d</guid>
+      <pubDate>Sun, 27 Dec 2026 09:53:00 -0500</pubDate>
+      <description>• [video] Add the work in progress notice to the video page — https://github.com/john0ogletree/video/commit/882740d1448bc0e8f74ad513b9aff4bc500d7126</description>
+    </item>
+    <item>
+      <title>midnight: Add the work in progress notice to the countdown page</title>
+      <link>https://updates.jao.life/#2026-12-27-0953-midnight-2c3084f</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0953-midnight-2c3084f</guid>
+      <pubDate>Sun, 27 Dec 2026 09:53:00 -0500</pubDate>
+      <description>• [midnight] Add the work in progress notice to the countdown page — https://github.com/john0ogletree/midnight/commit/2c3084f08d5c7abbef334fe939afc2d248dde6d7</description>
+    </item>
+    <item>
+      <title>map: Add the work in progress notice to the map page</title>
+      <link>https://updates.jao.life/#2026-12-27-0953-map-5875228</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0953-map-5875228</guid>
+      <pubDate>Sun, 27 Dec 2026 09:53:00 -0500</pubDate>
+      <description>• [map] Add the work in progress notice to the map page — https://github.com/john0ogletree/map/commit/587522832de93dd38fc9c379dec9161cc7bdd17e</description>
+    </item>
+    <item>
+      <title>resume: Add the work in progress notice to the resume page</title>
+      <link>https://updates.jao.life/#2026-12-27-0953-resume-915ea00</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0953-resume-915ea00</guid>
+      <pubDate>Sun, 27 Dec 2026 09:53:00 -0500</pubDate>
+      <description>• [resume] Add the work in progress notice to the resume page — https://github.com/john0ogletree/resume/commit/915ea002e3ff3023ae7eb8b4259170a044254fe8</description>
+    </item>
+    <item>
+      <title>check: Add the work in progress notice to the origin checker</title>
+      <link>https://updates.jao.life/#2026-12-27-0953-check-927f792</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0953-check-927f792</guid>
+      <pubDate>Sun, 27 Dec 2026 09:53:00 -0500</pubDate>
+      <description>• [check] Add the work in progress notice to the origin checker — https://github.com/john0ogletree/check/commit/927f792351b0875989d510db6faeabcd9028335f</description>
+    </item>
+    <item>
+      <title>calc: Add the work in progress notice to the calculator page</title>
+      <link>https://updates.jao.life/#2026-12-27-0953-calc-5e71e93</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0953-calc-5e71e93</guid>
+      <pubDate>Sun, 27 Dec 2026 09:53:00 -0500</pubDate>
+      <description>• [calc] Add the work in progress notice to the calculator page — https://github.com/john0ogletree/calc/commit/5e71e93d9c074fa43bb6c6a06e081ebd80efe078</description>
+    </item>
+    <item>
+      <title>storyline: Add the work in progress notice to the Storyline page</title>
+      <link>https://updates.jao.life/#2026-12-27-0953-storyline-2c1cc0e</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0953-storyline-2c1cc0e</guid>
+      <pubDate>Sun, 27 Dec 2026 09:53:00 -0500</pubDate>
+      <description>• [storyline] Add the work in progress notice to the Storyline page — https://github.com/john0ogletree/storyline/commit/2c1cc0e681c763c75023c6f2f73cbaac7899819c</description>
+    </item>
     <item>
       <title>css: Add the shared work in progress notice style</title>
       <link>https://updates.jao.life/#2026-12-27-0913-css-c9a62e9</link>
@@ -439,97 +530,6 @@
       <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2201-storyline-f3d49d3</guid>
       <pubDate>Fri, 25 Dec 2026 22:01:00 -0500</pubDate>
       <description>• [storyline] Remove the updates signal workflow — https://github.com/john0ogletree/storyline/commit/f3d49d3aa9477510e67f88d5852873d7d12a25f4</description>
-    </item>
-    <item>
-      <title>css: Remove the updates signal workflow</title>
-      <link>https://updates.jao.life/#2026-12-25-2201-css-2eedd1d</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2201-css-2eedd1d</guid>
-      <pubDate>Fri, 25 Dec 2026 22:01:00 -0500</pubDate>
-      <description>• [css] Remove the updates signal workflow — https://github.com/john0ogletree/css/commit/2eedd1d877eba0a769b4714bb794a5873f5d2b3b</description>
-    </item>
-    <item>
-      <title>check: Remove the updates signal workflow</title>
-      <link>https://updates.jao.life/#2026-12-25-2201-check-83ce430</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2201-check-83ce430</guid>
-      <pubDate>Fri, 25 Dec 2026 22:01:00 -0500</pubDate>
-      <description>• [check] Remove the updates signal workflow — https://github.com/john0ogletree/check/commit/83ce430c0fc367852bdb45e7185aeb354d3cafa8</description>
-    </item>
-    <item>
-      <title>calc: Remove the updates signal workflow</title>
-      <link>https://updates.jao.life/#2026-12-25-2201-calc-6233e93</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2201-calc-6233e93</guid>
-      <pubDate>Fri, 25 Dec 2026 22:01:00 -0500</pubDate>
-      <description>• [calc] Remove the updates signal workflow — https://github.com/john0ogletree/calc/commit/6233e93dd8a47e4f16d33220ad676fb09dbc4851</description>
-    </item>
-    <item>
-      <title>banner: Remove the updates signal workflow</title>
-      <link>https://updates.jao.life/#2026-12-25-2201-banner-14f17f2</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2201-banner-14f17f2</guid>
-      <pubDate>Fri, 25 Dec 2026 22:01:00 -0500</pubDate>
-      <description>• [banner] Remove the updates signal workflow — https://github.com/john0ogletree/banner/commit/14f17f2c6c885a2200d34674e456408fb317f61e</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Remove the updates signal workflow</title>
-      <link>https://updates.jao.life/#2026-12-25-2200-link-in-bio-999834b</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2200-link-in-bio-999834b</guid>
-      <pubDate>Fri, 25 Dec 2026 22:00:00 -0500</pubDate>
-      <description>• [Link-in-bio] Remove the updates signal workflow — https://github.com/john0ogletree/Link-in-bio/commit/999834b8a3a2e5a8c63ef4af13fc839151fc3217</description>
-    </item>
-    <item>
-      <title>updates: Build the updates page from the commit history of all repos</title>
-      <link>https://updates.jao.life/#2026-12-25-2132-updates-d60252f</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2132-updates-d60252f</guid>
-      <pubDate>Fri, 25 Dec 2026 21:32:00 -0500</pubDate>
-      <description>• [updates] Build the updates page from the commit history of all repos — https://github.com/john0ogletree/updates/commit/d60252f1aefbe351f8c24cdb7646840173b2cecb</description>
-    </item>
-    <item>
-      <title>updates: Stop unreadable changelog headings from leaking bullets into the block above</title>
-      <link>https://updates.jao.life/#2026-12-25-2119-updates-15de7ad</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2119-updates-15de7ad</guid>
-      <pubDate>Fri, 25 Dec 2026 21:19:00 -0500</pubDate>
-      <description>• [updates] Stop unreadable changelog headings from leaking bullets into the block above — https://github.com/john0ogletree/updates/commit/15de7adb3b5b55900957bfa1b6af4767202ac343</description>
-    </item>
-    <item>
-      <title>updates: Skip a source repo with no changelog in the updates sync</title>
-      <link>https://updates.jao.life/#2026-12-25-2109-updates-5de9ed6</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2109-updates-5de9ed6</guid>
-      <pubDate>Fri, 25 Dec 2026 21:09:00 -0500</pubDate>
-      <description>• [updates] Skip a source repo with no changelog in the updates sync — https://github.com/john0ogletree/updates/commit/5de9ed6cbeeb43b3cdf22438a352b5a2dc5fc924</description>
-    </item>
-    <item>
-      <title>storyline: Undo the Storyline single-file layout</title>
-      <link>https://updates.jao.life/#2026-12-25-2103-storyline-3787016</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2103-storyline-3787016</guid>
-      <pubDate>Fri, 25 Dec 2026 21:03:00 -0500</pubDate>
-      <description>• [storyline] Undo the Storyline single-file layout — https://github.com/john0ogletree/storyline/commit/37870163888fd28f67242c625ef015367ef70ec3</description>
-    </item>
-    <item>
-      <title>storyline: Make Storyline a single-file page</title>
-      <link>https://updates.jao.life/#2026-12-25-2058-storyline-e16e952</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2058-storyline-e16e952</guid>
-      <pubDate>Fri, 25 Dec 2026 20:58:00 -0500</pubDate>
-      <description>• [storyline] Make Storyline a single-file page — https://github.com/john0ogletree/storyline/commit/e16e95200c7c54eff7f548d2e02545076081b994</description>
-    </item>
-    <item>
-      <title>storyline: Draw the Storyline watermark as a background overlay</title>
-      <link>https://updates.jao.life/#2026-12-25-2049-storyline-ca72749</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2049-storyline-ca72749</guid>
-      <pubDate>Fri, 25 Dec 2026 20:49:00 -0500</pubDate>
-      <description>• [storyline] Draw the Storyline watermark as a background overlay — https://github.com/john0ogletree/storyline/commit/ca7274968ca9cbd3022a3515abb6522402e12765</description>
-    </item>
-    <item>
-      <title>storyline: Add a watermark upload to Storyline posts</title>
-      <link>https://updates.jao.life/#2026-12-25-0000-storyline-8f4682f</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-0000-storyline-8f4682f</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
-      <description>• [storyline] Add a watermark upload to Storyline posts — https://github.com/john0ogletree/storyline/commit/8f4682fc7ec736fa523fe0dbcd59b91db20c468c</description>
-    </item>
-    <item>
-      <title>updates: Label entries in shared updates blocks with their repo</title>
-      <link>https://updates.jao.life/#2026-12-24-2110-updates-9dc7d0d</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-2110-updates-9dc7d0d</guid>
-      <pubDate>Thu, 24 Dec 2026 21:10:00 -0500</pubDate>
-      <description>• [updates] Label entries in shared updates blocks with their repo — https://github.com/john0ogletree/updates/commit/9dc7d0dcc696ca63ff656ceb9b752d7734b3e83d</description>
     </item>
   </channel>
 </rss>
