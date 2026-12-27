@@ -5,7 +5,147 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 17:12:00 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:44:00 -0500</lastBuildDate>
+    <item>
+      <title>Link-in-bio: Add a Map card and footer link to map.jao.life</title>
+      <link>https://updates.jao.life/#2026-12-26-2044-link-in-bio-334f82f</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-2044-link-in-bio-334f82f</guid>
+      <pubDate>Sat, 26 Dec 2026 20:44:00 -0500</pubDate>
+      <description>• [Link-in-bio] Add a Map card and footer link to map.jao.life — https://github.com/john0ogletree/Link-in-bio/commit/334f82fd4e130c3af801bdd118da891666227c66</description>
+    </item>
+    <item>
+      <title>privacy: Cover map.jao.life in the privacy policy</title>
+      <link>https://updates.jao.life/#2026-12-26-2042-privacy-2f898e8</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-2042-privacy-2f898e8</guid>
+      <pubDate>Sat, 26 Dec 2026 20:42:00 -0500</pubDate>
+      <description>• [privacy] Cover map.jao.life in the privacy policy — https://github.com/john0ogletree/privacy/commit/2f898e894993e5e56d7161149362b3833097a9c7</description>
+    </item>
+    <item>
+      <title>Link-in-bio: List the new map repo in the README</title>
+      <link>https://updates.jao.life/#2026-12-26-2039-link-in-bio-31409d3</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-2039-link-in-bio-31409d3</guid>
+      <pubDate>Sat, 26 Dec 2026 20:39:00 -0500</pubDate>
+      <description>• [Link-in-bio] List the new map repo in the README — https://github.com/john0ogletree/Link-in-bio/commit/31409d34545424bd99ec877abfb9e304eab67cd8</description>
+    </item>
+    <item>
+      <title>map: Add the map.jao.life starter page with a Leaflet OpenStreetMap view</title>
+      <link>https://updates.jao.life/#2026-12-26-2039-map-1afb6b1</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-2039-map-1afb6b1</guid>
+      <pubDate>Sat, 26 Dec 2026 20:39:00 -0500</pubDate>
+      <description>• [map] Add the map.jao.life starter page with a Leaflet OpenStreetMap view — https://github.com/john0ogletree/map/commit/1afb6b1f1b994190fb1fcda1d75a36443bf06695</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Drop the search class mention from the README</title>
+      <link>https://updates.jao.life/#2026-12-26-2025-link-in-bio-c0818a7</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-2025-link-in-bio-c0818a7</guid>
+      <pubDate>Sat, 26 Dec 2026 20:25:00 -0500</pubDate>
+      <description>• [Link-in-bio] Drop the search class mention from the README — https://github.com/john0ogletree/Link-in-bio/commit/c0818a7805172f611defb9983d7ea4d6d0711df6</description>
+    </item>
+    <item>
+      <title>css: Remove the unused search page and film rules after deleting the search site</title>
+      <link>https://updates.jao.life/#2026-12-26-2025-css-64d0b02</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-2025-css-64d0b02</guid>
+      <pubDate>Sat, 26 Dec 2026 20:25:00 -0500</pubDate>
+      <description>• [css] Remove the unused search page and film rules after deleting the search site — https://github.com/john0ogletree/css/commit/64d0b026c57921ac8e5e5639616213cb55d5c1f6</description>
+    </item>
+    <item>
+      <title>privacy: Remove search.jao.life from the policy after deleting the search repo</title>
+      <link>https://updates.jao.life/#2026-12-26-2022-privacy-801ba93</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-2022-privacy-801ba93</guid>
+      <pubDate>Sat, 26 Dec 2026 20:22:00 -0500</pubDate>
+      <description>• [privacy] Remove search.jao.life from the policy after deleting the search repo — https://github.com/john0ogletree/privacy/commit/801ba93621f68d1272c3674b94852b0ef84cd0fa</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Remove the Search card and link after deleting the search repo</title>
+      <link>https://updates.jao.life/#2026-12-26-2022-link-in-bio-b460313</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-2022-link-in-bio-b460313</guid>
+      <pubDate>Sat, 26 Dec 2026 20:22:00 -0500</pubDate>
+      <description>• [Link-in-bio] Remove the Search card and link after deleting the search repo — https://github.com/john0ogletree/Link-in-bio/commit/b46031378a0efaee4f5b5c42d9acbe35c04248c1</description>
+    </item>
+    <item>
+      <title>css: Style the film description and facts line</title>
+      <link>https://updates.jao.life/#2026-12-26-2011-css-a9fb05c</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-2011-css-a9fb05c</guid>
+      <pubDate>Sat, 26 Dec 2026 20:11:00 -0500</pubDate>
+      <description>• [css] Style the film description and facts line — https://github.com/john0ogletree/css/commit/a9fb05c7b557c2c748d7bb6ebe5132c4ff20f80c</description>
+    </item>
+    <item>
+      <title>css: Add film page styles and result card hover style</title>
+      <link>https://updates.jao.life/#2026-12-26-2006-css-8d7cfa5</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-2006-css-8d7cfa5</guid>
+      <pubDate>Sat, 26 Dec 2026 20:06:00 -0500</pubDate>
+      <description>• [css] Add film page styles and result card hover style — https://github.com/john0ogletree/css/commit/8d7cfa5f3203329de044b531625102c210b119ec</description>
+    </item>
+    <item>
+      <title>css: Bring back the MCU lineup rules and result link style</title>
+      <link>https://updates.jao.life/#2026-12-26-2000-css-d5623b5</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-2000-css-d5623b5</guid>
+      <pubDate>Sat, 26 Dec 2026 20:00:00 -0500</pubDate>
+      <description>• [css] Bring back the MCU lineup rules and result link style — https://github.com/john0ogletree/css/commit/d5623b52066648dd0a0c59dc6d715149c0900d21</description>
+    </item>
+    <item>
+      <title>css: Drop the MCU lineup rules and card style for plain search results</title>
+      <link>https://updates.jao.life/#2026-12-26-1953-css-35abda5</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1953-css-35abda5</guid>
+      <pubDate>Sat, 26 Dec 2026 19:53:00 -0500</pubDate>
+      <description>• [css] Drop the MCU lineup rules and card style for plain search results — https://github.com/john0ogletree/css/commit/35abda5f91ff9992622d9ed72346e75f5d4b0c16</description>
+    </item>
+    <item>
+      <title>css: Remove the unused search-other-title rule</title>
+      <link>https://updates.jao.life/#2026-12-26-1919-css-3956251</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1919-css-3956251</guid>
+      <pubDate>Sat, 26 Dec 2026 19:19:00 -0500</pubDate>
+      <description>• [css] Remove the unused search-other-title rule — https://github.com/john0ogletree/css/commit/39562512d2e53d0dbe58be73534b5ae8062353e4</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Update the Search card text to the MCU film lineup</title>
+      <link>https://updates.jao.life/#2026-12-26-1913-link-in-bio-2cdc567</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1913-link-in-bio-2cdc567</guid>
+      <pubDate>Sat, 26 Dec 2026 19:13:00 -0500</pubDate>
+      <description>• [Link-in-bio] Update the Search card text to the MCU film lineup — https://github.com/john0ogletree/Link-in-bio/commit/2cdc56716c320ebbe63f1b08cfce782cbc42ef5c</description>
+    </item>
+    <item>
+      <title>privacy: Note the MCU film list in place of the search index</title>
+      <link>https://updates.jao.life/#2026-12-26-1913-privacy-f033595</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1913-privacy-f033595</guid>
+      <pubDate>Sat, 26 Dec 2026 19:13:00 -0500</pubDate>
+      <description>• [privacy] Note the MCU film list in place of the search index — https://github.com/john0ogletree/privacy/commit/f033595f1dd103395fbc61b93f5d5ef61f1fc030</description>
+    </item>
+    <item>
+      <title>css: Add MCU saga and phase group heading styles for search</title>
+      <link>https://updates.jao.life/#2026-12-26-1853-css-667a2ed</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1853-css-667a2ed</guid>
+      <pubDate>Sat, 26 Dec 2026 18:53:00 -0500</pubDate>
+      <description>• [css] Add MCU saga and phase group heading styles for search — https://github.com/john0ogletree/css/commit/667a2edd222afc925d9b577a99b0990c62e9cd91</description>
+    </item>
+    <item>
+      <title>css: Add MCU lineup styles for search.jao.life</title>
+      <link>https://updates.jao.life/#2026-12-26-1842-css-744ac64</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1842-css-744ac64</guid>
+      <pubDate>Sat, 26 Dec 2026 18:42:00 -0500</pubDate>
+      <description>• [css] Add MCU lineup styles for search.jao.life — https://github.com/john0ogletree/css/commit/744ac64d78e0401c6011db07dbe284a0ef970191</description>
+    </item>
+    <item>
+      <title>css: Add search page styles for search.jao.life</title>
+      <link>https://updates.jao.life/#2026-12-26-1828-css-717f706</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1828-css-717f706</guid>
+      <pubDate>Sat, 26 Dec 2026 18:28:00 -0500</pubDate>
+      <description>• [css] Add search page styles for search.jao.life — https://github.com/john0ogletree/css/commit/717f706e8be65adab491f0ed858b55126afa9caf</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Move search to search.jao.life</title>
+      <link>https://updates.jao.life/#2026-12-26-1828-link-in-bio-aee634f</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1828-link-in-bio-aee634f</guid>
+      <pubDate>Sat, 26 Dec 2026 18:28:00 -0500</pubDate>
+      <description>• [Link-in-bio] Move search to search.jao.life — https://github.com/john0ogletree/Link-in-bio/commit/aee634f4eb00714e3664a8e6b7e82ea2705f7285</description>
+    </item>
+    <item>
+      <title>privacy: Cover search.jao.life in the policy</title>
+      <link>https://updates.jao.life/#2026-12-26-1828-privacy-4482c2d</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1828-privacy-4482c2d</guid>
+      <pubDate>Sat, 26 Dec 2026 18:28:00 -0500</pubDate>
+      <description>• [privacy] Cover search.jao.life in the policy — https://github.com/john0ogletree/privacy/commit/4482c2d265f8c6e17155ce8ef4db1432dc5866fd</description>
+    </item>
     <item>
       <title>css: Keep grids in the same columns on phones and desktop</title>
       <link>https://updates.jao.life/#2026-12-26-1712-css-5a73e45</link>
@@ -390,146 +530,6 @@
       <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1803-link-in-bio-ff7f38d</guid>
       <pubDate>Thu, 24 Dec 2026 18:03:00 -0500</pubDate>
       <description>• [Link-in-bio] Log the tighter Storyline preview panel — https://github.com/john0ogletree/Link-in-bio/commit/ff7f38d73f8b44ff567e4630657997f3a4b278d8</description>
-    </item>
-    <item>
-      <title>storyline: Fit the preview panel to the stage and load kernel.css?v=6</title>
-      <link>https://updates.jao.life/#2026-12-24-1803-storyline-2ced5b6</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1803-storyline-2ced5b6</guid>
-      <pubDate>Thu, 24 Dec 2026 18:03:00 -0500</pubDate>
-      <description>• [storyline] Fit the preview panel to the stage and load kernel.css?v=6 — https://github.com/john0ogletree/storyline/commit/2ced5b64b680c9f9394642898949cf1d717e1d60</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Log the compact Storyline layout</title>
-      <link>https://updates.jao.life/#2026-12-24-1642-link-in-bio-f3cc431</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1642-link-in-bio-f3cc431</guid>
-      <pubDate>Thu, 24 Dec 2026 16:42:00 -0500</pubDate>
-      <description>• [Link-in-bio] Log the compact Storyline layout — https://github.com/john0ogletree/Link-in-bio/commit/f3cc431b52eb5195c22b1263e613b7473d8010a6</description>
-    </item>
-    <item>
-      <title>storyline: Make the layout compact and load kernel.css?v=5</title>
-      <link>https://updates.jao.life/#2026-12-24-1642-storyline-65f495c</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1642-storyline-65f495c</guid>
-      <pubDate>Thu, 24 Dec 2026 16:42:00 -0500</pubDate>
-      <description>• [storyline] Make the layout compact and load kernel.css?v=5 — https://github.com/john0ogletree/storyline/commit/65f495c54298c3e20541c32e4faca2045d6247ed</description>
-    </item>
-    <item>
-      <title>css: Make the Storyline layout compact</title>
-      <link>https://updates.jao.life/#2026-12-24-1642-css-44dace9</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1642-css-44dace9</guid>
-      <pubDate>Thu, 24 Dec 2026 16:42:00 -0500</pubDate>
-      <description>• [css] Make the Storyline layout compact — https://github.com/john0ogletree/css/commit/44dace9e47ca6e56cde67f630e655f9040687763</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Record the Storyline title size fix</title>
-      <link>https://updates.jao.life/#2026-12-24-1103-link-in-bio-3e946b7</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1103-link-in-bio-3e946b7</guid>
-      <pubDate>Thu, 24 Dec 2026 11:03:00 -0500</pubDate>
-      <description>• [Link-in-bio] Record the Storyline title size fix — https://github.com/john0ogletree/Link-in-bio/commit/3e946b7e3a43aefffa8ff99072b764b800c12152</description>
-    </item>
-    <item>
-      <title>storyline: Bump Storyline stylesheet to v4 and cache to storyline-v5</title>
-      <link>https://updates.jao.life/#2026-12-24-1103-storyline-937cc26</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1103-storyline-937cc26</guid>
-      <pubDate>Thu, 24 Dec 2026 11:03:00 -0500</pubDate>
-      <description>• [storyline] Bump Storyline stylesheet to v4 and cache to storyline-v5 — https://github.com/john0ogletree/storyline/commit/937cc26a58638ecdba63614be553d08cb8710532</description>
-    </item>
-    <item>
-      <title>css: Keep the Storyline masthead title large</title>
-      <link>https://updates.jao.life/#2026-12-24-1103-css-33203da</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1103-css-33203da</guid>
-      <pubDate>Thu, 24 Dec 2026 11:03:00 -0500</pubDate>
-      <description>• [css] Keep the Storyline masthead title large — https://github.com/john0ogletree/css/commit/33203dace051de7f065f098af4625302388a6ae7</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Record the Storyline editorial redesign</title>
-      <link>https://updates.jao.life/#2026-12-24-1059-link-in-bio-28e5b31</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1059-link-in-bio-28e5b31</guid>
-      <pubDate>Thu, 24 Dec 2026 10:59:00 -0500</pubDate>
-      <description>• [Link-in-bio] Record the Storyline editorial redesign — https://github.com/john0ogletree/Link-in-bio/commit/28e5b3123d4ce49e95e975da7e089270679797fc</description>
-    </item>
-    <item>
-      <title>storyline: Add masthead markup and bump Storyline to the new look</title>
-      <link>https://updates.jao.life/#2026-12-24-1059-storyline-222a853</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1059-storyline-222a853</guid>
-      <pubDate>Thu, 24 Dec 2026 10:59:00 -0500</pubDate>
-      <description>• [storyline] Add masthead markup and bump Storyline to the new look — https://github.com/john0ogletree/storyline/commit/222a8535e081761cba68cdbe1808c4f237f42898</description>
-    </item>
-    <item>
-      <title>css: Give Storyline a clearly new editorial studio look</title>
-      <link>https://updates.jao.life/#2026-12-24-1059-css-77577fe</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1059-css-77577fe</guid>
-      <pubDate>Thu, 24 Dec 2026 10:59:00 -0500</pubDate>
-      <description>• [css] Give Storyline a clearly new editorial studio look — https://github.com/john0ogletree/css/commit/77577fe718f32f765af9ecbd024423e435dc47fa</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Note the Storyline stylesheet cache fix</title>
-      <link>https://updates.jao.life/#2026-12-24-1001-link-in-bio-b10b2d6</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1001-link-in-bio-b10b2d6</guid>
-      <pubDate>Thu, 24 Dec 2026 10:01:00 -0500</pubDate>
-      <description>• [Link-in-bio] Note the Storyline stylesheet cache fix — https://github.com/john0ogletree/Link-in-bio/commit/b10b2d605b9b7b486f27a9092169dbaa22939397</description>
-    </item>
-    <item>
-      <title>storyline: Bust the stylesheet cache so the new look shows</title>
-      <link>https://updates.jao.life/#2026-12-24-1001-storyline-195cb56</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1001-storyline-195cb56</guid>
-      <pubDate>Thu, 24 Dec 2026 10:01:00 -0500</pubDate>
-      <description>• [storyline] Bust the stylesheet cache so the new look shows — https://github.com/john0ogletree/storyline/commit/195cb56bcb6910a572924ca9d272e97eda76eea8</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Record the Storyline look refresh</title>
-      <link>https://updates.jao.life/#2026-12-24-0929-link-in-bio-6d36dcc</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0929-link-in-bio-6d36dcc</guid>
-      <pubDate>Thu, 24 Dec 2026 09:29:00 -0500</pubDate>
-      <description>• [Link-in-bio] Record the Storyline look refresh — https://github.com/john0ogletree/Link-in-bio/commit/6d36dcc7ebcf6f0a55328ddfc2c900ffa979c7b7</description>
-    </item>
-    <item>
-      <title>storyline: Give the page a new studio look</title>
-      <link>https://updates.jao.life/#2026-12-24-0929-storyline-e932a99</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0929-storyline-e932a99</guid>
-      <pubDate>Thu, 24 Dec 2026 09:29:00 -0500</pubDate>
-      <description>• [storyline] Give the page a new studio look — https://github.com/john0ogletree/storyline/commit/e932a99f7a45fee88ad80fd7f9ec8765f23d02e7</description>
-    </item>
-    <item>
-      <title>css: Refresh the Storyline page look</title>
-      <link>https://updates.jao.life/#2026-12-24-0929-css-8356f4d</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0929-css-8356f4d</guid>
-      <pubDate>Thu, 24 Dec 2026 09:29:00 -0500</pubDate>
-      <description>• [css] Refresh the Storyline page look — https://github.com/john0ogletree/css/commit/8356f4d94e3711d967f82760db2ab0b6cec12be6</description>
-    </item>
-    <item>
-      <title>css: Rename the Frame page styles to Storyline</title>
-      <link>https://updates.jao.life/#2026-12-24-0911-css-211b2b2</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0911-css-211b2b2</guid>
-      <pubDate>Thu, 24 Dec 2026 09:11:00 -0500</pubDate>
-      <description>• [css] Rename the Frame page styles to Storyline — https://github.com/john0ogletree/css/commit/211b2b20441ac8068610d4a9a5dbd0d4fc89ba01</description>
-    </item>
-    <item>
-      <title>updates: Rename the frame source repo to storyline</title>
-      <link>https://updates.jao.life/#2026-12-24-0909-updates-3620f49</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0909-updates-3620f49</guid>
-      <pubDate>Thu, 24 Dec 2026 09:09:00 -0500</pubDate>
-      <description>• [updates] Rename the frame source repo to storyline — https://github.com/john0ogletree/updates/commit/3620f49b6b4cb3879dee5f2762e687b50155d929</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Rename Frame to Storyline at storyline.jao.life</title>
-      <link>https://updates.jao.life/#2026-12-24-0909-link-in-bio-62d8af3</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0909-link-in-bio-62d8af3</guid>
-      <pubDate>Thu, 24 Dec 2026 09:09:00 -0500</pubDate>
-      <description>• [Link-in-bio] Rename Frame to Storyline at storyline.jao.life — https://github.com/john0ogletree/Link-in-bio/commit/62d8af36ef009baaf810dd02f385f55e9554b25a</description>
-    </item>
-    <item>
-      <title>storyline: Rename Frame to Storyline at storyline.jao.life</title>
-      <link>https://updates.jao.life/#2026-12-24-0909-storyline-91a17f7</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0909-storyline-91a17f7</guid>
-      <pubDate>Thu, 24 Dec 2026 09:09:00 -0500</pubDate>
-      <description>• [storyline] Rename Frame to Storyline at storyline.jao.life — https://github.com/john0ogletree/storyline/commit/91a17f7ebd0a49d5a8d613000749f2ebf6f024c8</description>
-    </item>
-    <item>
-      <title>media: Rename the Frame pictures folder to storyline</title>
-      <link>https://updates.jao.life/#2026-12-24-0908-media-12c784e</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0908-media-12c784e</guid>
-      <pubDate>Thu, 24 Dec 2026 09:08:00 -0500</pubDate>
-      <description>• [media] Rename the Frame pictures folder to storyline — https://github.com/john0ogletree/media/commit/12c784e2574d4542d45ea6e73c1a8ad23e8a4bbf</description>
     </item>
   </channel>
 </rss>
