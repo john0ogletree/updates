@@ -5,7 +5,441 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 21:32:00 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 03:53:00 -0500</lastBuildDate>
+    <item>
+      <title>css: Style the work in progress notice on the search site</title>
+      <link>https://updates.jao.life/#2026-12-27-0353-css-69ccab8</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0353-css-69ccab8</guid>
+      <pubDate>Sun, 27 Dec 2026 03:53:00 -0500</pubDate>
+      <description>• [css] Style the work in progress notice on the search site — https://github.com/john0ogletree/css/commit/69ccab82765d07ff4bb24a292e09f5a1f14e658f</description>
+    </item>
+    <item>
+      <title>search: Mark the site as a work in progress</title>
+      <link>https://updates.jao.life/#2026-12-27-0353-search-d4456c8</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0353-search-d4456c8</guid>
+      <pubDate>Sun, 27 Dec 2026 03:53:00 -0500</pubDate>
+      <description>• [search] Mark the site as a work in progress — https://github.com/john0ogletree/search/commit/d4456c8c6d9995886eeb41f53c1e8457dc436885</description>
+    </item>
+    <item>
+      <title>search: Fix the other work search text on result cards</title>
+      <link>https://updates.jao.life/#2026-12-27-0318-search-cf79dee</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0318-search-cf79dee</guid>
+      <pubDate>Sun, 27 Dec 2026 03:18:00 -0500</pubDate>
+      <description>• [search] Fix the other work search text on result cards — https://github.com/john0ogletree/search/commit/cf79dee29f5fe446e5cd97b89f17a0ccb222ba82</description>
+    </item>
+    <item>
+      <title>search: Make the search cover the other work pages</title>
+      <link>https://updates.jao.life/#2026-12-27-0315-search-b4d7af5</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0315-search-b4d7af5</guid>
+      <pubDate>Sun, 27 Dec 2026 03:15:00 -0500</pubDate>
+      <description>• [search] Make the search cover the other work pages — https://github.com/john0ogletree/search/commit/b4d7af51c67854776bccd62f7ad2a1dd14a2f18d</description>
+    </item>
+    <item>
+      <title>search: Make the search cover cast names and roles</title>
+      <link>https://updates.jao.life/#2026-12-27-0311-search-f0ec073</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0311-search-f0ec073</guid>
+      <pubDate>Sun, 27 Dec 2026 03:11:00 -0500</pubDate>
+      <description>• [search] Make the search cover cast names and roles — https://github.com/john0ogletree/search/commit/f0ec0738cd42f801ede4bd209bf6c77bc798ac32</description>
+    </item>
+    <item>
+      <title>search: Add The Lord of the Rings: The Return of the King to the other work pages</title>
+      <link>https://updates.jao.life/#2026-12-27-0254-search-f1e5baa</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0254-search-f1e5baa</guid>
+      <pubDate>Sun, 27 Dec 2026 02:54:00 -0500</pubDate>
+      <description>• [search] Add The Lord of the Rings: The Return of the King to the other work pages — https://github.com/john0ogletree/search/commit/f1e5baa1e68f83cf32f7b6a053a86f9e0b56b9b8</description>
+    </item>
+    <item>
+      <title>search: Move the MCU film cast lists to their own data file</title>
+      <link>https://updates.jao.life/#2026-12-27-0249-search-026d624</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0249-search-026d624</guid>
+      <pubDate>Sun, 27 Dec 2026 02:49:00 -0500</pubDate>
+      <description>• [search] Move the MCU film cast lists to their own data file — https://github.com/john0ogletree/search/commit/026d624fa1a161145c60b952a1de3b2990cd749e</description>
+    </item>
+    <item>
+      <title>search: Show the full cast and roles on every MCU film page</title>
+      <link>https://updates.jao.life/#2026-12-27-0244-search-1249df4</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0244-search-1249df4</guid>
+      <pubDate>Sun, 27 Dec 2026 02:44:00 -0500</pubDate>
+      <description>• [search] Show the full cast and roles on every MCU film page — https://github.com/john0ogletree/search/commit/1249df40346d034ec1a4b9c76a45dae013d0a664</description>
+    </item>
+    <item>
+      <title>search: Add The Lord of the Rings: The Two Towers to the other work pages</title>
+      <link>https://updates.jao.life/#2026-12-27-0232-search-d874975</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0232-search-d874975</guid>
+      <pubDate>Sun, 27 Dec 2026 02:32:00 -0500</pubDate>
+      <description>• [search] Add The Lord of the Rings: The Two Towers to the other work pages — https://github.com/john0ogletree/search/commit/d87497512dc322e12f1691e0970e62945d5c4eb4</description>
+    </item>
+    <item>
+      <title>search: Add The Lord of the Rings: The Fellowship of the Ring to the other work pages</title>
+      <link>https://updates.jao.life/#2026-12-27-0213-search-671c124</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0213-search-671c124</guid>
+      <pubDate>Sun, 27 Dec 2026 02:13:00 -0500</pubDate>
+      <description>• [search] Add The Lord of the Rings: The Fellowship of the Ring to the other work pages — https://github.com/john0ogletree/search/commit/671c12494a209f3d64215798b79d28b36f231ccf</description>
+    </item>
+    <item>
+      <title>search: Make the Robert Downey Jr. description read naturally</title>
+      <link>https://updates.jao.life/#2026-12-27-0208-search-dd12df2</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0208-search-dd12df2</guid>
+      <pubDate>Sun, 27 Dec 2026 02:08:00 -0500</pubDate>
+      <description>• [search] Make the Robert Downey Jr. description read naturally — https://github.com/john0ogletree/search/commit/dd12df28bfdf362320cec52c64fe8a028a3fa46f</description>
+    </item>
+    <item>
+      <title>search: Add Sherlock Holmes to the other work pages</title>
+      <link>https://updates.jao.life/#2026-12-27-0201-search-cce1174</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0201-search-cce1174</guid>
+      <pubDate>Sun, 27 Dec 2026 02:01:00 -0500</pubDate>
+      <description>• [search] Add Sherlock Holmes to the other work pages — https://github.com/john0ogletree/search/commit/cce117439b2e9b9c5ad6a44666d937287f6d34e7</description>
+    </item>
+    <item>
+      <title>css: Style the cast role line on the other work page</title>
+      <link>https://updates.jao.life/#2026-12-27-0121-css-f66d1bc</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0121-css-f66d1bc</guid>
+      <pubDate>Sun, 27 Dec 2026 01:21:00 -0500</pubDate>
+      <description>• [css] Style the cast role line on the other work page — https://github.com/john0ogletree/css/commit/f66d1bc83bfc4f3879cb2c9d34fe4b5ab64391cd</description>
+    </item>
+    <item>
+      <title>search: Add an other work page, starting with Oppenheimer</title>
+      <link>https://updates.jao.life/#2026-12-27-0121-search-851f09e</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0121-search-851f09e</guid>
+      <pubDate>Sun, 27 Dec 2026 01:21:00 -0500</pubDate>
+      <description>• [search] Add an other work page, starting with Oppenheimer — https://github.com/john0ogletree/search/commit/851f09e8d6dc91a34bde3645c941865351de10fc</description>
+    </item>
+    <item>
+      <title>css: Style the cast member page and cast name links</title>
+      <link>https://updates.jao.life/#2026-12-27-0032-css-ee76d00</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0032-css-ee76d00</guid>
+      <pubDate>Sun, 27 Dec 2026 00:32:00 -0500</pubDate>
+      <description>• [css] Style the cast member page and cast name links — https://github.com/john0ogletree/css/commit/ee76d0086001c94ca395801622e4e88ed541d4af</description>
+    </item>
+    <item>
+      <title>search: Add a description page for each cast member</title>
+      <link>https://updates.jao.life/#2026-12-27-0032-search-e32d7c6</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0032-search-e32d7c6</guid>
+      <pubDate>Sun, 27 Dec 2026 00:32:00 -0500</pubDate>
+      <description>• [search] Add a description page for each cast member — https://github.com/john0ogletree/search/commit/e32d7c6c666b6d487e4cb2880a4b7dce6d83dc30</description>
+    </item>
+    <item>
+      <title>css: Style the Cast and other work list on the film page</title>
+      <link>https://updates.jao.life/#2026-12-27-0025-css-98db744</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0025-css-98db744</guid>
+      <pubDate>Sun, 27 Dec 2026 00:25:00 -0500</pubDate>
+      <description>• [css] Style the Cast and other work list on the film page — https://github.com/john0ogletree/css/commit/98db744651f3f163a45bcf868a421228fae6fdb0</description>
+    </item>
+    <item>
+      <title>search: Add a linked cast file with each actor's other films and TV</title>
+      <link>https://updates.jao.life/#2026-12-27-0025-search-5fbbe27</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0025-search-5fbbe27</guid>
+      <pubDate>Sun, 27 Dec 2026 00:25:00 -0500</pubDate>
+      <description>• [search] Add a linked cast file with each actor's other films and TV — https://github.com/john0ogletree/search/commit/5fbbe27279a5c8bea5fa88d06fd67db4dbfbba3c</description>
+    </item>
+    <item>
+      <title>search: Restore the search repo and site at search.jao.life</title>
+      <link>https://updates.jao.life/#2026-12-27-0011-search-a12162c</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0011-search-a12162c</guid>
+      <pubDate>Sun, 27 Dec 2026 00:11:00 -0500</pubDate>
+      <description>• [search] Restore the search repo and site at search.jao.life — https://github.com/john0ogletree/search/commit/a12162c2bce7ff9cd4408eb66e2feea12b7ae4d6</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Add the Search card and link back after restoring the search repo</title>
+      <link>https://updates.jao.life/#2026-12-27-0011-link-in-bio-6508855</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0011-link-in-bio-6508855</guid>
+      <pubDate>Sun, 27 Dec 2026 00:11:00 -0500</pubDate>
+      <description>• [Link-in-bio] Add the Search card and link back after restoring the search repo — https://github.com/john0ogletree/Link-in-bio/commit/65088552b51ab96824680eaabd1edbeb2b0e0727</description>
+    </item>
+    <item>
+      <title>privacy: Add search.jao.life back to the policy</title>
+      <link>https://updates.jao.life/#2026-12-27-0011-privacy-f762148</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0011-privacy-f762148</guid>
+      <pubDate>Sun, 27 Dec 2026 00:11:00 -0500</pubDate>
+      <description>• [privacy] Add search.jao.life back to the policy — https://github.com/john0ogletree/privacy/commit/f7621483fbc031203d86cc92b8936151de5eed72</description>
+    </item>
+    <item>
+      <title>css: Bring back the search page and film rules for the restored search site</title>
+      <link>https://updates.jao.life/#2026-12-27-0011-css-279f11b</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0011-css-279f11b</guid>
+      <pubDate>Sun, 27 Dec 2026 00:11:00 -0500</pubDate>
+      <description>• [css] Bring back the search page and film rules for the restored search site — https://github.com/john0ogletree/css/commit/279f11b58620d183e7d250a24787792b6840bddd</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Add a Map card and footer link to map.jao.life</title>
+      <link>https://updates.jao.life/#2026-12-26-2044-link-in-bio-334f82f</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-2044-link-in-bio-334f82f</guid>
+      <pubDate>Sat, 26 Dec 2026 20:44:00 -0500</pubDate>
+      <description>• [Link-in-bio] Add a Map card and footer link to map.jao.life — https://github.com/john0ogletree/Link-in-bio/commit/334f82fd4e130c3af801bdd118da891666227c66</description>
+    </item>
+    <item>
+      <title>privacy: Cover map.jao.life in the privacy policy</title>
+      <link>https://updates.jao.life/#2026-12-26-2042-privacy-2f898e8</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-2042-privacy-2f898e8</guid>
+      <pubDate>Sat, 26 Dec 2026 20:42:00 -0500</pubDate>
+      <description>• [privacy] Cover map.jao.life in the privacy policy — https://github.com/john0ogletree/privacy/commit/2f898e894993e5e56d7161149362b3833097a9c7</description>
+    </item>
+    <item>
+      <title>Link-in-bio: List the new map repo in the README</title>
+      <link>https://updates.jao.life/#2026-12-26-2039-link-in-bio-31409d3</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-2039-link-in-bio-31409d3</guid>
+      <pubDate>Sat, 26 Dec 2026 20:39:00 -0500</pubDate>
+      <description>• [Link-in-bio] List the new map repo in the README — https://github.com/john0ogletree/Link-in-bio/commit/31409d34545424bd99ec877abfb9e304eab67cd8</description>
+    </item>
+    <item>
+      <title>map: Add the map.jao.life starter page with a Leaflet OpenStreetMap view</title>
+      <link>https://updates.jao.life/#2026-12-26-2039-map-1afb6b1</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-2039-map-1afb6b1</guid>
+      <pubDate>Sat, 26 Dec 2026 20:39:00 -0500</pubDate>
+      <description>• [map] Add the map.jao.life starter page with a Leaflet OpenStreetMap view — https://github.com/john0ogletree/map/commit/1afb6b1f1b994190fb1fcda1d75a36443bf06695</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Drop the search class mention from the README</title>
+      <link>https://updates.jao.life/#2026-12-26-2025-link-in-bio-c0818a7</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-2025-link-in-bio-c0818a7</guid>
+      <pubDate>Sat, 26 Dec 2026 20:25:00 -0500</pubDate>
+      <description>• [Link-in-bio] Drop the search class mention from the README — https://github.com/john0ogletree/Link-in-bio/commit/c0818a7805172f611defb9983d7ea4d6d0711df6</description>
+    </item>
+    <item>
+      <title>css: Remove the unused search page and film rules after deleting the search site</title>
+      <link>https://updates.jao.life/#2026-12-26-2025-css-64d0b02</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-2025-css-64d0b02</guid>
+      <pubDate>Sat, 26 Dec 2026 20:25:00 -0500</pubDate>
+      <description>• [css] Remove the unused search page and film rules after deleting the search site — https://github.com/john0ogletree/css/commit/64d0b026c57921ac8e5e5639616213cb55d5c1f6</description>
+    </item>
+    <item>
+      <title>privacy: Remove search.jao.life from the policy after deleting the search repo</title>
+      <link>https://updates.jao.life/#2026-12-26-2022-privacy-801ba93</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-2022-privacy-801ba93</guid>
+      <pubDate>Sat, 26 Dec 2026 20:22:00 -0500</pubDate>
+      <description>• [privacy] Remove search.jao.life from the policy after deleting the search repo — https://github.com/john0ogletree/privacy/commit/801ba93621f68d1272c3674b94852b0ef84cd0fa</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Remove the Search card and link after deleting the search repo</title>
+      <link>https://updates.jao.life/#2026-12-26-2022-link-in-bio-b460313</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-2022-link-in-bio-b460313</guid>
+      <pubDate>Sat, 26 Dec 2026 20:22:00 -0500</pubDate>
+      <description>• [Link-in-bio] Remove the Search card and link after deleting the search repo — https://github.com/john0ogletree/Link-in-bio/commit/b46031378a0efaee4f5b5c42d9acbe35c04248c1</description>
+    </item>
+    <item>
+      <title>css: Style the film description and facts line</title>
+      <link>https://updates.jao.life/#2026-12-26-2011-css-a9fb05c</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-2011-css-a9fb05c</guid>
+      <pubDate>Sat, 26 Dec 2026 20:11:00 -0500</pubDate>
+      <description>• [css] Style the film description and facts line — https://github.com/john0ogletree/css/commit/a9fb05c7b557c2c748d7bb6ebe5132c4ff20f80c</description>
+    </item>
+    <item>
+      <title>css: Add film page styles and result card hover style</title>
+      <link>https://updates.jao.life/#2026-12-26-2006-css-8d7cfa5</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-2006-css-8d7cfa5</guid>
+      <pubDate>Sat, 26 Dec 2026 20:06:00 -0500</pubDate>
+      <description>• [css] Add film page styles and result card hover style — https://github.com/john0ogletree/css/commit/8d7cfa5f3203329de044b531625102c210b119ec</description>
+    </item>
+    <item>
+      <title>css: Bring back the MCU lineup rules and result link style</title>
+      <link>https://updates.jao.life/#2026-12-26-2000-css-d5623b5</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-2000-css-d5623b5</guid>
+      <pubDate>Sat, 26 Dec 2026 20:00:00 -0500</pubDate>
+      <description>• [css] Bring back the MCU lineup rules and result link style — https://github.com/john0ogletree/css/commit/d5623b52066648dd0a0c59dc6d715149c0900d21</description>
+    </item>
+    <item>
+      <title>css: Drop the MCU lineup rules and card style for plain search results</title>
+      <link>https://updates.jao.life/#2026-12-26-1953-css-35abda5</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1953-css-35abda5</guid>
+      <pubDate>Sat, 26 Dec 2026 19:53:00 -0500</pubDate>
+      <description>• [css] Drop the MCU lineup rules and card style for plain search results — https://github.com/john0ogletree/css/commit/35abda5f91ff9992622d9ed72346e75f5d4b0c16</description>
+    </item>
+    <item>
+      <title>css: Remove the unused search-other-title rule</title>
+      <link>https://updates.jao.life/#2026-12-26-1919-css-3956251</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1919-css-3956251</guid>
+      <pubDate>Sat, 26 Dec 2026 19:19:00 -0500</pubDate>
+      <description>• [css] Remove the unused search-other-title rule — https://github.com/john0ogletree/css/commit/39562512d2e53d0dbe58be73534b5ae8062353e4</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Update the Search card text to the MCU film lineup</title>
+      <link>https://updates.jao.life/#2026-12-26-1913-link-in-bio-2cdc567</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1913-link-in-bio-2cdc567</guid>
+      <pubDate>Sat, 26 Dec 2026 19:13:00 -0500</pubDate>
+      <description>• [Link-in-bio] Update the Search card text to the MCU film lineup — https://github.com/john0ogletree/Link-in-bio/commit/2cdc56716c320ebbe63f1b08cfce782cbc42ef5c</description>
+    </item>
+    <item>
+      <title>privacy: Note the MCU film list in place of the search index</title>
+      <link>https://updates.jao.life/#2026-12-26-1913-privacy-f033595</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1913-privacy-f033595</guid>
+      <pubDate>Sat, 26 Dec 2026 19:13:00 -0500</pubDate>
+      <description>• [privacy] Note the MCU film list in place of the search index — https://github.com/john0ogletree/privacy/commit/f033595f1dd103395fbc61b93f5d5ef61f1fc030</description>
+    </item>
+    <item>
+      <title>css: Add MCU saga and phase group heading styles for search</title>
+      <link>https://updates.jao.life/#2026-12-26-1853-css-667a2ed</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1853-css-667a2ed</guid>
+      <pubDate>Sat, 26 Dec 2026 18:53:00 -0500</pubDate>
+      <description>• [css] Add MCU saga and phase group heading styles for search — https://github.com/john0ogletree/css/commit/667a2edd222afc925d9b577a99b0990c62e9cd91</description>
+    </item>
+    <item>
+      <title>css: Add MCU lineup styles for search.jao.life</title>
+      <link>https://updates.jao.life/#2026-12-26-1842-css-744ac64</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1842-css-744ac64</guid>
+      <pubDate>Sat, 26 Dec 2026 18:42:00 -0500</pubDate>
+      <description>• [css] Add MCU lineup styles for search.jao.life — https://github.com/john0ogletree/css/commit/744ac64d78e0401c6011db07dbe284a0ef970191</description>
+    </item>
+    <item>
+      <title>css: Add search page styles for search.jao.life</title>
+      <link>https://updates.jao.life/#2026-12-26-1828-css-717f706</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1828-css-717f706</guid>
+      <pubDate>Sat, 26 Dec 2026 18:28:00 -0500</pubDate>
+      <description>• [css] Add search page styles for search.jao.life — https://github.com/john0ogletree/css/commit/717f706e8be65adab491f0ed858b55126afa9caf</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Move search to search.jao.life</title>
+      <link>https://updates.jao.life/#2026-12-26-1828-link-in-bio-aee634f</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1828-link-in-bio-aee634f</guid>
+      <pubDate>Sat, 26 Dec 2026 18:28:00 -0500</pubDate>
+      <description>• [Link-in-bio] Move search to search.jao.life — https://github.com/john0ogletree/Link-in-bio/commit/aee634f4eb00714e3664a8e6b7e82ea2705f7285</description>
+    </item>
+    <item>
+      <title>privacy: Cover search.jao.life in the policy</title>
+      <link>https://updates.jao.life/#2026-12-26-1828-privacy-4482c2d</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1828-privacy-4482c2d</guid>
+      <pubDate>Sat, 26 Dec 2026 18:28:00 -0500</pubDate>
+      <description>• [privacy] Cover search.jao.life in the policy — https://github.com/john0ogletree/privacy/commit/4482c2d265f8c6e17155ce8ef4db1432dc5866fd</description>
+    </item>
+    <item>
+      <title>css: Keep grids in the same columns on phones and desktop</title>
+      <link>https://updates.jao.life/#2026-12-26-1712-css-5a73e45</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1712-css-5a73e45</guid>
+      <pubDate>Sat, 26 Dec 2026 17:12:00 -0500</pubDate>
+      <description>• [css] Keep grids in the same columns on phones and desktop — https://github.com/john0ogletree/css/commit/5a73e4549971b8668e6b8eef970cb70ef7a8c5e8</description>
+    </item>
+    <item>
+      <title>media: Keep the picture grids in two or three columns at every width</title>
+      <link>https://updates.jao.life/#2026-12-26-1712-media-4ba04fd</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1712-media-4ba04fd</guid>
+      <pubDate>Sat, 26 Dec 2026 17:12:00 -0500</pubDate>
+      <description>• [media] Keep the picture grids in two or three columns at every width — https://github.com/john0ogletree/media/commit/4ba04fde8fa5b42fc1e5826ab0c48b7c520f53d8</description>
+    </item>
+    <item>
+      <title>resume: Keep the language pairs in two columns on small screens</title>
+      <link>https://updates.jao.life/#2026-12-26-1712-resume-065488f</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1712-resume-065488f</guid>
+      <pubDate>Sat, 26 Dec 2026 17:12:00 -0500</pubDate>
+      <description>• [resume] Keep the language pairs in two columns on small screens — https://github.com/john0ogletree/resume/commit/065488fd85f5a75543fdf05afd826aed783a8ec3</description>
+    </item>
+    <item>
+      <title>storyline: Keep the editor and preview side by side on phones</title>
+      <link>https://updates.jao.life/#2026-12-26-1712-storyline-36a2869</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1712-storyline-36a2869</guid>
+      <pubDate>Sat, 26 Dec 2026 17:12:00 -0500</pubDate>
+      <description>• [storyline] Keep the editor and preview side by side on phones — https://github.com/john0ogletree/storyline/commit/36a2869188598afe4047a0a929ab9797d985d2ed</description>
+    </item>
+    <item>
+      <title>video: Keep the keyboard list in two columns on phones</title>
+      <link>https://updates.jao.life/#2026-12-26-1712-video-4623944</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1712-video-4623944</guid>
+      <pubDate>Sat, 26 Dec 2026 17:12:00 -0500</pubDate>
+      <description>• [video] Keep the keyboard list in two columns on phones — https://github.com/john0ogletree/video/commit/46239442b4329c3a482d145f4035eceefd91dc88</description>
+    </item>
+    <item>
+      <title>css: Restyle Storyline for the redesign</title>
+      <link>https://updates.jao.life/#2026-12-26-1651-css-4c7f490</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1651-css-4c7f490</guid>
+      <pubDate>Sat, 26 Dec 2026 16:51:00 -0500</pubDate>
+      <description>• [css] Restyle Storyline for the redesign — https://github.com/john0ogletree/css/commit/4c7f4906666c88aa86ad5f4d999be59155fe4802</description>
+    </item>
+    <item>
+      <title>storyline: Redesign Storyline with preview tools, tabs and theme tint</title>
+      <link>https://updates.jao.life/#2026-12-26-1651-storyline-3bb6b1b</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1651-storyline-3bb6b1b</guid>
+      <pubDate>Sat, 26 Dec 2026 16:51:00 -0500</pubDate>
+      <description>• [storyline] Redesign Storyline with preview tools, tabs and theme tint — https://github.com/john0ogletree/storyline/commit/3bb6b1bce61613c722082adc80e247853e6a53d4</description>
+    </item>
+    <item>
+      <title>updates: Remove the child repo workflow template</title>
+      <link>https://updates.jao.life/#2026-12-25-2201-updates-1af5aa9</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2201-updates-1af5aa9</guid>
+      <pubDate>Fri, 25 Dec 2026 22:01:00 -0500</pubDate>
+      <description>• [updates] Remove the child repo workflow template — https://github.com/john0ogletree/updates/commit/1af5aa9b8cf387ac3e83f9a1a5f6312980032cc3</description>
+    </item>
+    <item>
+      <title>js: Remove the updates signal workflow and its README rules</title>
+      <link>https://updates.jao.life/#2026-12-25-2201-js-7731afd</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2201-js-7731afd</guid>
+      <pubDate>Fri, 25 Dec 2026 22:01:00 -0500</pubDate>
+      <description>• [js] Remove the updates signal workflow and its README rules — https://github.com/john0ogletree/js/commit/7731afd74e8214a7fd3697ff76605b557c8b48cc</description>
+    </item>
+    <item>
+      <title>video: Remove the updates signal workflow</title>
+      <link>https://updates.jao.life/#2026-12-25-2201-video-66e2fa0</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2201-video-66e2fa0</guid>
+      <pubDate>Fri, 25 Dec 2026 22:01:00 -0500</pubDate>
+      <description>• [video] Remove the updates signal workflow — https://github.com/john0ogletree/video/commit/66e2fa0b95392a514a89c4f6a909b72fa80d35be</description>
+    </item>
+    <item>
+      <title>review: Remove the updates signal workflow</title>
+      <link>https://updates.jao.life/#2026-12-25-2201-review-86c0dc4</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2201-review-86c0dc4</guid>
+      <pubDate>Fri, 25 Dec 2026 22:01:00 -0500</pubDate>
+      <description>• [review] Remove the updates signal workflow — https://github.com/john0ogletree/review/commit/86c0dc454d8210e4e3b0a34964373e535fbe4060</description>
+    </item>
+    <item>
+      <title>resume: Remove the updates signal workflow</title>
+      <link>https://updates.jao.life/#2026-12-25-2201-resume-02196d2</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2201-resume-02196d2</guid>
+      <pubDate>Fri, 25 Dec 2026 22:01:00 -0500</pubDate>
+      <description>• [resume] Remove the updates signal workflow — https://github.com/john0ogletree/resume/commit/02196d2da7376b9b47fcb4e3ee462e3819981a0b</description>
+    </item>
+    <item>
+      <title>privacy: Remove the updates signal workflow</title>
+      <link>https://updates.jao.life/#2026-12-25-2201-privacy-774beac</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2201-privacy-774beac</guid>
+      <pubDate>Fri, 25 Dec 2026 22:01:00 -0500</pubDate>
+      <description>• [privacy] Remove the updates signal workflow — https://github.com/john0ogletree/privacy/commit/774beaca2f5608bc9baabbf24aaa0428b78c6d5b</description>
+    </item>
+    <item>
+      <title>midnight: Remove the updates signal workflow</title>
+      <link>https://updates.jao.life/#2026-12-25-2201-midnight-11a6f5f</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2201-midnight-11a6f5f</guid>
+      <pubDate>Fri, 25 Dec 2026 22:01:00 -0500</pubDate>
+      <description>• [midnight] Remove the updates signal workflow — https://github.com/john0ogletree/midnight/commit/11a6f5f151a99a52c9ef2c0758187adf6a351a13</description>
+    </item>
+    <item>
+      <title>storyline: Remove the updates signal workflow</title>
+      <link>https://updates.jao.life/#2026-12-25-2201-storyline-f3d49d3</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2201-storyline-f3d49d3</guid>
+      <pubDate>Fri, 25 Dec 2026 22:01:00 -0500</pubDate>
+      <description>• [storyline] Remove the updates signal workflow — https://github.com/john0ogletree/storyline/commit/f3d49d3aa9477510e67f88d5852873d7d12a25f4</description>
+    </item>
+    <item>
+      <title>css: Remove the updates signal workflow</title>
+      <link>https://updates.jao.life/#2026-12-25-2201-css-2eedd1d</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2201-css-2eedd1d</guid>
+      <pubDate>Fri, 25 Dec 2026 22:01:00 -0500</pubDate>
+      <description>• [css] Remove the updates signal workflow — https://github.com/john0ogletree/css/commit/2eedd1d877eba0a769b4714bb794a5873f5d2b3b</description>
+    </item>
+    <item>
+      <title>check: Remove the updates signal workflow</title>
+      <link>https://updates.jao.life/#2026-12-25-2201-check-83ce430</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2201-check-83ce430</guid>
+      <pubDate>Fri, 25 Dec 2026 22:01:00 -0500</pubDate>
+      <description>• [check] Remove the updates signal workflow — https://github.com/john0ogletree/check/commit/83ce430c0fc367852bdb45e7185aeb354d3cafa8</description>
+    </item>
+    <item>
+      <title>calc: Remove the updates signal workflow</title>
+      <link>https://updates.jao.life/#2026-12-25-2201-calc-6233e93</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2201-calc-6233e93</guid>
+      <pubDate>Fri, 25 Dec 2026 22:01:00 -0500</pubDate>
+      <description>• [calc] Remove the updates signal workflow — https://github.com/john0ogletree/calc/commit/6233e93dd8a47e4f16d33220ad676fb09dbc4851</description>
+    </item>
+    <item>
+      <title>banner: Remove the updates signal workflow</title>
+      <link>https://updates.jao.life/#2026-12-25-2201-banner-14f17f2</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2201-banner-14f17f2</guid>
+      <pubDate>Fri, 25 Dec 2026 22:01:00 -0500</pubDate>
+      <description>• [banner] Remove the updates signal workflow — https://github.com/john0ogletree/banner/commit/14f17f2c6c885a2200d34674e456408fb317f61e</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Remove the updates signal workflow</title>
+      <link>https://updates.jao.life/#2026-12-25-2200-link-in-bio-999834b</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2200-link-in-bio-999834b</guid>
+      <pubDate>Fri, 25 Dec 2026 22:00:00 -0500</pubDate>
+      <description>• [Link-in-bio] Remove the updates signal workflow — https://github.com/john0ogletree/Link-in-bio/commit/999834b8a3a2e5a8c63ef4af13fc839151fc3217</description>
+    </item>
     <item>
       <title>updates: Build the updates page from the commit history of all repos</title>
       <link>https://updates.jao.life/#2026-12-25-2132-updates-d60252f</link>
@@ -96,440 +530,6 @@
       <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-2043-css-d345c64</guid>
       <pubDate>Thu, 24 Dec 2026 20:43:00 -0500</pubDate>
       <description>• [css] Switch the Storyline feed preview to 3:4 — https://github.com/john0ogletree/css/commit/d345c64b8e1e81e8faa267c4d537771f285902d6</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Update the Storyline card for the 3:4 feed</title>
-      <link>https://updates.jao.life/#2026-12-24-2043-link-in-bio-b08a8b9</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-2043-link-in-bio-b08a8b9</guid>
-      <pubDate>Thu, 24 Dec 2026 20:43:00 -0500</pubDate>
-      <description>• [Link-in-bio] Update the Storyline card for the 3:4 feed — https://github.com/john0ogletree/Link-in-bio/commit/b08a8b914e355e5b84c69f85c34454efb9becabc</description>
-    </item>
-    <item>
-      <title>storyline: Make the Storyline feed post 3:4 portrait</title>
-      <link>https://updates.jao.life/#2026-12-24-2043-storyline-65766d5</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-2043-storyline-65766d5</guid>
-      <pubDate>Thu, 24 Dec 2026 20:43:00 -0500</pubDate>
-      <description>• [storyline] Make the Storyline feed post 3:4 portrait — https://github.com/john0ogletree/storyline/commit/65766d585c565edbad4f41be470d69119a675f00</description>
-    </item>
-    <item>
-      <title>css: Crop the Storyline feed preview to 4:3</title>
-      <link>https://updates.jao.life/#2026-12-24-2029-css-6a03968</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-2029-css-6a03968</guid>
-      <pubDate>Thu, 24 Dec 2026 20:29:00 -0500</pubDate>
-      <description>• [css] Crop the Storyline feed preview to 4:3 — https://github.com/john0ogletree/css/commit/6a03968c8de61260444574169ead5139c6ddb4dd</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Update the Storyline card for the 4:3 feed</title>
-      <link>https://updates.jao.life/#2026-12-24-2029-link-in-bio-1fda21b</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-2029-link-in-bio-1fda21b</guid>
-      <pubDate>Thu, 24 Dec 2026 20:29:00 -0500</pubDate>
-      <description>• [Link-in-bio] Update the Storyline card for the 4:3 feed — https://github.com/john0ogletree/Link-in-bio/commit/1fda21b6d17cff859fce39fbc9048b050828731e</description>
-    </item>
-    <item>
-      <title>storyline: Make the Storyline feed post 4:3</title>
-      <link>https://updates.jao.life/#2026-12-24-2029-storyline-c460823</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-2029-storyline-c460823</guid>
-      <pubDate>Thu, 24 Dec 2026 20:29:00 -0500</pubDate>
-      <description>• [storyline] Make the Storyline feed post 4:3 — https://github.com/john0ogletree/storyline/commit/c46082313941587998193f51796c369d42d20ad7</description>
-    </item>
-    <item>
-      <title>updates: Load the shared helper from js.jao.life</title>
-      <link>https://updates.jao.life/#2026-12-24-1821-updates-c3f9958</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1821-updates-c3f9958</guid>
-      <pubDate>Thu, 24 Dec 2026 18:21:00 -0500</pubDate>
-      <description>• [updates] Load the shared helper from js.jao.life — https://github.com/john0ogletree/updates/commit/c3f995813b9ffb87984f12dab8a468be9eab038d</description>
-    </item>
-    <item>
-      <title>Tip: Load the shared helper from js.jao.life</title>
-      <link>https://updates.jao.life/#2026-12-24-1821-tip-3801051</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1821-tip-3801051</guid>
-      <pubDate>Thu, 24 Dec 2026 18:21:00 -0500</pubDate>
-      <description>• [Tip] Load the shared helper from js.jao.life — https://github.com/john0ogletree/Tip/commit/3801051a9b57ac1cfdeabfb36f490ed8c213e976</description>
-    </item>
-    <item>
-      <title>calc: Load the shared helper from js.jao.life</title>
-      <link>https://updates.jao.life/#2026-12-24-1820-calc-b93096f</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1820-calc-b93096f</guid>
-      <pubDate>Thu, 24 Dec 2026 18:20:00 -0500</pubDate>
-      <description>• [calc] Load the shared helper from js.jao.life — https://github.com/john0ogletree/calc/commit/b93096f578257fb49c40f19ce224962225dd1f21</description>
-    </item>
-    <item>
-      <title>check: Load the shared helper from js.jao.life</title>
-      <link>https://updates.jao.life/#2026-12-24-1820-check-ebee82f</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1820-check-ebee82f</guid>
-      <pubDate>Thu, 24 Dec 2026 18:20:00 -0500</pubDate>
-      <description>• [check] Load the shared helper from js.jao.life — https://github.com/john0ogletree/check/commit/ebee82f9e2992dd8b09e1668089b3408a9a51036</description>
-    </item>
-    <item>
-      <title>css: Move site.js to the js repo</title>
-      <link>https://updates.jao.life/#2026-12-24-1820-css-51d951b</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1820-css-51d951b</guid>
-      <pubDate>Thu, 24 Dec 2026 18:20:00 -0500</pubDate>
-      <description>• [css] Move site.js to the js repo — https://github.com/john0ogletree/css/commit/51d951b2548e6c18e819c294fc709e6cdad17f88</description>
-    </item>
-    <item>
-      <title>media: Load the shared helper from js.jao.life</title>
-      <link>https://updates.jao.life/#2026-12-24-1820-media-d19c453</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1820-media-d19c453</guid>
-      <pubDate>Thu, 24 Dec 2026 18:20:00 -0500</pubDate>
-      <description>• [media] Load the shared helper from js.jao.life — https://github.com/john0ogletree/media/commit/d19c4535c73c31a0b0e03d365e1c01e42db5a42b</description>
-    </item>
-    <item>
-      <title>midnight: Load the shared helper from js.jao.life</title>
-      <link>https://updates.jao.life/#2026-12-24-1820-midnight-759eb9f</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1820-midnight-759eb9f</guid>
-      <pubDate>Thu, 24 Dec 2026 18:20:00 -0500</pubDate>
-      <description>• [midnight] Load the shared helper from js.jao.life — https://github.com/john0ogletree/midnight/commit/759eb9f10b04484510c316441c831081d0438ff7</description>
-    </item>
-    <item>
-      <title>privacy: Load the shared helper from js.jao.life</title>
-      <link>https://updates.jao.life/#2026-12-24-1820-privacy-c851087</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1820-privacy-c851087</guid>
-      <pubDate>Thu, 24 Dec 2026 18:20:00 -0500</pubDate>
-      <description>• [privacy] Load the shared helper from js.jao.life — https://github.com/john0ogletree/privacy/commit/c8510871de31aa13d505a4a96dedf8eb49e41da6</description>
-    </item>
-    <item>
-      <title>resume: Load the shared helper from js.jao.life</title>
-      <link>https://updates.jao.life/#2026-12-24-1820-resume-47f7e59</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1820-resume-47f7e59</guid>
-      <pubDate>Thu, 24 Dec 2026 18:20:00 -0500</pubDate>
-      <description>• [resume] Load the shared helper from js.jao.life — https://github.com/john0ogletree/resume/commit/47f7e598a3b48a9eff2268665db797a1087aac5c</description>
-    </item>
-    <item>
-      <title>review: Load the shared helper from js.jao.life</title>
-      <link>https://updates.jao.life/#2026-12-24-1820-review-ea5eb5f</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1820-review-ea5eb5f</guid>
-      <pubDate>Thu, 24 Dec 2026 18:20:00 -0500</pubDate>
-      <description>• [review] Load the shared helper from js.jao.life — https://github.com/john0ogletree/review/commit/ea5eb5ff88bb6dfa9df915885d58f3c9538c5c2a</description>
-    </item>
-    <item>
-      <title>storyline: Load the shared helper from js.jao.life</title>
-      <link>https://updates.jao.life/#2026-12-24-1820-storyline-320fa86</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1820-storyline-320fa86</guid>
-      <pubDate>Thu, 24 Dec 2026 18:20:00 -0500</pubDate>
-      <description>• [storyline] Load the shared helper from js.jao.life — https://github.com/john0ogletree/storyline/commit/320fa86f28c10e0a06ee21bd5dc9096e1023ae81</description>
-    </item>
-    <item>
-      <title>video: Load the shared helper from js.jao.life</title>
-      <link>https://updates.jao.life/#2026-12-24-1820-video-f0a5ba9</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1820-video-f0a5ba9</guid>
-      <pubDate>Thu, 24 Dec 2026 18:20:00 -0500</pubDate>
-      <description>• [video] Load the shared helper from js.jao.life — https://github.com/john0ogletree/video/commit/f0a5ba96d4c623f2f2308256f3ed4aea0f972e84</description>
-    </item>
-    <item>
-      <title>js: Move site.js here and serve it at js.jao.life</title>
-      <link>https://updates.jao.life/#2026-12-24-1819-js-b19a9a6</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1819-js-b19a9a6</guid>
-      <pubDate>Thu, 24 Dec 2026 18:19:00 -0500</pubDate>
-      <description>• [js] Move site.js here and serve it at js.jao.life — https://github.com/john0ogletree/js/commit/b19a9a638ce03714901fa20150483d3a7bfb1f49</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Load the shared helper from js.jao.life</title>
-      <link>https://updates.jao.life/#2026-12-24-1819-link-in-bio-183b06b</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1819-link-in-bio-183b06b</guid>
-      <pubDate>Thu, 24 Dec 2026 18:19:00 -0500</pubDate>
-      <description>• [Link-in-bio] Load the shared helper from js.jao.life — https://github.com/john0ogletree/Link-in-bio/commit/183b06b748d36b1db34e38e5eea09f4f892ea6d6</description>
-    </item>
-    <item>
-      <title>js: Publish js.jao.life: domain, 404 page, README, changelog and updates workflow</title>
-      <link>https://updates.jao.life/#2026-12-24-1811-js-116aacb</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1811-js-116aacb</guid>
-      <pubDate>Thu, 24 Dec 2026 18:11:00 -0500</pubDate>
-      <description>• [js] Publish js.jao.life: domain, 404 page, README, changelog and updates workflow — https://github.com/john0ogletree/js/commit/116aacb484219d55561687213027eaeb328e046c</description>
-    </item>
-    <item>
-      <title>css: Make the Storyline preview panel hug the stage on wide screens</title>
-      <link>https://updates.jao.life/#2026-12-24-1803-css-ca5c104</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1803-css-ca5c104</guid>
-      <pubDate>Thu, 24 Dec 2026 18:03:00 -0500</pubDate>
-      <description>• [css] Make the Storyline preview panel hug the stage on wide screens — https://github.com/john0ogletree/css/commit/ca5c104533c333f9f05755a15c94f16bc317727e</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Log the tighter Storyline preview panel</title>
-      <link>https://updates.jao.life/#2026-12-24-1803-link-in-bio-ff7f38d</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1803-link-in-bio-ff7f38d</guid>
-      <pubDate>Thu, 24 Dec 2026 18:03:00 -0500</pubDate>
-      <description>• [Link-in-bio] Log the tighter Storyline preview panel — https://github.com/john0ogletree/Link-in-bio/commit/ff7f38d73f8b44ff567e4630657997f3a4b278d8</description>
-    </item>
-    <item>
-      <title>storyline: Fit the preview panel to the stage and load kernel.css?v=6</title>
-      <link>https://updates.jao.life/#2026-12-24-1803-storyline-2ced5b6</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1803-storyline-2ced5b6</guid>
-      <pubDate>Thu, 24 Dec 2026 18:03:00 -0500</pubDate>
-      <description>• [storyline] Fit the preview panel to the stage and load kernel.css?v=6 — https://github.com/john0ogletree/storyline/commit/2ced5b64b680c9f9394642898949cf1d717e1d60</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Log the compact Storyline layout</title>
-      <link>https://updates.jao.life/#2026-12-24-1642-link-in-bio-f3cc431</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1642-link-in-bio-f3cc431</guid>
-      <pubDate>Thu, 24 Dec 2026 16:42:00 -0500</pubDate>
-      <description>• [Link-in-bio] Log the compact Storyline layout — https://github.com/john0ogletree/Link-in-bio/commit/f3cc431b52eb5195c22b1263e613b7473d8010a6</description>
-    </item>
-    <item>
-      <title>storyline: Make the layout compact and load kernel.css?v=5</title>
-      <link>https://updates.jao.life/#2026-12-24-1642-storyline-65f495c</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1642-storyline-65f495c</guid>
-      <pubDate>Thu, 24 Dec 2026 16:42:00 -0500</pubDate>
-      <description>• [storyline] Make the layout compact and load kernel.css?v=5 — https://github.com/john0ogletree/storyline/commit/65f495c54298c3e20541c32e4faca2045d6247ed</description>
-    </item>
-    <item>
-      <title>css: Make the Storyline layout compact</title>
-      <link>https://updates.jao.life/#2026-12-24-1642-css-44dace9</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1642-css-44dace9</guid>
-      <pubDate>Thu, 24 Dec 2026 16:42:00 -0500</pubDate>
-      <description>• [css] Make the Storyline layout compact — https://github.com/john0ogletree/css/commit/44dace9e47ca6e56cde67f630e655f9040687763</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Record the Storyline title size fix</title>
-      <link>https://updates.jao.life/#2026-12-24-1103-link-in-bio-3e946b7</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1103-link-in-bio-3e946b7</guid>
-      <pubDate>Thu, 24 Dec 2026 11:03:00 -0500</pubDate>
-      <description>• [Link-in-bio] Record the Storyline title size fix — https://github.com/john0ogletree/Link-in-bio/commit/3e946b7e3a43aefffa8ff99072b764b800c12152</description>
-    </item>
-    <item>
-      <title>storyline: Bump Storyline stylesheet to v4 and cache to storyline-v5</title>
-      <link>https://updates.jao.life/#2026-12-24-1103-storyline-937cc26</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1103-storyline-937cc26</guid>
-      <pubDate>Thu, 24 Dec 2026 11:03:00 -0500</pubDate>
-      <description>• [storyline] Bump Storyline stylesheet to v4 and cache to storyline-v5 — https://github.com/john0ogletree/storyline/commit/937cc26a58638ecdba63614be553d08cb8710532</description>
-    </item>
-    <item>
-      <title>css: Keep the Storyline masthead title large</title>
-      <link>https://updates.jao.life/#2026-12-24-1103-css-33203da</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1103-css-33203da</guid>
-      <pubDate>Thu, 24 Dec 2026 11:03:00 -0500</pubDate>
-      <description>• [css] Keep the Storyline masthead title large — https://github.com/john0ogletree/css/commit/33203dace051de7f065f098af4625302388a6ae7</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Record the Storyline editorial redesign</title>
-      <link>https://updates.jao.life/#2026-12-24-1059-link-in-bio-28e5b31</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1059-link-in-bio-28e5b31</guid>
-      <pubDate>Thu, 24 Dec 2026 10:59:00 -0500</pubDate>
-      <description>• [Link-in-bio] Record the Storyline editorial redesign — https://github.com/john0ogletree/Link-in-bio/commit/28e5b3123d4ce49e95e975da7e089270679797fc</description>
-    </item>
-    <item>
-      <title>storyline: Add masthead markup and bump Storyline to the new look</title>
-      <link>https://updates.jao.life/#2026-12-24-1059-storyline-222a853</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1059-storyline-222a853</guid>
-      <pubDate>Thu, 24 Dec 2026 10:59:00 -0500</pubDate>
-      <description>• [storyline] Add masthead markup and bump Storyline to the new look — https://github.com/john0ogletree/storyline/commit/222a8535e081761cba68cdbe1808c4f237f42898</description>
-    </item>
-    <item>
-      <title>css: Give Storyline a clearly new editorial studio look</title>
-      <link>https://updates.jao.life/#2026-12-24-1059-css-77577fe</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1059-css-77577fe</guid>
-      <pubDate>Thu, 24 Dec 2026 10:59:00 -0500</pubDate>
-      <description>• [css] Give Storyline a clearly new editorial studio look — https://github.com/john0ogletree/css/commit/77577fe718f32f765af9ecbd024423e435dc47fa</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Note the Storyline stylesheet cache fix</title>
-      <link>https://updates.jao.life/#2026-12-24-1001-link-in-bio-b10b2d6</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1001-link-in-bio-b10b2d6</guid>
-      <pubDate>Thu, 24 Dec 2026 10:01:00 -0500</pubDate>
-      <description>• [Link-in-bio] Note the Storyline stylesheet cache fix — https://github.com/john0ogletree/Link-in-bio/commit/b10b2d605b9b7b486f27a9092169dbaa22939397</description>
-    </item>
-    <item>
-      <title>storyline: Bust the stylesheet cache so the new look shows</title>
-      <link>https://updates.jao.life/#2026-12-24-1001-storyline-195cb56</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-1001-storyline-195cb56</guid>
-      <pubDate>Thu, 24 Dec 2026 10:01:00 -0500</pubDate>
-      <description>• [storyline] Bust the stylesheet cache so the new look shows — https://github.com/john0ogletree/storyline/commit/195cb56bcb6910a572924ca9d272e97eda76eea8</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Record the Storyline look refresh</title>
-      <link>https://updates.jao.life/#2026-12-24-0929-link-in-bio-6d36dcc</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0929-link-in-bio-6d36dcc</guid>
-      <pubDate>Thu, 24 Dec 2026 09:29:00 -0500</pubDate>
-      <description>• [Link-in-bio] Record the Storyline look refresh — https://github.com/john0ogletree/Link-in-bio/commit/6d36dcc7ebcf6f0a55328ddfc2c900ffa979c7b7</description>
-    </item>
-    <item>
-      <title>storyline: Give the page a new studio look</title>
-      <link>https://updates.jao.life/#2026-12-24-0929-storyline-e932a99</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0929-storyline-e932a99</guid>
-      <pubDate>Thu, 24 Dec 2026 09:29:00 -0500</pubDate>
-      <description>• [storyline] Give the page a new studio look — https://github.com/john0ogletree/storyline/commit/e932a99f7a45fee88ad80fd7f9ec8765f23d02e7</description>
-    </item>
-    <item>
-      <title>css: Refresh the Storyline page look</title>
-      <link>https://updates.jao.life/#2026-12-24-0929-css-8356f4d</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0929-css-8356f4d</guid>
-      <pubDate>Thu, 24 Dec 2026 09:29:00 -0500</pubDate>
-      <description>• [css] Refresh the Storyline page look — https://github.com/john0ogletree/css/commit/8356f4d94e3711d967f82760db2ab0b6cec12be6</description>
-    </item>
-    <item>
-      <title>css: Rename the Frame page styles to Storyline</title>
-      <link>https://updates.jao.life/#2026-12-24-0911-css-211b2b2</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0911-css-211b2b2</guid>
-      <pubDate>Thu, 24 Dec 2026 09:11:00 -0500</pubDate>
-      <description>• [css] Rename the Frame page styles to Storyline — https://github.com/john0ogletree/css/commit/211b2b20441ac8068610d4a9a5dbd0d4fc89ba01</description>
-    </item>
-    <item>
-      <title>updates: Rename the frame source repo to storyline</title>
-      <link>https://updates.jao.life/#2026-12-24-0909-updates-3620f49</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0909-updates-3620f49</guid>
-      <pubDate>Thu, 24 Dec 2026 09:09:00 -0500</pubDate>
-      <description>• [updates] Rename the frame source repo to storyline — https://github.com/john0ogletree/updates/commit/3620f49b6b4cb3879dee5f2762e687b50155d929</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Rename Frame to Storyline at storyline.jao.life</title>
-      <link>https://updates.jao.life/#2026-12-24-0909-link-in-bio-62d8af3</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0909-link-in-bio-62d8af3</guid>
-      <pubDate>Thu, 24 Dec 2026 09:09:00 -0500</pubDate>
-      <description>• [Link-in-bio] Rename Frame to Storyline at storyline.jao.life — https://github.com/john0ogletree/Link-in-bio/commit/62d8af36ef009baaf810dd02f385f55e9554b25a</description>
-    </item>
-    <item>
-      <title>storyline: Rename Frame to Storyline at storyline.jao.life</title>
-      <link>https://updates.jao.life/#2026-12-24-0909-storyline-91a17f7</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0909-storyline-91a17f7</guid>
-      <pubDate>Thu, 24 Dec 2026 09:09:00 -0500</pubDate>
-      <description>• [storyline] Rename Frame to Storyline at storyline.jao.life — https://github.com/john0ogletree/storyline/commit/91a17f7ebd0a49d5a8d613000749f2ebf6f024c8</description>
-    </item>
-    <item>
-      <title>media: Rename the Frame pictures folder to storyline</title>
-      <link>https://updates.jao.life/#2026-12-24-0908-media-12c784e</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0908-media-12c784e</guid>
-      <pubDate>Thu, 24 Dec 2026 09:08:00 -0500</pubDate>
-      <description>• [media] Rename the Frame pictures folder to storyline — https://github.com/john0ogletree/media/commit/12c784e2574d4542d45ea6e73c1a8ad23e8a4bbf</description>
-    </item>
-    <item>
-      <title>video: Fail a push that changes site files without a new changelog entry</title>
-      <link>https://updates.jao.life/#2026-12-24-0857-video-8d11354</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-video-8d11354</guid>
-      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
-      <description>• [video] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/video/commit/8d113541bdd0df6a014f9880c17c13f8adf9590d</description>
-    </item>
-    <item>
-      <title>review: Fail a push that changes site files without a new changelog entry</title>
-      <link>https://updates.jao.life/#2026-12-24-0857-review-598e4a0</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-review-598e4a0</guid>
-      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
-      <description>• [review] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/review/commit/598e4a0f5023076e46b154ac1727f2c68f7fde1e</description>
-    </item>
-    <item>
-      <title>resume: Fail a push that changes site files without a new changelog entry</title>
-      <link>https://updates.jao.life/#2026-12-24-0857-resume-6447481</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-resume-6447481</guid>
-      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
-      <description>• [resume] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/resume/commit/64474816082e210cba96d46265c10bd98055ce24</description>
-    </item>
-    <item>
-      <title>privacy: Fail a push that changes site files without a new changelog entry</title>
-      <link>https://updates.jao.life/#2026-12-24-0857-privacy-db68d1f</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-privacy-db68d1f</guid>
-      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
-      <description>• [privacy] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/privacy/commit/db68d1f2de1cfb24d7be71fa59a4ad55eabd6954</description>
-    </item>
-    <item>
-      <title>midnight: Fail a push that changes site files without a new changelog entry</title>
-      <link>https://updates.jao.life/#2026-12-24-0857-midnight-693e922</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-midnight-693e922</guid>
-      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
-      <description>• [midnight] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/midnight/commit/693e9224df4e915cb181a10df14e5cd91381f8a6</description>
-    </item>
-    <item>
-      <title>storyline: Fail a push that changes site files without a new changelog entry</title>
-      <link>https://updates.jao.life/#2026-12-24-0857-storyline-788367e</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-storyline-788367e</guid>
-      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
-      <description>• [storyline] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/storyline/commit/788367ec4a613083ff4f22542e1e0222cc421534</description>
-    </item>
-    <item>
-      <title>css: Fail a push that changes site files without a new changelog entry</title>
-      <link>https://updates.jao.life/#2026-12-24-0857-css-8031870</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-css-8031870</guid>
-      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
-      <description>• [css] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/css/commit/8031870530c9471a0bdf403c886e2a2c3f5e4573</description>
-    </item>
-    <item>
-      <title>check: Fail a push that changes site files without a new changelog entry</title>
-      <link>https://updates.jao.life/#2026-12-24-0857-check-c594010</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-check-c594010</guid>
-      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
-      <description>• [check] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/check/commit/c594010144f0aa2688ae4b4cfe789d886958f2f1</description>
-    </item>
-    <item>
-      <title>calc: Fail a push that changes site files without a new changelog entry</title>
-      <link>https://updates.jao.life/#2026-12-24-0857-calc-a3e4007</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-calc-a3e4007</guid>
-      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
-      <description>• [calc] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/calc/commit/a3e4007a6f085dade2ec3fe55d531132f3128aff</description>
-    </item>
-    <item>
-      <title>banner: Fail a push that changes site files without a new changelog entry</title>
-      <link>https://updates.jao.life/#2026-12-24-0857-banner-0d01047</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-banner-0d01047</guid>
-      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
-      <description>• [banner] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/banner/commit/0d01047535d97d338e74db12eafe9a5ef2aff72a</description>
-    </item>
-    <item>
-      <title>updates: Add a changelog check to the source repo workflow</title>
-      <link>https://updates.jao.life/#2026-12-24-0857-updates-b812dc4</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-updates-b812dc4</guid>
-      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
-      <description>• [updates] Add a changelog check to the source repo workflow — https://github.com/john0ogletree/updates/commit/b812dc4104f0233e896a6b92680dae7d6b1edc65</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Fail a push that changes site files without a new changelog entry</title>
-      <link>https://updates.jao.life/#2026-12-24-0857-link-in-bio-95da6e7</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0857-link-in-bio-95da6e7</guid>
-      <pubDate>Thu, 24 Dec 2026 08:57:00 -0500</pubDate>
-      <description>• [Link-in-bio] Fail a push that changes site files without a new changelog entry — https://github.com/john0ogletree/Link-in-bio/commit/95da6e74cd029574af5b622027fcebd1e1ca2525</description>
-    </item>
-    <item>
-      <title>video: Signal the updates repo when the changelog changes</title>
-      <link>https://updates.jao.life/#2026-12-24-0648-video-a48e3fc</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0648-video-a48e3fc</guid>
-      <pubDate>Thu, 24 Dec 2026 06:48:00 -0500</pubDate>
-      <description>• [video] Signal the updates repo when the changelog changes — https://github.com/john0ogletree/video/commit/a48e3fcf0d701e8ec6efc51154a33bf0822607d9</description>
-    </item>
-    <item>
-      <title>review: Signal the updates repo when the changelog changes</title>
-      <link>https://updates.jao.life/#2026-12-24-0648-review-100e5fd</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0648-review-100e5fd</guid>
-      <pubDate>Thu, 24 Dec 2026 06:48:00 -0500</pubDate>
-      <description>• [review] Signal the updates repo when the changelog changes — https://github.com/john0ogletree/review/commit/100e5fd20aaab59eb7d60b3e25f3b815ea21d5cc</description>
-    </item>
-    <item>
-      <title>resume: Signal the updates repo when the changelog changes</title>
-      <link>https://updates.jao.life/#2026-12-24-0648-resume-a77fbb5</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0648-resume-a77fbb5</guid>
-      <pubDate>Thu, 24 Dec 2026 06:48:00 -0500</pubDate>
-      <description>• [resume] Signal the updates repo when the changelog changes — https://github.com/john0ogletree/resume/commit/a77fbb5f3ce5eea75a72c41e6705b0bab380cd12</description>
-    </item>
-    <item>
-      <title>privacy: Signal the updates repo when the changelog changes</title>
-      <link>https://updates.jao.life/#2026-12-24-0648-privacy-9860421</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0648-privacy-9860421</guid>
-      <pubDate>Thu, 24 Dec 2026 06:48:00 -0500</pubDate>
-      <description>• [privacy] Signal the updates repo when the changelog changes — https://github.com/john0ogletree/privacy/commit/986042166e1185e07f2d71172b63c9ac3e9ea054</description>
-    </item>
-    <item>
-      <title>midnight: Signal the updates repo when the changelog changes</title>
-      <link>https://updates.jao.life/#2026-12-24-0648-midnight-5d16928</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0648-midnight-5d16928</guid>
-      <pubDate>Thu, 24 Dec 2026 06:48:00 -0500</pubDate>
-      <description>• [midnight] Signal the updates repo when the changelog changes — https://github.com/john0ogletree/midnight/commit/5d1692858275d704021ee792a4874bb4db4498bf</description>
-    </item>
-    <item>
-      <title>storyline: Signal the updates repo when the changelog changes</title>
-      <link>https://updates.jao.life/#2026-12-24-0648-storyline-6a7ff12</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0648-storyline-6a7ff12</guid>
-      <pubDate>Thu, 24 Dec 2026 06:48:00 -0500</pubDate>
-      <description>• [storyline] Signal the updates repo when the changelog changes — https://github.com/john0ogletree/storyline/commit/6a7ff12795225a76ccb6788634cc9c76c3417be2</description>
-    </item>
-    <item>
-      <title>css: Signal the updates repo when the changelog changes</title>
-      <link>https://updates.jao.life/#2026-12-24-0648-css-8d30141</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0648-css-8d30141</guid>
-      <pubDate>Thu, 24 Dec 2026 06:48:00 -0500</pubDate>
-      <description>• [css] Signal the updates repo when the changelog changes — https://github.com/john0ogletree/css/commit/8d30141a16fccaf8736bf463f8d1e52b184f1a30</description>
-    </item>
-    <item>
-      <title>check: Signal the updates repo when the changelog changes</title>
-      <link>https://updates.jao.life/#2026-12-24-0648-check-01c12aa</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-24-0648-check-01c12aa</guid>
-      <pubDate>Thu, 24 Dec 2026 06:48:00 -0500</pubDate>
-      <description>• [check] Signal the updates repo when the changelog changes — https://github.com/john0ogletree/check/commit/01c12aabf27ed484cce96a90d3b9194eeac7f3c0</description>
     </item>
   </channel>
 </rss>
