@@ -2,41 +2,81 @@
 
 What changed on jao.life and its sites, newest first, at [updates.jao.life](https://updates.jao.life).
 
-## What this is
+## In plain words
 
-The site is plain static files: `index.html` (the updates page), `feed.xml` (the RSS 2.0 feed), `sw.js`, `manifest.webmanifest` and `404.html`. Its styles come from the shared stylesheet at [css.jao.life](https://css.jao.life), with the updates page rules (`.updates-page`) in `kernel.css`. There is no framework and no `package.json`.
+This page shows a list of changes to my sites.
+Each saved change (called a commit) is one entry. Newest changes come first.
+There is also an RSS feed.
 
-The page lists one entry per commit from every repo of the owner, newest first, grouped by date and minute (Eastern Time). Each entry shows the repo name in bold and the commit subject, with an anchor such as `#2026-12-25-2103-storyline-ca72749`. The RSS feed lists the newest 75 commits, newest first; each item has the repo name and subject as its title and links to its entry anchor.
+## Words used here
 
-## Automatic sync
+- **Commit:** one saved change in a project folder.
+- **Repository (repo):** a project folder on GitHub.
+- **Default branch:** the main line of saved changes in a repo.
+- **RSS feed:** a simple file that news readers can follow to get new entries.
+- **GitHub API:** a way for programs to ask GitHub for data.
+- **Workflow:** an automated job that runs on GitHub.
+- **Bot:** a computer account that does jobs on its own. **Merge commit:** a saved change that joins two lines of work.
+- **Web manifest:** a small setup file. It gives a site a name, colours, and icons, and lets a visitor add the site to a phone home screen.
+- **Service worker:** a small helper that saves copies of a page and its files in the browser for offline use.
+- **Tab icon:** the small picture in a browser tab. **Home-screen icons:** the pictures on a phone's main screen. **Share card:** the picture shown when a link is shared.
+- **Local storage (`localStorage`):** a small storage box inside the browser. It keeps data on this device only, not on a server.
+- **Cookie:** a small file a website can ask your browser to store so it can remember you later. **Analytics:** tools that count visitors. **Tracking:** tools that follow what you do across sites.
+- **Pixel (px):** a tiny dot on a screen.
+- **Framework:** a large ready-made code library. **`package.json`:** a file that lists code tools.
 
-`scripts/build_updates.py` reads the commit history of every repo of the owner through the GitHub API: `Link-in-bio`, `Tip`, `banner`, `calc`, `check`, `css`, `js`, `media`, `midnight`, `privacy`, `resume`, `review`, `storyline`, `updates` and `video`. Forks and archived repos are left out. Every commit on the default branch is one entry: the repo name and the first line of the commit message. The commit time in Eastern Time sets the day and the minute block.
+## What the page shows
 
-Bot commits and merge commits are hidden. A bot is an author or committer whose login, name or email holds `[bot]`, or starts with `github-actions` or `dependabot`. So the workflow's own sync commit does not show on the page. A merge commit has more than one parent.
+The page lists one entry per commit from every repo of the owner, newest first, grouped by date and minute in Eastern Time.
+Each entry shows the repo name in bold and the commit subject. It also has a link that points straight to that entry, such as `#2026-12-25-2103-storyline-ca72749`.
+The RSS feed lists the newest 75 commits, newest first. Each item has the repo name and subject as its title and links to its entry anchor.
 
-The script rebuilds the entries in `index.html` in full each run, writes `feed.xml` with the newest 75 entries, sets the footer Updated date to the day of the newest entry and, when the page or feed changes, bumps the cache name in `sw.js` and this README. It does not read `CHANGELOG.md` files any more.
+## How the page updates itself
 
-The workflow `.github/workflows/sync-updates.yml` runs the script and commits the built files when they change. It runs every 15 minutes, on a repository dispatch event named `changelog-updated`, on a push to `scripts/**`, `CHANGELOG.md` or the workflow, and by hand. No child repo has a workflow or a secret for the sync; a new commit shows on the next 15-minute run.
+`scripts/build_updates.py` reads the commit history of every repo of the owner through GitHub's data service (the GitHub API).
+The repos are: `Link-in-bio`, `Tip`, `banner`, `calc`, `check`, `css`, `js`, `media`, `midnight`, `privacy`, `resume`, `review`, `storyline`, `updates`, and `video`.
+Copies of a project (forks) and read-only projects (archived repos) are left out.
+Every commit on the default branch is one entry: the repo name and the first line of the commit message. The commit time in Eastern Time sets the day and the minute block.
 
-Read local git checkouts with `python3 scripts/build_updates.py --local-root /path/to/checkout`. The tree root is the `Link-in-bio` checkout, and the other repos live under `repos/`. Use `--online` to read the commits from GitHub, as the workflow does.
+Bot commits and merge commits are hidden.
+A bot is a computer account. The page hides a commit if its author or committer is a bot: the login, name, or email holds `[bot]`, or starts with `github-actions` or `dependabot`. So the workflow's own update commit does not show on the page.
+A merge commit joins two lines of work. It has more than one earlier commit (called a parent).
+
+The script rebuilds the entries in `index.html` in full each run. It writes `feed.xml` with the newest 75 entries, sets the footer Updated date to the day of the newest entry, and, when the page or feed changes, gives the saved copy in `sw.js` a new name and updates this README.
+It does not read the `CHANGELOG.md` files (the hand-written lists of changes) any more.
+
+The workflow `.github/workflows/sync-updates.yml` runs the script and commits the built files when they change.
+It runs every 15 minutes, when GitHub receives a special request called `changelog-updated`, when changes are pushed (uploaded) to `scripts/**`, `CHANGELOG.md`, or the workflow, and by hand.
+No child repo has a workflow or a private password (secret) for the update. A new commit shows on the next 15-minute run.
+
+To read saved changes from folders on your computer, run `python3 scripts/build_updates.py --local-root /path/to/checkout`. The top folder is the `Link-in-bio` folder, and the other repos live under `repos/`.
+Use `--online` to read the commits from GitHub, as the update job does.
 
 ## Privacy and offline use
 
-The page sets no cookies, has no analytics and runs no trackers. The only saved value is the theme choice in this browser's local storage, under `jao-theme`. The page shows a notice that the site is a work in progress, under the links and above the entries, using the `.site-wip` rule in `kernel.css`, and a line in the footer. The footer has an About this site note, the updated date, links to `jao.life`, the RSS feed and the privacy policy, and the Auto, Light and Dark theme switch from the shared helper script at `js.jao.life/site.js?v=1`. A service worker keeps the page, the RSS feed, the shared stylesheet and the shared helper script for offline use in the cache `updates-page-v51`. The sync script bumps that name when the page or feed changes.
+The page sets no cookies, has no analytics, and runs no trackers.
+The only saved choice is the theme, kept in this browser only, in local storage under `jao-theme`.
 
-The tab icon, app icons and share card are in the `media` repo, served at `media.jao.life`, at `jao/favicon.svg`, `jao/favicon.ico`, `jao/icon-192.png`, `jao/icon-512.png`, `jao/apple-touch-icon.png` and `jao/og.png`. The SVG tab icon follows the light or dark setting of the device; the app icons stay black on white.
+The page shows a work-in-progress notice under the links and above the entries. It also shows a line in the footer.
+The footer has an About this site note, the updated date, links to `jao.life`, the RSS feed, and the privacy policy, and the **Auto / Light / Dark** theme switch from `js.jao.life/site.js?v=1`.
+A service worker keeps the page, the RSS feed, the shared style sheet, and the shared helper script for offline use in the saved copy `updates-page-v51`. The update script changes that name when the page or feed changes.
+
+The tab icon, home-screen icons, and share card are in the `media` repo at `media.jao.life/jao/`.
+The tab icon follows the light or dark setting of the device. The home-screen icons stay black on white.
 
 ## Screen sizes
 
-The page is one centred column. Text stays at 12 px or larger, links are at least 44 px tall, and the page has no sideways scroll on phones.
+The page is one centered column. Text stays at 12 px or larger, links are at least 44 px tall, and the page has no sideways scroll on phones.
 
 ## Files
 
 - `index.html` — the updates page, built by the sync script.
 - `feed.xml` — the RSS feed, built by the sync script. It keeps the newest 75 commits, newest first.
-- `sw.js` — keeps the page, the feed and the shared files for offline use. The cache is named `updates-page-v51`; the sync script bumps that name when the content changes.
-- `scripts/build_updates.py` — builds the page entries, feed, footer date and cache name from the commit history of the repos.
-- `.github/workflows/sync-updates.yml` — runs the sync on a dispatch, a push, a schedule and by hand, then commits the built files.
-- `manifest.webmanifest` — the name, colours and app icons used when the site is added to a phone home screen.
+- `sw.js` — keeps the page, the feed, and the shared files for offline use. The saved copy is named `updates-page-v51`. The update script changes that name when the content changes.
+- `scripts/build_updates.py` — builds the page entries, feed, footer date, and saved copy name from the commit history of the repos.
+- `.github/workflows/sync-updates.yml` — runs the sync on a dispatch, a push, a schedule, and by hand. Then it commits the built files.
+- `manifest.webmanifest` — the web manifest. It gives the site its name, colours, and icons for the home screen.
 - `404.html` — the shared not-found page.
-- `CNAME` — the subdomain name for GitHub Pages.
+- `CNAME` — the file that holds the site's web address for GitHub Pages.
+
+The site has no framework and no `package.json`.
