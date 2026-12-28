@@ -5,7 +5,105 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 15:59:00 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 17:43:00 -0500</lastBuildDate>
+    <item>
+      <title>search: Cache all posters during the first service worker install</title>
+      <link>https://updates.jao.life/#2026-12-27-1743-search-ad8c9d6</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1743-search-ad8c9d6</guid>
+      <pubDate>Sun, 27 Dec 2026 17:43:00 -0500</pubDate>
+      <description>• [search] Cache all posters during the first service worker install — https://github.com/john0ogletree/search/commit/ad8c9d6adff9098fa6fe8565ee888ed032a652a2</description>
+    </item>
+    <item>
+      <title>search: Convert catalog posters to WebP to reduce size by 71 percent</title>
+      <link>https://updates.jao.life/#2026-12-27-1735-search-6502991</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1735-search-6502991</guid>
+      <pubDate>Sun, 27 Dec 2026 17:35:00 -0500</pubDate>
+      <description>• [search] Convert catalog posters to WebP to reduce size by 71 percent — https://github.com/john0ogletree/search/commit/6502991ece6dce57edf85a332963122831ff0d9f</description>
+    </item>
+    <item>
+      <title>search: Add poster images to catalog cards and fix phone link wrapping</title>
+      <link>https://updates.jao.life/#2026-12-27-1730-search-be2c8b8</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1730-search-be2c8b8</guid>
+      <pubDate>Sun, 27 Dec 2026 17:30:00 -0500</pubDate>
+      <description>• [search] Add poster images to catalog cards and fix phone link wrapping — https://github.com/john0ogletree/search/commit/be2c8b8ee5482f46fdf1bff8c1304348ea5c3aa5</description>
+    </item>
+    <item>
+      <title>css: Add poster styles and improve small-screen card readability</title>
+      <link>https://updates.jao.life/#2026-12-27-1730-css-ff1a6ba</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1730-css-ff1a6ba</guid>
+      <pubDate>Sun, 27 Dec 2026 17:30:00 -0500</pubDate>
+      <description>• [css] Add poster styles and improve small-screen card readability — https://github.com/john0ogletree/css/commit/ff1a6ba2f6cf32d56e3cf4fc789e00f1c45c0a81</description>
+    </item>
+    <item>
+      <title>search: Remove the compact tip badge from the catalog page</title>
+      <link>https://updates.jao.life/#2026-12-27-1708-search-af4394b</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1708-search-af4394b</guid>
+      <pubDate>Sun, 27 Dec 2026 17:08:00 -0500</pubDate>
+      <description>• [search] Remove the compact tip badge from the catalog page — https://github.com/john0ogletree/search/commit/af4394bc7d53d995f4fd74856684639986efd216</description>
+    </item>
+    <item>
+      <title>css: Style the catalog pager controls</title>
+      <link>https://updates.jao.life/#2026-12-27-1703-css-659891f</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1703-css-659891f</guid>
+      <pubDate>Sun, 27 Dec 2026 17:03:00 -0500</pubDate>
+      <description>• [css] Style the catalog pager controls — https://github.com/john0ogletree/css/commit/659891f2eba825cf5521290fed75d459258adfaf</description>
+    </item>
+    <item>
+      <title>search: Add paging to the catalog with 16 cards per page</title>
+      <link>https://updates.jao.life/#2026-12-27-1703-search-340edc5</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1703-search-340edc5</guid>
+      <pubDate>Sun, 27 Dec 2026 17:03:00 -0500</pubDate>
+      <description>• [search] Add paging to the catalog with 16 cards per page — https://github.com/john0ogletree/search/commit/340edc597bb864d11b3561218c424de798edb15f</description>
+    </item>
+    <item>
+      <title>search: Note the four-column catalog card grid in the README and changelog</title>
+      <link>https://updates.jao.life/#2026-12-27-1655-search-f637843</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1655-search-f637843</guid>
+      <pubDate>Sun, 27 Dec 2026 16:55:00 -0500</pubDate>
+      <description>• [search] Note the four-column catalog card grid in the README and changelog — https://github.com/john0ogletree/search/commit/f637843d3a3964e954597d7cebf0fd8045c05238</description>
+    </item>
+    <item>
+      <title>css: Put the catalog result cards in a four-column grid on all screen widths</title>
+      <link>https://updates.jao.life/#2026-12-27-1655-css-576e82e</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1655-css-576e82e</guid>
+      <pubDate>Sun, 27 Dec 2026 16:55:00 -0500</pubDate>
+      <description>• [css] Put the catalog result cards in a four-column grid on all screen widths — https://github.com/john0ogletree/css/commit/576e82ee88fb61feabb4d2f301955d1df039df61</description>
+    </item>
+    <item>
+      <title>search: Add the compact tip badge to the catalog page</title>
+      <link>https://updates.jao.life/#2026-12-27-1644-search-8d7a710</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1644-search-8d7a710</guid>
+      <pubDate>Sun, 27 Dec 2026 16:44:00 -0500</pubDate>
+      <description>• [search] Add the compact tip badge to the catalog page — https://github.com/john0ogletree/search/commit/8d7a710539aeeea365068b9d9fda726da3f00f12</description>
+    </item>
+    <item>
+      <title>search: Add 32 more 1980s, 1990s and 2000s TV shows to the catalog</title>
+      <link>https://updates.jao.life/#2026-12-27-1626-search-21a7000</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1626-search-21a7000</guid>
+      <pubDate>Sun, 27 Dec 2026 16:26:00 -0500</pubDate>
+      <description>• [search] Add 32 more 1980s, 1990s and 2000s TV shows to the catalog — https://github.com/john0ogletree/search/commit/21a700044ecf324b10f4ac6e1a2d346e3536caa3</description>
+    </item>
+    <item>
+      <title>search: Add 26 more 1980s and 1990s films and 30 more 1980s and 1990s songs to the catalog</title>
+      <link>https://updates.jao.life/#2026-12-27-1620-search-3b0497e</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1620-search-3b0497e</guid>
+      <pubDate>Sun, 27 Dec 2026 16:20:00 -0500</pubDate>
+      <description>• [search] Add 26 more 1980s and 1990s films and 30 more 1980s and 1990s songs to the catalog — https://github.com/john0ogletree/search/commit/3b0497ed44edb6af34a7061126978fdbef5b3ea4</description>
+    </item>
+    <item>
+      <title>search: Show the full catalog when the search box is empty</title>
+      <link>https://updates.jao.life/#2026-12-27-1613-search-bc705bd</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1613-search-bc705bd</guid>
+      <pubDate>Sun, 27 Dec 2026 16:13:00 -0500</pubDate>
+      <description>• [search] Show the full catalog when the search box is empty — https://github.com/john0ogletree/search/commit/bc705bd185d57904e5033d2e6dfd65eb823c0982</description>
+    </item>
+    <item>
+      <title>search: Rework the site into a catalog of links to IMDb, streaming, Wikipedia and trailers</title>
+      <link>https://updates.jao.life/#2026-12-27-1612-search-237cda5</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1612-search-237cda5</guid>
+      <pubDate>Sun, 27 Dec 2026 16:12:00 -0500</pubDate>
+      <description>• [search] Rework the site into a catalog of links to IMDb, streaming, Wikipedia and trailers — https://github.com/john0ogletree/search/commit/237cda5931498d6d854a3af90e80965b41ea594a</description>
+    </item>
     <item>
       <title>search: Add 26 more 1980s song pages to data/music.json</title>
       <link>https://updates.jao.life/#2026-12-27-1559-search-96d866a</link>
@@ -432,104 +530,6 @@
       <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1913-privacy-f033595</guid>
       <pubDate>Sat, 26 Dec 2026 19:13:00 -0500</pubDate>
       <description>• [privacy] Note the MCU film list in place of the search index — https://github.com/john0ogletree/privacy/commit/f033595f1dd103395fbc61b93f5d5ef61f1fc030</description>
-    </item>
-    <item>
-      <title>css: Add MCU saga and phase group heading styles for search</title>
-      <link>https://updates.jao.life/#2026-12-26-1853-css-667a2ed</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1853-css-667a2ed</guid>
-      <pubDate>Sat, 26 Dec 2026 18:53:00 -0500</pubDate>
-      <description>• [css] Add MCU saga and phase group heading styles for search — https://github.com/john0ogletree/css/commit/667a2edd222afc925d9b577a99b0990c62e9cd91</description>
-    </item>
-    <item>
-      <title>css: Add MCU lineup styles for search.jao.life</title>
-      <link>https://updates.jao.life/#2026-12-26-1842-css-744ac64</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1842-css-744ac64</guid>
-      <pubDate>Sat, 26 Dec 2026 18:42:00 -0500</pubDate>
-      <description>• [css] Add MCU lineup styles for search.jao.life — https://github.com/john0ogletree/css/commit/744ac64d78e0401c6011db07dbe284a0ef970191</description>
-    </item>
-    <item>
-      <title>css: Add search page styles for search.jao.life</title>
-      <link>https://updates.jao.life/#2026-12-26-1828-css-717f706</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1828-css-717f706</guid>
-      <pubDate>Sat, 26 Dec 2026 18:28:00 -0500</pubDate>
-      <description>• [css] Add search page styles for search.jao.life — https://github.com/john0ogletree/css/commit/717f706e8be65adab491f0ed858b55126afa9caf</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Move search to search.jao.life</title>
-      <link>https://updates.jao.life/#2026-12-26-1828-link-in-bio-aee634f</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1828-link-in-bio-aee634f</guid>
-      <pubDate>Sat, 26 Dec 2026 18:28:00 -0500</pubDate>
-      <description>• [Link-in-bio] Move search to search.jao.life — https://github.com/john0ogletree/Link-in-bio/commit/aee634f4eb00714e3664a8e6b7e82ea2705f7285</description>
-    </item>
-    <item>
-      <title>privacy: Cover search.jao.life in the policy</title>
-      <link>https://updates.jao.life/#2026-12-26-1828-privacy-4482c2d</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1828-privacy-4482c2d</guid>
-      <pubDate>Sat, 26 Dec 2026 18:28:00 -0500</pubDate>
-      <description>• [privacy] Cover search.jao.life in the policy — https://github.com/john0ogletree/privacy/commit/4482c2d265f8c6e17155ce8ef4db1432dc5866fd</description>
-    </item>
-    <item>
-      <title>css: Keep grids in the same columns on phones and desktop</title>
-      <link>https://updates.jao.life/#2026-12-26-1712-css-5a73e45</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1712-css-5a73e45</guid>
-      <pubDate>Sat, 26 Dec 2026 17:12:00 -0500</pubDate>
-      <description>• [css] Keep grids in the same columns on phones and desktop — https://github.com/john0ogletree/css/commit/5a73e4549971b8668e6b8eef970cb70ef7a8c5e8</description>
-    </item>
-    <item>
-      <title>media: Keep the picture grids in two or three columns at every width</title>
-      <link>https://updates.jao.life/#2026-12-26-1712-media-4ba04fd</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1712-media-4ba04fd</guid>
-      <pubDate>Sat, 26 Dec 2026 17:12:00 -0500</pubDate>
-      <description>• [media] Keep the picture grids in two or three columns at every width — https://github.com/john0ogletree/media/commit/4ba04fde8fa5b42fc1e5826ab0c48b7c520f53d8</description>
-    </item>
-    <item>
-      <title>resume: Keep the language pairs in two columns on small screens</title>
-      <link>https://updates.jao.life/#2026-12-26-1712-resume-065488f</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1712-resume-065488f</guid>
-      <pubDate>Sat, 26 Dec 2026 17:12:00 -0500</pubDate>
-      <description>• [resume] Keep the language pairs in two columns on small screens — https://github.com/john0ogletree/resume/commit/065488fd85f5a75543fdf05afd826aed783a8ec3</description>
-    </item>
-    <item>
-      <title>storyline: Keep the editor and preview side by side on phones</title>
-      <link>https://updates.jao.life/#2026-12-26-1712-storyline-36a2869</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1712-storyline-36a2869</guid>
-      <pubDate>Sat, 26 Dec 2026 17:12:00 -0500</pubDate>
-      <description>• [storyline] Keep the editor and preview side by side on phones — https://github.com/john0ogletree/storyline/commit/36a2869188598afe4047a0a929ab9797d985d2ed</description>
-    </item>
-    <item>
-      <title>video: Keep the keyboard list in two columns on phones</title>
-      <link>https://updates.jao.life/#2026-12-26-1712-video-4623944</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1712-video-4623944</guid>
-      <pubDate>Sat, 26 Dec 2026 17:12:00 -0500</pubDate>
-      <description>• [video] Keep the keyboard list in two columns on phones — https://github.com/john0ogletree/video/commit/46239442b4329c3a482d145f4035eceefd91dc88</description>
-    </item>
-    <item>
-      <title>css: Restyle Storyline for the redesign</title>
-      <link>https://updates.jao.life/#2026-12-26-1651-css-4c7f490</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1651-css-4c7f490</guid>
-      <pubDate>Sat, 26 Dec 2026 16:51:00 -0500</pubDate>
-      <description>• [css] Restyle Storyline for the redesign — https://github.com/john0ogletree/css/commit/4c7f4906666c88aa86ad5f4d999be59155fe4802</description>
-    </item>
-    <item>
-      <title>storyline: Redesign Storyline with preview tools, tabs and theme tint</title>
-      <link>https://updates.jao.life/#2026-12-26-1651-storyline-3bb6b1b</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-26-1651-storyline-3bb6b1b</guid>
-      <pubDate>Sat, 26 Dec 2026 16:51:00 -0500</pubDate>
-      <description>• [storyline] Redesign Storyline with preview tools, tabs and theme tint — https://github.com/john0ogletree/storyline/commit/3bb6b1bce61613c722082adc80e247853e6a53d4</description>
-    </item>
-    <item>
-      <title>updates: Remove the child repo workflow template</title>
-      <link>https://updates.jao.life/#2026-12-25-2201-updates-1af5aa9</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2201-updates-1af5aa9</guid>
-      <pubDate>Fri, 25 Dec 2026 22:01:00 -0500</pubDate>
-      <description>• [updates] Remove the child repo workflow template — https://github.com/john0ogletree/updates/commit/1af5aa9b8cf387ac3e83f9a1a5f6312980032cc3</description>
-    </item>
-    <item>
-      <title>js: Remove the updates signal workflow and its README rules</title>
-      <link>https://updates.jao.life/#2026-12-25-2201-js-7731afd</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-25-2201-js-7731afd</guid>
-      <pubDate>Fri, 25 Dec 2026 22:01:00 -0500</pubDate>
-      <description>• [js] Remove the updates signal workflow and its README rules — https://github.com/john0ogletree/js/commit/7731afd74e8214a7fd3697ff76605b557c8b48cc</description>
     </item>
   </channel>
 </rss>
