@@ -2,6 +2,12 @@
 
 Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2026-12-29
+
+### 18:06 ET
+
+- Convert the page from defined component classes to utility classes. The page shell, headings, lead, links, entries, blocks and lists now use utilities; the work-in-progress notice and footer use the shared utility lists. Move the entry and footer templates in `scripts/build_updates.py` to the same utility classes. Bump the cache to `updates-page-v53`, load `site.js?v=2` and update the README.
+
 ## 2026-12-27
 
 ### 09:12 ET

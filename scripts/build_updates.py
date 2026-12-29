@@ -275,17 +275,17 @@ def render_entries(entries):
     sections = []
     for day in sorted(by_day, reverse=True):
         lines = [
-            f'  <section class="updates-entry" aria-labelledby="d-{day}">',
-            f'    <h2 id="d-{day}">{long_date(day)}</h2>',
+            f'  <section class="mt-26px mx-0 mb-0 pt-14px px-0 pb-0 border-t-1px-solid-var-line" aria-labelledby="d-{day}">',
+            f'    <h2 class="mt-0 mx-0 mb-8px text-clamp-18px-3-4vw-22px leading-1-2" id="d-{day}">{long_date(day)}</h2>',
         ]
         for minute in sorted(by_day[day], reverse=True):
             block_id = f"{day}-{minute.replace(':', '')}"
-            lines.append(f'    <div class="updates-block" id="{block_id}">')
-            lines.append(f'      <h3>{minute} ET</h3>')
-            lines.append("      <ul>")
+            lines.append(f'    <div class="mt-14px mx-0 mb-0" id="{block_id}">')
+            lines.append(f'      <h3 class="mt-0 mx-0 mb-4px text-text-secondary text-max-12px-calc-11-4px-0-14vw weight-700 tracking-0-06em uppercase">{minute} ET</h3>')
+            lines.append('      <ul class="m-0 pl-1-2em">')
             for entry in by_day[day][minute]:
                 lines.append(
-                    f'      <li id="{entry["id"]}"><strong>{esc(entry["repo"])}</strong>: {esc(entry["subject"])}</li>'
+                    f'      <li class="m-0 mb-6px" id="{entry["id"]}"><strong>{esc(entry["repo"])}</strong>: {esc(entry["subject"])}</li>'
                 )
             lines.append("      </ul>")
             lines.append("    </div>")
@@ -377,8 +377,8 @@ def main():
     print(f"{len(entries)} entries, {hidden_bot} bot commits hidden, {hidden_merge} merge commits hidden")
 
     entries_html = render_entries(entries)
-    start_marker = '  <section class="updates-entry"'
-    footer_marker = '\n\n    <footer class="site-foot">'
+    start_marker = '  <section class="mt-26px mx-0 mb-0 pt-14px px-0 pb-0 border-t-1px-solid-var-line"'
+    footer_marker = '\n\n    <footer class="w-full max-w-100pct mt-calc-14px-0-5vw mx-auto pt-10px px-0 pb-14px border-t-hairline text-secondary-soft text-max-12px-calc-11-4px-0-14vw leading-1-5 text-center print:display-none"'
     start = page.find(start_marker)
     end = page.find(footer_marker, start)
     if start == -1 or end == -1:
