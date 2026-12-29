@@ -5,7 +5,147 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 13:26:00 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 17:53:00 -0500</lastBuildDate>
+    <item>
+      <title>Link-in-bio: Show the git clone step in the phone guide</title>
+      <link>https://updates.jao.life/#2026-12-28-1753-link-in-bio-ea3f2ba</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1753-link-in-bio-ea3f2ba</guid>
+      <pubDate>Mon, 28 Dec 2026 17:53:00 -0500</pubDate>
+      <description>• [Link-in-bio] Show the git clone step in the phone guide — https://github.com/john0ogletree/Link-in-bio/commit/ea3f2ba5e2602d68be59ba73b000c0fcb85de3e4</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Update Termux packages in setup and note the OpenSSL fix</title>
+      <link>https://updates.jao.life/#2026-12-28-1750-link-in-bio-b7020cc</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1750-link-in-bio-b7020cc</guid>
+      <pubDate>Mon, 28 Dec 2026 17:50:00 -0500</pubDate>
+      <description>• [Link-in-bio] Update Termux packages in setup and note the OpenSSL fix — https://github.com/john0ogletree/Link-in-bio/commit/b7020cc9133faa04cdec3195d0028fb58b260f6b</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Add mail server setups for a server and for Termux on a phone</title>
+      <link>https://updates.jao.life/#2026-12-28-1744-link-in-bio-6462343</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1744-link-in-bio-6462343</guid>
+      <pubDate>Mon, 28 Dec 2026 17:44:00 -0500</pubDate>
+      <description>• [Link-in-bio] Add mail server setups for a server and for Termux on a phone — https://github.com/john0ogletree/Link-in-bio/commit/646234321b7df66b6db190b5ee893ccb710f47e4</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Update jao.life screenshot label</title>
+      <link>https://updates.jao.life/#2026-12-28-1724-link-in-bio-ad9bef4</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1724-link-in-bio-ad9bef4</guid>
+      <pubDate>Mon, 28 Dec 2026 17:24:00 -0500</pubDate>
+      <description>• [Link-in-bio] Update jao.life screenshot label — https://github.com/john0ogletree/Link-in-bio/commit/ad9bef40946f285bf06b1054c1c654ad3508b9bf</description>
+    </item>
+    <item>
+      <title>media: Refresh jao.life install screenshots</title>
+      <link>https://updates.jao.life/#2026-12-28-1724-media-486ab07</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1724-media-486ab07</guid>
+      <pubDate>Mon, 28 Dec 2026 17:24:00 -0500</pubDate>
+      <description>• [media] Refresh jao.life install screenshots — https://github.com/john0ogletree/media/commit/486ab0745a2a72efa22fb0735c76308df3b98e75</description>
+    </item>
+    <item>
+      <title>media: Bump media cache to v37 for the new phone pictures</title>
+      <link>https://updates.jao.life/#2026-12-28-1722-media-88bf3fa</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1722-media-88bf3fa</guid>
+      <pubDate>Mon, 28 Dec 2026 17:22:00 -0500</pubDate>
+      <description>• [media] Bump media cache to v37 for the new phone pictures — https://github.com/john0ogletree/media/commit/88bf3faf23c0f79f360cfd5a2f8f5d56d86c1866</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Update README for refreshed jao.life screenshots</title>
+      <link>https://updates.jao.life/#2026-12-28-1704-link-in-bio-3a99b58</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1704-link-in-bio-3a99b58</guid>
+      <pubDate>Mon, 28 Dec 2026 17:04:00 -0500</pubDate>
+      <description>• [Link-in-bio] Update README for refreshed jao.life screenshots — https://github.com/john0ogletree/Link-in-bio/commit/3a99b58a4146a25991407669d77fecee10fa1e86</description>
+    </item>
+    <item>
+      <title>media: Refresh jao.life phone screenshots</title>
+      <link>https://updates.jao.life/#2026-12-28-1704-media-ba3cea9</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1704-media-ba3cea9</guid>
+      <pubDate>Mon, 28 Dec 2026 17:04:00 -0500</pubDate>
+      <description>• [media] Refresh jao.life phone screenshots — https://github.com/john0ogletree/media/commit/ba3cea99c7211da4c4ce16fcff8bb454fafbb65a</description>
+    </item>
+    <item>
+      <title>midnight: Match READMEs to the current sites</title>
+      <link>https://updates.jao.life/#2026-12-28-1649-midnight-48b26b7</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1649-midnight-48b26b7</guid>
+      <pubDate>Mon, 28 Dec 2026 16:49:00 -0500</pubDate>
+      <description>• [midnight] Match READMEs to the current sites — https://github.com/john0ogletree/midnight/commit/48b26b76d106ba40b4c02944290c6bb1f4e8d766</description>
+    </item>
+    <item>
+      <title>check: Match READMEs to the current sites</title>
+      <link>https://updates.jao.life/#2026-12-28-1649-check-7ea2470</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1649-check-7ea2470</guid>
+      <pubDate>Mon, 28 Dec 2026 16:49:00 -0500</pubDate>
+      <description>• [check] Match READMEs to the current sites — https://github.com/john0ogletree/check/commit/7ea2470308fb270194df5034afb3ac527769725a</description>
+    </item>
+    <item>
+      <title>calc: Match READMEs to the current sites</title>
+      <link>https://updates.jao.life/#2026-12-28-1649-calc-5c9de02</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1649-calc-5c9de02</guid>
+      <pubDate>Mon, 28 Dec 2026 16:49:00 -0500</pubDate>
+      <description>• [calc] Match READMEs to the current sites — https://github.com/john0ogletree/calc/commit/5c9de02d2475ebb650a54124e25c7076082572f6</description>
+    </item>
+    <item>
+      <title>js: Match READMEs to the current sites</title>
+      <link>https://updates.jao.life/#2026-12-28-1649-js-dc8ca04</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1649-js-dc8ca04</guid>
+      <pubDate>Mon, 28 Dec 2026 16:49:00 -0500</pubDate>
+      <description>• [js] Match READMEs to the current sites — https://github.com/john0ogletree/js/commit/dc8ca049732f1a3101499ac432567e0e45ea6405</description>
+    </item>
+    <item>
+      <title>css: Match READMEs to the current sites</title>
+      <link>https://updates.jao.life/#2026-12-28-1649-css-01c40f8</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1649-css-01c40f8</guid>
+      <pubDate>Mon, 28 Dec 2026 16:49:00 -0500</pubDate>
+      <description>• [css] Match READMEs to the current sites — https://github.com/john0ogletree/css/commit/01c40f8b167a009bdebbbc36960d7a85e8cd7727</description>
+    </item>
+    <item>
+      <title>privacy: Match READMEs to the current sites</title>
+      <link>https://updates.jao.life/#2026-12-28-1649-privacy-fb8498a</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1649-privacy-fb8498a</guid>
+      <pubDate>Mon, 28 Dec 2026 16:49:00 -0500</pubDate>
+      <description>• [privacy] Match READMEs to the current sites — https://github.com/john0ogletree/privacy/commit/fb8498ab53a7a71da796a35a2331182f490753d7</description>
+    </item>
+    <item>
+      <title>resume: Match READMEs to the current sites</title>
+      <link>https://updates.jao.life/#2026-12-28-1649-resume-1777671</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1649-resume-1777671</guid>
+      <pubDate>Mon, 28 Dec 2026 16:49:00 -0500</pubDate>
+      <description>• [resume] Match READMEs to the current sites — https://github.com/john0ogletree/resume/commit/1777671dcf161d238e2a0aa2b28e9644f4dfc71b</description>
+    </item>
+    <item>
+      <title>search: Match READMEs to the current sites</title>
+      <link>https://updates.jao.life/#2026-12-28-1649-search-51dea8b</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1649-search-51dea8b</guid>
+      <pubDate>Mon, 28 Dec 2026 16:49:00 -0500</pubDate>
+      <description>• [search] Match READMEs to the current sites — https://github.com/john0ogletree/search/commit/51dea8b732c6f7d1ac217f287da75da3349f52fd</description>
+    </item>
+    <item>
+      <title>media: Match READMEs to the current sites</title>
+      <link>https://updates.jao.life/#2026-12-28-1649-media-3850d14</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1649-media-3850d14</guid>
+      <pubDate>Mon, 28 Dec 2026 16:49:00 -0500</pubDate>
+      <description>• [media] Match READMEs to the current sites — https://github.com/john0ogletree/media/commit/3850d14c82d0f15c15adf3df85bee6a0361c1cb6</description>
+    </item>
+    <item>
+      <title>storyline: Match READMEs to the current sites</title>
+      <link>https://updates.jao.life/#2026-12-28-1649-storyline-a315d6c</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1649-storyline-a315d6c</guid>
+      <pubDate>Mon, 28 Dec 2026 16:49:00 -0500</pubDate>
+      <description>• [storyline] Match READMEs to the current sites — https://github.com/john0ogletree/storyline/commit/a315d6c1ed70681c6cca35ef158018a695ef0fc4</description>
+    </item>
+    <item>
+      <title>updates: Match READMEs to the current sites</title>
+      <link>https://updates.jao.life/#2026-12-28-1649-updates-a6ec8de</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1649-updates-a6ec8de</guid>
+      <pubDate>Mon, 28 Dec 2026 16:49:00 -0500</pubDate>
+      <description>• [updates] Match READMEs to the current sites — https://github.com/john0ogletree/updates/commit/a6ec8dee893fc67841bd1d1668542ddb6eee515a</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Match READMEs to the current sites</title>
+      <link>https://updates.jao.life/#2026-12-28-1648-link-in-bio-6b9ffda</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1648-link-in-bio-6b9ffda</guid>
+      <pubDate>Mon, 28 Dec 2026 16:48:00 -0500</pubDate>
+      <description>• [Link-in-bio] Match READMEs to the current sites — https://github.com/john0ogletree/Link-in-bio/commit/6b9ffda9ddfea2e0c81496184e9ba80082e8465b</description>
+    </item>
     <item>
       <title>banner: Rewrite READMEs in plain language</title>
       <link>https://updates.jao.life/#2026-12-28-1326-banner-dfe6bc2</link>
@@ -390,146 +530,6 @@
       <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0913-link-in-bio-48780a0</guid>
       <pubDate>Sun, 27 Dec 2026 09:13:00 -0500</pubDate>
       <description>• [Link-in-bio] Add a work in progress notice to jao.life — https://github.com/john0ogletree/Link-in-bio/commit/48780a0d6c23faace46ca05505f185c408bc4c0c</description>
-    </item>
-    <item>
-      <title>css: Style the work in progress notice on the search site</title>
-      <link>https://updates.jao.life/#2026-12-27-0353-css-69ccab8</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0353-css-69ccab8</guid>
-      <pubDate>Sun, 27 Dec 2026 03:53:00 -0500</pubDate>
-      <description>• [css] Style the work in progress notice on the search site — https://github.com/john0ogletree/css/commit/69ccab82765d07ff4bb24a292e09f5a1f14e658f</description>
-    </item>
-    <item>
-      <title>search: Mark the site as a work in progress</title>
-      <link>https://updates.jao.life/#2026-12-27-0353-search-d4456c8</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0353-search-d4456c8</guid>
-      <pubDate>Sun, 27 Dec 2026 03:53:00 -0500</pubDate>
-      <description>• [search] Mark the site as a work in progress — https://github.com/john0ogletree/search/commit/d4456c8c6d9995886eeb41f53c1e8457dc436885</description>
-    </item>
-    <item>
-      <title>search: Fix the other work search text on result cards</title>
-      <link>https://updates.jao.life/#2026-12-27-0318-search-cf79dee</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0318-search-cf79dee</guid>
-      <pubDate>Sun, 27 Dec 2026 03:18:00 -0500</pubDate>
-      <description>• [search] Fix the other work search text on result cards — https://github.com/john0ogletree/search/commit/cf79dee29f5fe446e5cd97b89f17a0ccb222ba82</description>
-    </item>
-    <item>
-      <title>search: Make the search cover the other work pages</title>
-      <link>https://updates.jao.life/#2026-12-27-0315-search-b4d7af5</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0315-search-b4d7af5</guid>
-      <pubDate>Sun, 27 Dec 2026 03:15:00 -0500</pubDate>
-      <description>• [search] Make the search cover the other work pages — https://github.com/john0ogletree/search/commit/b4d7af51c67854776bccd62f7ad2a1dd14a2f18d</description>
-    </item>
-    <item>
-      <title>search: Make the search cover cast names and roles</title>
-      <link>https://updates.jao.life/#2026-12-27-0311-search-f0ec073</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0311-search-f0ec073</guid>
-      <pubDate>Sun, 27 Dec 2026 03:11:00 -0500</pubDate>
-      <description>• [search] Make the search cover cast names and roles — https://github.com/john0ogletree/search/commit/f0ec0738cd42f801ede4bd209bf6c77bc798ac32</description>
-    </item>
-    <item>
-      <title>search: Add The Lord of the Rings: The Return of the King to the other work pages</title>
-      <link>https://updates.jao.life/#2026-12-27-0254-search-f1e5baa</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0254-search-f1e5baa</guid>
-      <pubDate>Sun, 27 Dec 2026 02:54:00 -0500</pubDate>
-      <description>• [search] Add The Lord of the Rings: The Return of the King to the other work pages — https://github.com/john0ogletree/search/commit/f1e5baa1e68f83cf32f7b6a053a86f9e0b56b9b8</description>
-    </item>
-    <item>
-      <title>search: Move the MCU film cast lists to their own data file</title>
-      <link>https://updates.jao.life/#2026-12-27-0249-search-026d624</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0249-search-026d624</guid>
-      <pubDate>Sun, 27 Dec 2026 02:49:00 -0500</pubDate>
-      <description>• [search] Move the MCU film cast lists to their own data file — https://github.com/john0ogletree/search/commit/026d624fa1a161145c60b952a1de3b2990cd749e</description>
-    </item>
-    <item>
-      <title>search: Show the full cast and roles on every MCU film page</title>
-      <link>https://updates.jao.life/#2026-12-27-0244-search-1249df4</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0244-search-1249df4</guid>
-      <pubDate>Sun, 27 Dec 2026 02:44:00 -0500</pubDate>
-      <description>• [search] Show the full cast and roles on every MCU film page — https://github.com/john0ogletree/search/commit/1249df40346d034ec1a4b9c76a45dae013d0a664</description>
-    </item>
-    <item>
-      <title>search: Add The Lord of the Rings: The Two Towers to the other work pages</title>
-      <link>https://updates.jao.life/#2026-12-27-0232-search-d874975</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0232-search-d874975</guid>
-      <pubDate>Sun, 27 Dec 2026 02:32:00 -0500</pubDate>
-      <description>• [search] Add The Lord of the Rings: The Two Towers to the other work pages — https://github.com/john0ogletree/search/commit/d87497512dc322e12f1691e0970e62945d5c4eb4</description>
-    </item>
-    <item>
-      <title>search: Add The Lord of the Rings: The Fellowship of the Ring to the other work pages</title>
-      <link>https://updates.jao.life/#2026-12-27-0213-search-671c124</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0213-search-671c124</guid>
-      <pubDate>Sun, 27 Dec 2026 02:13:00 -0500</pubDate>
-      <description>• [search] Add The Lord of the Rings: The Fellowship of the Ring to the other work pages — https://github.com/john0ogletree/search/commit/671c12494a209f3d64215798b79d28b36f231ccf</description>
-    </item>
-    <item>
-      <title>search: Make the Robert Downey Jr. description read naturally</title>
-      <link>https://updates.jao.life/#2026-12-27-0208-search-dd12df2</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0208-search-dd12df2</guid>
-      <pubDate>Sun, 27 Dec 2026 02:08:00 -0500</pubDate>
-      <description>• [search] Make the Robert Downey Jr. description read naturally — https://github.com/john0ogletree/search/commit/dd12df28bfdf362320cec52c64fe8a028a3fa46f</description>
-    </item>
-    <item>
-      <title>search: Add Sherlock Holmes to the other work pages</title>
-      <link>https://updates.jao.life/#2026-12-27-0201-search-cce1174</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0201-search-cce1174</guid>
-      <pubDate>Sun, 27 Dec 2026 02:01:00 -0500</pubDate>
-      <description>• [search] Add Sherlock Holmes to the other work pages — https://github.com/john0ogletree/search/commit/cce117439b2e9b9c5ad6a44666d937287f6d34e7</description>
-    </item>
-    <item>
-      <title>css: Style the cast role line on the other work page</title>
-      <link>https://updates.jao.life/#2026-12-27-0121-css-f66d1bc</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0121-css-f66d1bc</guid>
-      <pubDate>Sun, 27 Dec 2026 01:21:00 -0500</pubDate>
-      <description>• [css] Style the cast role line on the other work page — https://github.com/john0ogletree/css/commit/f66d1bc83bfc4f3879cb2c9d34fe4b5ab64391cd</description>
-    </item>
-    <item>
-      <title>search: Add an other work page, starting with Oppenheimer</title>
-      <link>https://updates.jao.life/#2026-12-27-0121-search-851f09e</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0121-search-851f09e</guid>
-      <pubDate>Sun, 27 Dec 2026 01:21:00 -0500</pubDate>
-      <description>• [search] Add an other work page, starting with Oppenheimer — https://github.com/john0ogletree/search/commit/851f09e8d6dc91a34bde3645c941865351de10fc</description>
-    </item>
-    <item>
-      <title>css: Style the cast member page and cast name links</title>
-      <link>https://updates.jao.life/#2026-12-27-0032-css-ee76d00</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0032-css-ee76d00</guid>
-      <pubDate>Sun, 27 Dec 2026 00:32:00 -0500</pubDate>
-      <description>• [css] Style the cast member page and cast name links — https://github.com/john0ogletree/css/commit/ee76d0086001c94ca395801622e4e88ed541d4af</description>
-    </item>
-    <item>
-      <title>search: Add a description page for each cast member</title>
-      <link>https://updates.jao.life/#2026-12-27-0032-search-e32d7c6</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0032-search-e32d7c6</guid>
-      <pubDate>Sun, 27 Dec 2026 00:32:00 -0500</pubDate>
-      <description>• [search] Add a description page for each cast member — https://github.com/john0ogletree/search/commit/e32d7c6c666b6d487e4cb2880a4b7dce6d83dc30</description>
-    </item>
-    <item>
-      <title>css: Style the Cast and other work list on the film page</title>
-      <link>https://updates.jao.life/#2026-12-27-0025-css-98db744</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0025-css-98db744</guid>
-      <pubDate>Sun, 27 Dec 2026 00:25:00 -0500</pubDate>
-      <description>• [css] Style the Cast and other work list on the film page — https://github.com/john0ogletree/css/commit/98db744651f3f163a45bcf868a421228fae6fdb0</description>
-    </item>
-    <item>
-      <title>search: Add a linked cast file with each actor's other films and TV</title>
-      <link>https://updates.jao.life/#2026-12-27-0025-search-5fbbe27</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0025-search-5fbbe27</guid>
-      <pubDate>Sun, 27 Dec 2026 00:25:00 -0500</pubDate>
-      <description>• [search] Add a linked cast file with each actor's other films and TV — https://github.com/john0ogletree/search/commit/5fbbe27279a5c8bea5fa88d06fd67db4dbfbba3c</description>
-    </item>
-    <item>
-      <title>search: Restore the search repo and site at search.jao.life</title>
-      <link>https://updates.jao.life/#2026-12-27-0011-search-a12162c</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0011-search-a12162c</guid>
-      <pubDate>Sun, 27 Dec 2026 00:11:00 -0500</pubDate>
-      <description>• [search] Restore the search repo and site at search.jao.life — https://github.com/john0ogletree/search/commit/a12162c2bce7ff9cd4408eb66e2feea12b7ae4d6</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Add the Search card and link back after restoring the search repo</title>
-      <link>https://updates.jao.life/#2026-12-27-0011-link-in-bio-6508855</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0011-link-in-bio-6508855</guid>
-      <pubDate>Sun, 27 Dec 2026 00:11:00 -0500</pubDate>
-      <description>• [Link-in-bio] Add the Search card and link back after restoring the search repo — https://github.com/john0ogletree/Link-in-bio/commit/65088552b51ab96824680eaabd1edbeb2b0e0727</description>
     </item>
   </channel>
 </rss>
