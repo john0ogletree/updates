@@ -5,7 +5,161 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 17:53:00 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 01:08:00 -0500</lastBuildDate>
+    <item>
+      <title>banner: Name both holidays when two share a day</title>
+      <link>https://updates.jao.life/#2026-12-29-0108-banner-31328e4</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-0108-banner-31328e4</guid>
+      <pubDate>Tue, 29 Dec 2026 01:08:00 -0500</pubDate>
+      <description>• [banner] Name both holidays when two share a day — https://github.com/john0ogletree/banner/commit/31328e4ef0d3384278ac0ab8a57ee38f23dedb09</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Show the next-holiday countdown in the bottom strip all year</title>
+      <link>https://updates.jao.life/#2026-12-29-0105-link-in-bio-339b750</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-0105-link-in-bio-339b750</guid>
+      <pubDate>Tue, 29 Dec 2026 01:05:00 -0500</pubDate>
+      <description>• [Link-in-bio] Show the next-holiday countdown in the bottom strip all year — https://github.com/john0ogletree/Link-in-bio/commit/339b7505f46db044401638627584b2ac29bd815a</description>
+    </item>
+    <item>
+      <title>banner: Count down to every US holiday and common day all year</title>
+      <link>https://updates.jao.life/#2026-12-29-0105-banner-6f8581d</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-0105-banner-6f8581d</guid>
+      <pubDate>Tue, 29 Dec 2026 01:05:00 -0500</pubDate>
+      <description>• [banner] Count down to every US holiday and common day all year — https://github.com/john0ogletree/banner/commit/6f8581d61f9f7a22db41a29bf4841e0a67bf0f78</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Color the banner text instead of the strip background</title>
+      <link>https://updates.jao.life/#2026-12-29-0057-link-in-bio-5b76835</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-0057-link-in-bio-5b76835</guid>
+      <pubDate>Tue, 29 Dec 2026 00:57:00 -0500</pubDate>
+      <description>• [Link-in-bio] Color the banner text instead of the strip background — https://github.com/john0ogletree/Link-in-bio/commit/5b7683572b98b45afe1f9ff048467afdaaf81806</description>
+    </item>
+    <item>
+      <title>storyline: Load kernel.css?v=13 for the banner text colors</title>
+      <link>https://updates.jao.life/#2026-12-29-0057-storyline-18c88f1</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-0057-storyline-18c88f1</guid>
+      <pubDate>Tue, 29 Dec 2026 00:57:00 -0500</pubDate>
+      <description>• [storyline] Load kernel.css?v=13 for the banner text colors — https://github.com/john0ogletree/storyline/commit/18c88f1c1e97abf4ae0fef4b483de72983c4cde2</description>
+    </item>
+    <item>
+      <title>css: Move the banner urgency color to the text, not the strip background</title>
+      <link>https://updates.jao.life/#2026-12-29-0057-css-7522dcd</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-0057-css-7522dcd</guid>
+      <pubDate>Tue, 29 Dec 2026 00:57:00 -0500</pubDate>
+      <description>• [css] Move the banner urgency color to the text, not the strip background — https://github.com/john0ogletree/css/commit/7522dcd370cb0b78eb8cd5fd8683202175a312e9</description>
+    </item>
+    <item>
+      <title>banner: Color the banner text instead of the strip background</title>
+      <link>https://updates.jao.life/#2026-12-29-0057-banner-9396e2d</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-0057-banner-9396e2d</guid>
+      <pubDate>Tue, 29 Dec 2026 00:57:00 -0500</pubDate>
+      <description>• [banner] Color the banner text instead of the strip background — https://github.com/john0ogletree/banner/commit/9396e2d664a43d5df1cf3931d86a2baea9af5b98</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Add a New Year countdown to the banner line</title>
+      <link>https://updates.jao.life/#2026-12-29-0049-link-in-bio-6226369</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-0049-link-in-bio-6226369</guid>
+      <pubDate>Tue, 29 Dec 2026 00:49:00 -0500</pubDate>
+      <description>• [Link-in-bio] Add a New Year countdown to the banner line — https://github.com/john0ogletree/Link-in-bio/commit/6226369b15833b79ef66eee2a7ed3c9b19097ffe</description>
+    </item>
+    <item>
+      <title>banner: Add a New Year countdown to the banner line</title>
+      <link>https://updates.jao.life/#2026-12-29-0049-banner-c18597d</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-0049-banner-c18597d</guid>
+      <pubDate>Tue, 29 Dec 2026 00:49:00 -0500</pubDate>
+      <description>• [banner] Add a New Year countdown to the banner line — https://github.com/john0ogletree/banner/commit/c18597d17d104f9c40bfd5ebee31e2e7284f08c6</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Show the banner countdown on one horizontal line</title>
+      <link>https://updates.jao.life/#2026-12-29-0045-link-in-bio-f55f968</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-0045-link-in-bio-f55f968</guid>
+      <pubDate>Tue, 29 Dec 2026 00:45:00 -0500</pubDate>
+      <description>• [Link-in-bio] Show the banner countdown on one horizontal line — https://github.com/john0ogletree/Link-in-bio/commit/f55f968854fcceeb061ab31000abadbe7d19db4b</description>
+    </item>
+    <item>
+      <title>storyline: Load kernel.css?v=12 for the single-line banner countdown</title>
+      <link>https://updates.jao.life/#2026-12-29-0045-storyline-c224629</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-0045-storyline-c224629</guid>
+      <pubDate>Tue, 29 Dec 2026 00:45:00 -0500</pubDate>
+      <description>• [storyline] Load kernel.css?v=12 for the single-line banner countdown — https://github.com/john0ogletree/storyline/commit/c2246296a4c57c94d1556e64b908c611beb623b3</description>
+    </item>
+    <item>
+      <title>css: Put the banner countdown on the banner line</title>
+      <link>https://updates.jao.life/#2026-12-29-0045-css-710eae6</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-0045-css-710eae6</guid>
+      <pubDate>Tue, 29 Dec 2026 00:45:00 -0500</pubDate>
+      <description>• [css] Put the banner countdown on the banner line — https://github.com/john0ogletree/css/commit/710eae6668367e431146b8c45e6717f41cbce67b</description>
+    </item>
+    <item>
+      <title>banner: Show the Christmas countdown on the same banner line</title>
+      <link>https://updates.jao.life/#2026-12-29-0045-banner-02b5b16</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-0045-banner-02b5b16</guid>
+      <pubDate>Tue, 29 Dec 2026 00:45:00 -0500</pubDate>
+      <description>• [banner] Show the Christmas countdown on the same banner line — https://github.com/john0ogletree/banner/commit/02b5b1685fb164446226ebd50e3ed47dd889a2fb</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Remove the phone mail server setup and mail repo: a failed attempt</title>
+      <link>https://updates.jao.life/#2026-12-29-0025-link-in-bio-e61520f</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-0025-link-in-bio-e61520f</guid>
+      <pubDate>Tue, 29 Dec 2026 00:25:00 -0500</pubDate>
+      <description>• [Link-in-bio] Remove the phone mail server setup and mail repo: a failed attempt — https://github.com/john0ogletree/Link-in-bio/commit/e61520f171465162e93d6c77a7321ddef23b6eb0</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Make the health check know when the server is off for the schedule</title>
+      <link>https://updates.jao.life/#2026-12-29-0016-link-in-bio-06586ff</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-0016-link-in-bio-06586ff</guid>
+      <pubDate>Tue, 29 Dec 2026 00:16:00 -0500</pubDate>
+      <description>• [Link-in-bio] Make the health check know when the server is off for the schedule — https://github.com/john0ogletree/Link-in-bio/commit/06586ff6d48017b6d8f98da4d2432794c1923ecb</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Make the health check say hello and goodbye on each port, so it adds no error lines</title>
+      <link>https://updates.jao.life/#2026-12-29-0010-link-in-bio-a449d77</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-0010-link-in-bio-a449d77</guid>
+      <pubDate>Tue, 29 Dec 2026 00:10:00 -0500</pubDate>
+      <description>• [Link-in-bio] Make the health check say hello and goodbye on each port, so it adds no error lines — https://github.com/john0ogletree/Link-in-bio/commit/a449d774d25ca4dd1d7b7cfb99cb76d95862c4a5</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Add a health check script to the phone mail server</title>
+      <link>https://updates.jao.life/#2026-12-29-0005-link-in-bio-8627e2d</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-0005-link-in-bio-8627e2d</guid>
+      <pubDate>Tue, 29 Dec 2026 00:05:00 -0500</pubDate>
+      <description>• [Link-in-bio] Add a health check script to the phone mail server — https://github.com/john0ogletree/Link-in-bio/commit/8627e2d3986b1daa1760f7271bf196e437fa1328</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Expand the relay walkthrough in the phone guide</title>
+      <link>https://updates.jao.life/#2026-12-28-2356-link-in-bio-56ad877</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-2356-link-in-bio-56ad877</guid>
+      <pubDate>Mon, 28 Dec 2026 23:56:00 -0500</pubDate>
+      <description>• [Link-in-bio] Expand the relay walkthrough in the phone guide — https://github.com/john0ogletree/Link-in-bio/commit/56ad87772524cc8d0d38d771c132b4f43ccda6b9</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Add a battery and charging note to the phone guide</title>
+      <link>https://updates.jao.life/#2026-12-28-2350-link-in-bio-cf88504</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-2350-link-in-bio-cf88504</guid>
+      <pubDate>Mon, 28 Dec 2026 23:50:00 -0500</pubDate>
+      <description>• [Link-in-bio] Add a battery and charging note to the phone guide — https://github.com/john0ogletree/Link-in-bio/commit/cf88504123f8a1496606156dc4e9b6b8c5a4956d</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Add a daily schedule for the phone mail server, 8:00 to 22:00</title>
+      <link>https://updates.jao.life/#2026-12-28-2347-link-in-bio-a274331</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-2347-link-in-bio-a274331</guid>
+      <pubDate>Mon, 28 Dec 2026 23:47:00 -0500</pubDate>
+      <description>• [Link-in-bio] Add a daily schedule for the phone mail server, 8:00 to 22:00 — https://github.com/john0ogletree/Link-in-bio/commit/a274331e9cfa2c87dbdc7b35c8c33d02f3b5af35</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Add a battery saver mode to the phone mail server</title>
+      <link>https://updates.jao.life/#2026-12-28-2331-link-in-bio-20c8fed</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-2331-link-in-bio-20c8fed</guid>
+      <pubDate>Mon, 28 Dec 2026 23:31:00 -0500</pubDate>
+      <description>• [Link-in-bio] Add a battery saver mode to the phone mail server — https://github.com/john0ogletree/Link-in-bio/commit/20c8fed8368b055637776aff338aaf3d53aa87d3</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Move the mail server setup to its own mail repo</title>
+      <link>https://updates.jao.life/#2026-12-28-2327-link-in-bio-0c4d627</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-2327-link-in-bio-0c4d627</guid>
+      <pubDate>Mon, 28 Dec 2026 23:27:00 -0500</pubDate>
+      <description>• [Link-in-bio] Move the mail server setup to its own mail repo — https://github.com/john0ogletree/Link-in-bio/commit/0c4d627d80ffc3c179a9981d48d03453a60f9759</description>
+    </item>
     <item>
       <title>Link-in-bio: Show the git clone step in the phone guide</title>
       <link>https://updates.jao.life/#2026-12-28-1753-link-in-bio-ea3f2ba</link>
@@ -376,160 +530,6 @@
       <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1553-search-ee163a8</guid>
       <pubDate>Sun, 27 Dec 2026 15:53:00 -0500</pubDate>
       <description>• [search] Add music pages and the first song, In the Air Tonight by Phil Collins — https://github.com/john0ogletree/search/commit/ee163a82089ce60b48203ca6353967d9d463553d</description>
-    </item>
-    <item>
-      <title>search: Combine the two cast search indexes into data/cast-search.json</title>
-      <link>https://updates.jao.life/#2026-12-27-1542-search-5ab3399</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1542-search-5ab3399</guid>
-      <pubDate>Sun, 27 Dec 2026 15:42:00 -0500</pubDate>
-      <description>• [search] Combine the two cast search indexes into data/cast-search.json — https://github.com/john0ogletree/search/commit/5ab33991326e63858c43e85022124e6e53ab6029</description>
-    </item>
-    <item>
-      <title>search: Add 14 other work pages for big 1980s films from IMDb cast lists</title>
-      <link>https://updates.jao.life/#2026-12-27-1536-search-22962e5</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1536-search-22962e5</guid>
-      <pubDate>Sun, 27 Dec 2026 15:36:00 -0500</pubDate>
-      <description>• [search] Add 14 other work pages for big 1980s films from IMDb cast lists — https://github.com/john0ogletree/search/commit/22962e533a7fd5ffa6fc9409e1600b7f05e8483b</description>
-    </item>
-    <item>
-      <title>search: Add the Back to the Future work page from the IMDb cast list</title>
-      <link>https://updates.jao.life/#2026-12-27-1526-search-261caf0</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1526-search-261caf0</guid>
-      <pubDate>Sun, 27 Dec 2026 15:26:00 -0500</pubDate>
-      <description>• [search] Add the Back to the Future work page from the IMDb cast list — https://github.com/john0ogletree/search/commit/261caf037ae125228094fdebdacef65e009c58b9</description>
-    </item>
-    <item>
-      <title>search: Fill in Other films and TV for 1,127 more Game of Thrones and Stranger Things cast members</title>
-      <link>https://updates.jao.life/#2026-12-27-1330-search-d5d3189</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1330-search-d5d3189</guid>
-      <pubDate>Sun, 27 Dec 2026 13:30:00 -0500</pubDate>
-      <description>• [search] Fill in Other films and TV for 1,127 more Game of Thrones and Stranger Things cast members — https://github.com/john0ogletree/search/commit/d5d31899698186775278242f87079f5353c32ca5</description>
-    </item>
-    <item>
-      <title>search: Fill in Other films and TV for 77 Game of Thrones and Stranger Things cast members</title>
-      <link>https://updates.jao.life/#2026-12-27-1104-search-ada42ba</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1104-search-ada42ba</guid>
-      <pubDate>Sun, 27 Dec 2026 11:04:00 -0500</pubDate>
-      <description>• [search] Fill in Other films and TV for 77 Game of Thrones and Stranger Things cast members — https://github.com/john0ogletree/search/commit/ada42ba4770ff641a12a671850d3e691ff1c6571</description>
-    </item>
-    <item>
-      <title>search: Add 14 more film and TV work pages from IMDb cast lists</title>
-      <link>https://updates.jao.life/#2026-12-27-1043-search-48530ac</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1043-search-48530ac</guid>
-      <pubDate>Sun, 27 Dec 2026 10:43:00 -0500</pubDate>
-      <description>• [search] Add 14 more film and TV work pages from IMDb cast lists — https://github.com/john0ogletree/search/commit/48530ace6bcd9008209aab81ea5f572e022b8c5f</description>
-    </item>
-    <item>
-      <title>search: Add the full IMDb cast for Stranger Things and Game of Thrones</title>
-      <link>https://updates.jao.life/#2026-12-27-1031-search-729510e</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1031-search-729510e</guid>
-      <pubDate>Sun, 27 Dec 2026 10:31:00 -0500</pubDate>
-      <description>• [search] Add the full IMDb cast for Stranger Things and Game of Thrones — https://github.com/john0ogletree/search/commit/729510e1f2347342126dce11ef1cf4707783aaf2</description>
-    </item>
-    <item>
-      <title>search: Add Stranger Things, The Martian, Game of Thrones and The Dark Knight work pages</title>
-      <link>https://updates.jao.life/#2026-12-27-1021-search-e642eaf</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1021-search-e642eaf</guid>
-      <pubDate>Sun, 27 Dec 2026 10:21:00 -0500</pubDate>
-      <description>• [search] Add Stranger Things, The Martian, Game of Thrones and The Dark Knight work pages — https://github.com/john0ogletree/search/commit/e642eaf85be7f609e681ad757888f0732d23f533</description>
-    </item>
-    <item>
-      <title>search: Update search page text for the other films and TV pages</title>
-      <link>https://updates.jao.life/#2026-12-27-1006-search-7c1f3f3</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1006-search-7c1f3f3</guid>
-      <pubDate>Sun, 27 Dec 2026 10:06:00 -0500</pubDate>
-      <description>• [search] Update search page text for the other films and TV pages — https://github.com/john0ogletree/search/commit/7c1f3f3667e107fd48639b4eba6d7ddae175858a</description>
-    </item>
-    <item>
-      <title>Tip: Add the work in progress notice to the tip page</title>
-      <link>https://updates.jao.life/#2026-12-27-0953-tip-aa9cc8d</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0953-tip-aa9cc8d</guid>
-      <pubDate>Sun, 27 Dec 2026 09:53:00 -0500</pubDate>
-      <description>• [Tip] Add the work in progress notice to the tip page — https://github.com/john0ogletree/Tip/commit/aa9cc8dcb9f2fcf3feb22d0367f920f7d3cd84ab</description>
-    </item>
-    <item>
-      <title>video: Add the work in progress notice to the video page</title>
-      <link>https://updates.jao.life/#2026-12-27-0953-video-882740d</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0953-video-882740d</guid>
-      <pubDate>Sun, 27 Dec 2026 09:53:00 -0500</pubDate>
-      <description>• [video] Add the work in progress notice to the video page — https://github.com/john0ogletree/video/commit/882740d1448bc0e8f74ad513b9aff4bc500d7126</description>
-    </item>
-    <item>
-      <title>midnight: Add the work in progress notice to the countdown page</title>
-      <link>https://updates.jao.life/#2026-12-27-0953-midnight-2c3084f</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0953-midnight-2c3084f</guid>
-      <pubDate>Sun, 27 Dec 2026 09:53:00 -0500</pubDate>
-      <description>• [midnight] Add the work in progress notice to the countdown page — https://github.com/john0ogletree/midnight/commit/2c3084f08d5c7abbef334fe939afc2d248dde6d7</description>
-    </item>
-    <item>
-      <title>map: Add the work in progress notice to the map page</title>
-      <link>https://updates.jao.life/#2026-12-27-0953-map-5875228</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0953-map-5875228</guid>
-      <pubDate>Sun, 27 Dec 2026 09:53:00 -0500</pubDate>
-      <description>• [map] Add the work in progress notice to the map page — https://github.com/john0ogletree/map/commit/587522832de93dd38fc9c379dec9161cc7bdd17e</description>
-    </item>
-    <item>
-      <title>resume: Add the work in progress notice to the resume page</title>
-      <link>https://updates.jao.life/#2026-12-27-0953-resume-915ea00</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0953-resume-915ea00</guid>
-      <pubDate>Sun, 27 Dec 2026 09:53:00 -0500</pubDate>
-      <description>• [resume] Add the work in progress notice to the resume page — https://github.com/john0ogletree/resume/commit/915ea002e3ff3023ae7eb8b4259170a044254fe8</description>
-    </item>
-    <item>
-      <title>check: Add the work in progress notice to the origin checker</title>
-      <link>https://updates.jao.life/#2026-12-27-0953-check-927f792</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0953-check-927f792</guid>
-      <pubDate>Sun, 27 Dec 2026 09:53:00 -0500</pubDate>
-      <description>• [check] Add the work in progress notice to the origin checker — https://github.com/john0ogletree/check/commit/927f792351b0875989d510db6faeabcd9028335f</description>
-    </item>
-    <item>
-      <title>calc: Add the work in progress notice to the calculator page</title>
-      <link>https://updates.jao.life/#2026-12-27-0953-calc-5e71e93</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0953-calc-5e71e93</guid>
-      <pubDate>Sun, 27 Dec 2026 09:53:00 -0500</pubDate>
-      <description>• [calc] Add the work in progress notice to the calculator page — https://github.com/john0ogletree/calc/commit/5e71e93d9c074fa43bb6c6a06e081ebd80efe078</description>
-    </item>
-    <item>
-      <title>storyline: Add the work in progress notice to the Storyline page</title>
-      <link>https://updates.jao.life/#2026-12-27-0953-storyline-2c1cc0e</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0953-storyline-2c1cc0e</guid>
-      <pubDate>Sun, 27 Dec 2026 09:53:00 -0500</pubDate>
-      <description>• [storyline] Add the work in progress notice to the Storyline page — https://github.com/john0ogletree/storyline/commit/2c1cc0e681c763c75023c6f2f73cbaac7899819c</description>
-    </item>
-    <item>
-      <title>css: Add the shared work in progress notice style</title>
-      <link>https://updates.jao.life/#2026-12-27-0913-css-c9a62e9</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0913-css-c9a62e9</guid>
-      <pubDate>Sun, 27 Dec 2026 09:13:00 -0500</pubDate>
-      <description>• [css] Add the shared work in progress notice style — https://github.com/john0ogletree/css/commit/c9a62e91e70816575efe53c783a1c82ecb0e703d</description>
-    </item>
-    <item>
-      <title>privacy: Add a work in progress notice to the privacy policy</title>
-      <link>https://updates.jao.life/#2026-12-27-0913-privacy-f856f2d</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0913-privacy-f856f2d</guid>
-      <pubDate>Sun, 27 Dec 2026 09:13:00 -0500</pubDate>
-      <description>• [privacy] Add a work in progress notice to the privacy policy — https://github.com/john0ogletree/privacy/commit/f856f2de83619d1fad4f844612d61dfee966e52c</description>
-    </item>
-    <item>
-      <title>review: Add a work in progress notice to the review site</title>
-      <link>https://updates.jao.life/#2026-12-27-0913-review-856f351</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0913-review-856f351</guid>
-      <pubDate>Sun, 27 Dec 2026 09:13:00 -0500</pubDate>
-      <description>• [review] Add a work in progress notice to the review site — https://github.com/john0ogletree/review/commit/856f35180d40b27298a2ba7523fec7e67ac380d3</description>
-    </item>
-    <item>
-      <title>updates: Add a work in progress notice to the updates page</title>
-      <link>https://updates.jao.life/#2026-12-27-0913-updates-da21dea</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0913-updates-da21dea</guid>
-      <pubDate>Sun, 27 Dec 2026 09:13:00 -0500</pubDate>
-      <description>• [updates] Add a work in progress notice to the updates page — https://github.com/john0ogletree/updates/commit/da21deac62aa43c7108cc0843c430d0db03449d6</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Add a work in progress notice to jao.life</title>
-      <link>https://updates.jao.life/#2026-12-27-0913-link-in-bio-48780a0</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-0913-link-in-bio-48780a0</guid>
-      <pubDate>Sun, 27 Dec 2026 09:13:00 -0500</pubDate>
-      <description>• [Link-in-bio] Add a work in progress notice to jao.life — https://github.com/john0ogletree/Link-in-bio/commit/48780a0d6c23faace46ca05505f185c408bc4c0c</description>
     </item>
   </channel>
 </rss>
