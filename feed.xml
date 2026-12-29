@@ -5,7 +5,21 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 01:08:00 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:08:00 -0500</lastBuildDate>
+    <item>
+      <title>storyline: Remove the rest of the character limits in Storyline</title>
+      <link>https://updates.jao.life/#2026-12-29-0508-storyline-9a95c1c</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-0508-storyline-9a95c1c</guid>
+      <pubDate>Tue, 29 Dec 2026 05:08:00 -0500</pubDate>
+      <description>• [storyline] Remove the rest of the character limits in Storyline — https://github.com/john0ogletree/storyline/commit/9a95c1cbdafb4676a3a1d5987c6796c38aa7d713</description>
+    </item>
+    <item>
+      <title>storyline: Remove the 500-character limit on the update text</title>
+      <link>https://updates.jao.life/#2026-12-29-0502-storyline-b5c9949</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-0502-storyline-b5c9949</guid>
+      <pubDate>Tue, 29 Dec 2026 05:02:00 -0500</pubDate>
+      <description>• [storyline] Remove the 500-character limit on the update text — https://github.com/john0ogletree/storyline/commit/b5c9949f49d9212b73fcf186f36e723d4b948762</description>
+    </item>
     <item>
       <title>banner: Name both holidays when two share a day</title>
       <link>https://updates.jao.life/#2026-12-29-0108-banner-31328e4</link>
@@ -516,20 +530,6 @@
       <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1612-search-237cda5</guid>
       <pubDate>Sun, 27 Dec 2026 16:12:00 -0500</pubDate>
       <description>• [search] Rework the site into a catalog of links to IMDb, streaming, Wikipedia and trailers — https://github.com/john0ogletree/search/commit/237cda5931498d6d854a3af90e80965b41ea594a</description>
-    </item>
-    <item>
-      <title>search: Add 26 more 1980s song pages to data/music.json</title>
-      <link>https://updates.jao.life/#2026-12-27-1559-search-96d866a</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1559-search-96d866a</guid>
-      <pubDate>Sun, 27 Dec 2026 15:59:00 -0500</pubDate>
-      <description>• [search] Add 26 more 1980s song pages to data/music.json — https://github.com/john0ogletree/search/commit/96d866a57427b29c0be26b5489802595376527e1</description>
-    </item>
-    <item>
-      <title>search: Add music pages and the first song, In the Air Tonight by Phil Collins</title>
-      <link>https://updates.jao.life/#2026-12-27-1553-search-ee163a8</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1553-search-ee163a8</guid>
-      <pubDate>Sun, 27 Dec 2026 15:53:00 -0500</pubDate>
-      <description>• [search] Add music pages and the first song, In the Air Tonight by Phil Collins — https://github.com/john0ogletree/search/commit/ee163a82089ce60b48203ca6353967d9d463553d</description>
     </item>
   </channel>
 </rss>
