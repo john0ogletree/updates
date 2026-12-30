@@ -5,7 +5,14 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 12:50:00 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:08:00 -0500</lastBuildDate>
+    <item>
+      <title>Link-in-bio: Add Icons link card to the links page and bump cache</title>
+      <link>https://updates.jao.life/#2026-12-30-1308-link-in-bio-5f9f9ba</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1308-link-in-bio-5f9f9ba</guid>
+      <pubDate>Wed, 30 Dec 2026 13:08:00 -0500</pubDate>
+      <description>• [Link-in-bio] Add Icons link card to the links page and bump cache — https://github.com/john0ogletree/Link-in-bio/commit/5f9f9ba28ae488f257d12482e411963dd851de23</description>
+    </item>
     <item>
       <title>search: Load icons from icon.jao.life, allow it in img-src, bump cache</title>
       <link>https://updates.jao.life/#2026-12-30-1250-search-0374428</link>
@@ -523,13 +530,6 @@
       <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-2312-calc-46443a1</guid>
       <pubDate>Tue, 29 Dec 2026 23:12:00 -0500</pubDate>
       <description>• [calc] Center the calculator badge text — https://github.com/john0ogletree/calc/commit/46443a10015aa79df1666ef9d198154943740e34</description>
-    </item>
-    <item>
-      <title>check: Restore the tip card title line height</title>
-      <link>https://updates.jao.life/#2026-12-29-2312-check-f662bed</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-2312-check-f662bed</guid>
-      <pubDate>Tue, 29 Dec 2026 23:12:00 -0500</pubDate>
-      <description>• [check] Restore the tip card title line height — https://github.com/john0ogletree/check/commit/f662bedc3a4e0a8f6b95a99148cf7cb4851b3cef</description>
     </item>
   </channel>
 </rss>
