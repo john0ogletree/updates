@@ -5,7 +5,329 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 05:08:00 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:04:00 -0500</lastBuildDate>
+    <item>
+      <title>banner: Restore the regular banner classes</title>
+      <link>https://updates.jao.life/#2026-12-30-0904-banner-f986f4f</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0904-banner-f986f4f</guid>
+      <pubDate>Wed, 30 Dec 2026 09:04:00 -0500</pubDate>
+      <description>• [banner] Restore the regular banner classes — https://github.com/john0ogletree/banner/commit/f986f4fa6a5c8e31d4992e5ab2011b07b4007a96</description>
+    </item>
+    <item>
+      <title>calc: Restore the regular page markup and styles</title>
+      <link>https://updates.jao.life/#2026-12-30-0904-calc-03fdc4e</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0904-calc-03fdc4e</guid>
+      <pubDate>Wed, 30 Dec 2026 09:04:00 -0500</pubDate>
+      <description>• [calc] Restore the regular page markup and styles — https://github.com/john0ogletree/calc/commit/03fdc4e19150b95787b724fc2e7cd1f5de126bc2</description>
+    </item>
+    <item>
+      <title>check: Restore the regular page markup and styles</title>
+      <link>https://updates.jao.life/#2026-12-30-0904-check-8cb23e9</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0904-check-8cb23e9</guid>
+      <pubDate>Wed, 30 Dec 2026 09:04:00 -0500</pubDate>
+      <description>• [check] Restore the regular page markup and styles — https://github.com/john0ogletree/check/commit/8cb23e9828a8201415e9ef781bc0f471dee57fb3</description>
+    </item>
+    <item>
+      <title>css: Restore the regular style sheet and keep banner wrap</title>
+      <link>https://updates.jao.life/#2026-12-30-0904-css-0239f91</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0904-css-0239f91</guid>
+      <pubDate>Wed, 30 Dec 2026 09:04:00 -0500</pubDate>
+      <description>• [css] Restore the regular style sheet and keep banner wrap — https://github.com/john0ogletree/css/commit/0239f917de338a9334a14b45bc9a03bb4449f778</description>
+    </item>
+    <item>
+      <title>js: Restore the regular theme switch and action classes</title>
+      <link>https://updates.jao.life/#2026-12-30-0904-js-ae5ff9a</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0904-js-ae5ff9a</guid>
+      <pubDate>Wed, 30 Dec 2026 09:04:00 -0500</pubDate>
+      <description>• [js] Restore the regular theme switch and action classes — https://github.com/john0ogletree/js/commit/ae5ff9a9e0fc161253d88df6637ce8331c9e51cc</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Restore the regular style sheet on css.jao.life</title>
+      <link>https://updates.jao.life/#2026-12-30-0904-link-in-bio-530b16d</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0904-link-in-bio-530b16d</guid>
+      <pubDate>Wed, 30 Dec 2026 09:04:00 -0500</pubDate>
+      <description>• [Link-in-bio] Restore the regular style sheet on css.jao.life — https://github.com/john0ogletree/Link-in-bio/commit/530b16d3b14341ce940934c8808efb016a624683</description>
+    </item>
+    <item>
+      <title>media: Restore the regular page markup and styles</title>
+      <link>https://updates.jao.life/#2026-12-30-0904-media-4da5438</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0904-media-4da5438</guid>
+      <pubDate>Wed, 30 Dec 2026 09:04:00 -0500</pubDate>
+      <description>• [media] Restore the regular page markup and styles — https://github.com/john0ogletree/media/commit/4da543817cf348f275c460dc09971329d5c08b5e</description>
+    </item>
+    <item>
+      <title>midnight: Restore the regular page markup and styles</title>
+      <link>https://updates.jao.life/#2026-12-30-0904-midnight-f2543de</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0904-midnight-f2543de</guid>
+      <pubDate>Wed, 30 Dec 2026 09:04:00 -0500</pubDate>
+      <description>• [midnight] Restore the regular page markup and styles — https://github.com/john0ogletree/midnight/commit/f2543deed6dfce31930080e3f5265c959eff239f</description>
+    </item>
+    <item>
+      <title>privacy: Restore the regular page markup and styles</title>
+      <link>https://updates.jao.life/#2026-12-30-0904-privacy-33d1a0b</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0904-privacy-33d1a0b</guid>
+      <pubDate>Wed, 30 Dec 2026 09:04:00 -0500</pubDate>
+      <description>• [privacy] Restore the regular page markup and styles — https://github.com/john0ogletree/privacy/commit/33d1a0be7be5e0efaa6ae21ad7cb6da942c78dc3</description>
+    </item>
+    <item>
+      <title>resume: Restore the regular page markup and styles</title>
+      <link>https://updates.jao.life/#2026-12-30-0904-resume-3c0f58d</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0904-resume-3c0f58d</guid>
+      <pubDate>Wed, 30 Dec 2026 09:04:00 -0500</pubDate>
+      <description>• [resume] Restore the regular page markup and styles — https://github.com/john0ogletree/resume/commit/3c0f58d41d8ae49a959a7c7c6d598d7896076d47</description>
+    </item>
+    <item>
+      <title>review: Restore the regular review markup and scripts</title>
+      <link>https://updates.jao.life/#2026-12-30-0904-review-92262d2</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0904-review-92262d2</guid>
+      <pubDate>Wed, 30 Dec 2026 09:04:00 -0500</pubDate>
+      <description>• [review] Restore the regular review markup and scripts — https://github.com/john0ogletree/review/commit/92262d267591ac1b3ae158489fff5308acecfd5c</description>
+    </item>
+    <item>
+      <title>search: Restore the regular catalog markup and scripts</title>
+      <link>https://updates.jao.life/#2026-12-30-0904-search-8058b50</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0904-search-8058b50</guid>
+      <pubDate>Wed, 30 Dec 2026 09:04:00 -0500</pubDate>
+      <description>• [search] Restore the regular catalog markup and scripts — https://github.com/john0ogletree/search/commit/8058b50429cec271f85d30ff5f19877753400dc6</description>
+    </item>
+    <item>
+      <title>storyline: Restore the regular Storyline markup and styles</title>
+      <link>https://updates.jao.life/#2026-12-30-0904-storyline-b128d5c</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0904-storyline-b128d5c</guid>
+      <pubDate>Wed, 30 Dec 2026 09:04:00 -0500</pubDate>
+      <description>• [storyline] Restore the regular Storyline markup and styles — https://github.com/john0ogletree/storyline/commit/b128d5c91dd09b564404b0949dd38c476bb1ef2c</description>
+    </item>
+    <item>
+      <title>Tip: Restore the regular page markup</title>
+      <link>https://updates.jao.life/#2026-12-30-0904-tip-e660910</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0904-tip-e660910</guid>
+      <pubDate>Wed, 30 Dec 2026 09:04:00 -0500</pubDate>
+      <description>• [Tip] Restore the regular page markup — https://github.com/john0ogletree/Tip/commit/e660910eaed779eb0b4de6e58f1151abe9e25967</description>
+    </item>
+    <item>
+      <title>updates: Restore the regular updates page and builder</title>
+      <link>https://updates.jao.life/#2026-12-30-0904-updates-1d1fc08</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0904-updates-1d1fc08</guid>
+      <pubDate>Wed, 30 Dec 2026 09:04:00 -0500</pubDate>
+      <description>• [updates] Restore the regular updates page and builder — https://github.com/john0ogletree/updates/commit/1d1fc08e71bc8def487709d0c4f276da78282c05</description>
+    </item>
+    <item>
+      <title>video: Restore the regular page markup and styles</title>
+      <link>https://updates.jao.life/#2026-12-30-0904-video-40c4ea3</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0904-video-40c4ea3</guid>
+      <pubDate>Wed, 30 Dec 2026 09:04:00 -0500</pubDate>
+      <description>• [video] Restore the regular page markup and styles — https://github.com/john0ogletree/video/commit/40c4ea3b898e73eac5099347432bf8722020f893</description>
+    </item>
+    <item>
+      <title>banner: Wrap the banner text on narrow screens with reduced motion</title>
+      <link>https://updates.jao.life/#2026-12-29-2319-banner-ada2021</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-2319-banner-ada2021</guid>
+      <pubDate>Tue, 29 Dec 2026 23:19:00 -0500</pubDate>
+      <description>• [banner] Wrap the banner text on narrow screens with reduced motion — https://github.com/john0ogletree/banner/commit/ada20212d722c67eb433e63c7a1e7548d35e0285</description>
+    </item>
+    <item>
+      <title>css: Add reduced-motion banner wrap utilities</title>
+      <link>https://updates.jao.life/#2026-12-29-2319-css-024718a</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-2319-css-024718a</guid>
+      <pubDate>Tue, 29 Dec 2026 23:19:00 -0500</pubDate>
+      <description>• [css] Add reduced-motion banner wrap utilities — https://github.com/john0ogletree/css/commit/024718a3b31da2036f5bc34b7cbbb0fda636a9f4</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Wrap the banner text on narrow screens with reduced motion</title>
+      <link>https://updates.jao.life/#2026-12-29-2319-link-in-bio-eee1b77</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-2319-link-in-bio-eee1b77</guid>
+      <pubDate>Tue, 29 Dec 2026 23:19:00 -0500</pubDate>
+      <description>• [Link-in-bio] Wrap the banner text on narrow screens with reduced motion — https://github.com/john0ogletree/Link-in-bio/commit/eee1b77d809fed70fde7f65b13fde444c6742849</description>
+    </item>
+    <item>
+      <title>banner: Hide the second banner count under reduced motion</title>
+      <link>https://updates.jao.life/#2026-12-29-2312-banner-9a941b7</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-2312-banner-9a941b7</guid>
+      <pubDate>Tue, 29 Dec 2026 23:12:00 -0500</pubDate>
+      <description>• [banner] Hide the second banner count under reduced motion — https://github.com/john0ogletree/banner/commit/9a941b74f205981ff5ecbb0814dc8220b5db1605</description>
+    </item>
+    <item>
+      <title>calc: Center the calculator badge text</title>
+      <link>https://updates.jao.life/#2026-12-29-2312-calc-46443a1</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-2312-calc-46443a1</guid>
+      <pubDate>Tue, 29 Dec 2026 23:12:00 -0500</pubDate>
+      <description>• [calc] Center the calculator badge text — https://github.com/john0ogletree/calc/commit/46443a10015aa79df1666ef9d198154943740e34</description>
+    </item>
+    <item>
+      <title>check: Restore the tip card title line height</title>
+      <link>https://updates.jao.life/#2026-12-29-2312-check-f662bed</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-2312-check-f662bed</guid>
+      <pubDate>Tue, 29 Dec 2026 23:12:00 -0500</pubDate>
+      <description>• [check] Restore the tip card title line height — https://github.com/john0ogletree/check/commit/f662bedc3a4e0a8f6b95a99148cf7cb4851b3cef</description>
+    </item>
+    <item>
+      <title>css: Fix theme colors and layout regressions from browser checks</title>
+      <link>https://updates.jao.life/#2026-12-29-2312-css-06e1ee0</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-2312-css-06e1ee0</guid>
+      <pubDate>Tue, 29 Dec 2026 23:12:00 -0500</pubDate>
+      <description>• [css] Fix theme colors and layout regressions from browser checks — https://github.com/john0ogletree/css/commit/06e1ee0fefc9cc45fca9cfbe3eab6af0ac43e1d5</description>
+    </item>
+    <item>
+      <title>js: Fix theme switch spacing and button padding</title>
+      <link>https://updates.jao.life/#2026-12-29-2312-js-c1abdd6</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-2312-js-c1abdd6</guid>
+      <pubDate>Tue, 29 Dec 2026 23:12:00 -0500</pubDate>
+      <description>• [js] Fix theme switch spacing and button padding — https://github.com/john0ogletree/js/commit/c1abdd62fd0ec17cbcf38ab2b61fc0749519ca7d</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Fix regressions found in browser checks of the utility-only sites</title>
+      <link>https://updates.jao.life/#2026-12-29-2312-link-in-bio-cc195b7</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-2312-link-in-bio-cc195b7</guid>
+      <pubDate>Tue, 29 Dec 2026 23:12:00 -0500</pubDate>
+      <description>• [Link-in-bio] Fix regressions found in browser checks of the utility-only sites — https://github.com/john0ogletree/Link-in-bio/commit/cc195b74438cd7a00f05b77be0cce26f49d2fc3f</description>
+    </item>
+    <item>
+      <title>media: Move the page style into the base layer</title>
+      <link>https://updates.jao.life/#2026-12-29-2312-media-ba9a4ff</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-2312-media-ba9a4ff</guid>
+      <pubDate>Tue, 29 Dec 2026 23:12:00 -0500</pubDate>
+      <description>• [media] Move the page style into the base layer — https://github.com/john0ogletree/media/commit/ba9a4ffe28df0c0a0f15fb1f88a5976d8dbbca5d</description>
+    </item>
+    <item>
+      <title>midnight: Center the Midnight badge text</title>
+      <link>https://updates.jao.life/#2026-12-29-2312-midnight-4a2d1d0</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-2312-midnight-4a2d1d0</guid>
+      <pubDate>Tue, 29 Dec 2026 23:12:00 -0500</pubDate>
+      <description>• [midnight] Center the Midnight badge text — https://github.com/john0ogletree/midnight/commit/4a2d1d0d33329940cd82f4d4d22e1a22b9ce62e9</description>
+    </item>
+    <item>
+      <title>privacy: Restore tip card line height and update the script hash</title>
+      <link>https://updates.jao.life/#2026-12-29-2312-privacy-20d4101</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-2312-privacy-20d4101</guid>
+      <pubDate>Tue, 29 Dec 2026 23:12:00 -0500</pubDate>
+      <description>• [privacy] Restore tip card line height and update the script hash — https://github.com/john0ogletree/privacy/commit/20d410152bc5f75cc559ade7c05423572b15ce8f</description>
+    </item>
+    <item>
+      <title>resume: Restore tip card line height and update the script hash</title>
+      <link>https://updates.jao.life/#2026-12-29-2312-resume-c296d9c</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-2312-resume-c296d9c</guid>
+      <pubDate>Tue, 29 Dec 2026 23:12:00 -0500</pubDate>
+      <description>• [resume] Restore tip card line height and update the script hash — https://github.com/john0ogletree/resume/commit/c296d9c6d1c99bd1656f766538486a1d27fb7d0e</description>
+    </item>
+    <item>
+      <title>video: Keep the video badge letter spacing</title>
+      <link>https://updates.jao.life/#2026-12-29-2312-video-d92d11d</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-2312-video-d92d11d</guid>
+      <pubDate>Tue, 29 Dec 2026 23:12:00 -0500</pubDate>
+      <description>• [video] Keep the video badge letter spacing — https://github.com/john0ogletree/video/commit/d92d11da62469fba52c377d93c68be3d2985cf8f</description>
+    </item>
+    <item>
+      <title>banner: Convert defined classes to utility classes</title>
+      <link>https://updates.jao.life/#2026-12-29-1840-banner-af55a6e</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-banner-af55a6e</guid>
+      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
+      <description>• [banner] Convert defined classes to utility classes — https://github.com/john0ogletree/banner/commit/af55a6e3f808afc268cd83a2309365a17d65f6b1</description>
+    </item>
+    <item>
+      <title>calc: Convert defined classes to utility classes</title>
+      <link>https://updates.jao.life/#2026-12-29-1840-calc-473e919</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-calc-473e919</guid>
+      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
+      <description>• [calc] Convert defined classes to utility classes — https://github.com/john0ogletree/calc/commit/473e9197c1a5da829cea8e6098e9aeb34a7e9305</description>
+    </item>
+    <item>
+      <title>check: Convert defined classes to utility classes</title>
+      <link>https://updates.jao.life/#2026-12-29-1840-check-da8aabf</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-check-da8aabf</guid>
+      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
+      <description>• [check] Convert defined classes to utility classes — https://github.com/john0ogletree/check/commit/da8aabfb56ad845a5337f710c9a932df83b52f29</description>
+    </item>
+    <item>
+      <title>css: Convert defined classes to utility classes</title>
+      <link>https://updates.jao.life/#2026-12-29-1840-css-9819473</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-css-9819473</guid>
+      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
+      <description>• [css] Convert defined classes to utility classes — https://github.com/john0ogletree/css/commit/98194734141612ba4c6aeaca20ae988a8eee2d76</description>
+    </item>
+    <item>
+      <title>js: Convert defined classes to utility classes</title>
+      <link>https://updates.jao.life/#2026-12-29-1840-js-040bc88</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-js-040bc88</guid>
+      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
+      <description>• [js] Convert defined classes to utility classes — https://github.com/john0ogletree/js/commit/040bc88009e31aea8b130c640c0be58f9501c425</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Make kernel.css utility-only across the sites</title>
+      <link>https://updates.jao.life/#2026-12-29-1840-link-in-bio-9ae0f06</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-link-in-bio-9ae0f06</guid>
+      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
+      <description>• [Link-in-bio] Make kernel.css utility-only across the sites — https://github.com/john0ogletree/Link-in-bio/commit/9ae0f06765714db80c082907277cf73ecb09f261</description>
+    </item>
+    <item>
+      <title>media: Convert defined classes to utility classes</title>
+      <link>https://updates.jao.life/#2026-12-29-1840-media-faa0efe</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-media-faa0efe</guid>
+      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
+      <description>• [media] Convert defined classes to utility classes — https://github.com/john0ogletree/media/commit/faa0efebe6a9ef33912cb663039a9b1e0c209635</description>
+    </item>
+    <item>
+      <title>midnight: Convert defined classes to utility classes</title>
+      <link>https://updates.jao.life/#2026-12-29-1840-midnight-a32d9a0</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-midnight-a32d9a0</guid>
+      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
+      <description>• [midnight] Convert defined classes to utility classes — https://github.com/john0ogletree/midnight/commit/a32d9a0dd3ed0a9abd3611294eb94bdb8548a32b</description>
+    </item>
+    <item>
+      <title>privacy: Convert defined classes to utility classes</title>
+      <link>https://updates.jao.life/#2026-12-29-1840-privacy-7f5a9be</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-privacy-7f5a9be</guid>
+      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
+      <description>• [privacy] Convert defined classes to utility classes — https://github.com/john0ogletree/privacy/commit/7f5a9bee3392caa151004765a45258c6992be25c</description>
+    </item>
+    <item>
+      <title>resume: Convert defined classes to utility classes</title>
+      <link>https://updates.jao.life/#2026-12-29-1840-resume-248407b</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-resume-248407b</guid>
+      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
+      <description>• [resume] Convert defined classes to utility classes — https://github.com/john0ogletree/resume/commit/248407b077ec70f93c67de82d45d784ead55803e</description>
+    </item>
+    <item>
+      <title>review: Convert defined classes to utility classes</title>
+      <link>https://updates.jao.life/#2026-12-29-1840-review-a967300</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-review-a967300</guid>
+      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
+      <description>• [review] Convert defined classes to utility classes — https://github.com/john0ogletree/review/commit/a9673002de3803da3c47b88c3a60f100f6b40615</description>
+    </item>
+    <item>
+      <title>search: Convert defined classes to utility classes</title>
+      <link>https://updates.jao.life/#2026-12-29-1840-search-8ca1ec4</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-search-8ca1ec4</guid>
+      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
+      <description>• [search] Convert defined classes to utility classes — https://github.com/john0ogletree/search/commit/8ca1ec4d1f517baaff6c0ea84fd51c81c6ccfff1</description>
+    </item>
+    <item>
+      <title>storyline: Convert defined classes to utility classes</title>
+      <link>https://updates.jao.life/#2026-12-29-1840-storyline-e15de6a</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-storyline-e15de6a</guid>
+      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
+      <description>• [storyline] Convert defined classes to utility classes — https://github.com/john0ogletree/storyline/commit/e15de6a7ce0a3b5fcb301a5a2047bc6dc35501c4</description>
+    </item>
+    <item>
+      <title>Tip: Convert defined classes to utility classes</title>
+      <link>https://updates.jao.life/#2026-12-29-1840-tip-5b6bab0</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-tip-5b6bab0</guid>
+      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
+      <description>• [Tip] Convert defined classes to utility classes — https://github.com/john0ogletree/Tip/commit/5b6bab0db24605f05c942629c501b197ad4ba3d5</description>
+    </item>
+    <item>
+      <title>updates: Convert defined classes to utility classes</title>
+      <link>https://updates.jao.life/#2026-12-29-1840-updates-b3fe02c</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-updates-b3fe02c</guid>
+      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
+      <description>• [updates] Convert defined classes to utility classes — https://github.com/john0ogletree/updates/commit/b3fe02ce92aec308e9bf0741b6d28d811f2a3291</description>
+    </item>
+    <item>
+      <title>video: Convert defined classes to utility classes</title>
+      <link>https://updates.jao.life/#2026-12-29-1840-video-3d5f941</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-video-3d5f941</guid>
+      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
+      <description>• [video] Convert defined classes to utility classes — https://github.com/john0ogletree/video/commit/3d5f94121af6149d1812d5f11fbec601fcb8646c</description>
+    </item>
     <item>
       <title>storyline: Remove the rest of the character limits in Storyline</title>
       <link>https://updates.jao.life/#2026-12-29-0508-storyline-9a95c1c</link>
@@ -208,328 +530,6 @@
       <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1724-media-486ab07</guid>
       <pubDate>Mon, 28 Dec 2026 17:24:00 -0500</pubDate>
       <description>• [media] Refresh jao.life install screenshots — https://github.com/john0ogletree/media/commit/486ab0745a2a72efa22fb0735c76308df3b98e75</description>
-    </item>
-    <item>
-      <title>media: Bump media cache to v37 for the new phone pictures</title>
-      <link>https://updates.jao.life/#2026-12-28-1722-media-88bf3fa</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1722-media-88bf3fa</guid>
-      <pubDate>Mon, 28 Dec 2026 17:22:00 -0500</pubDate>
-      <description>• [media] Bump media cache to v37 for the new phone pictures — https://github.com/john0ogletree/media/commit/88bf3faf23c0f79f360cfd5a2f8f5d56d86c1866</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Update README for refreshed jao.life screenshots</title>
-      <link>https://updates.jao.life/#2026-12-28-1704-link-in-bio-3a99b58</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1704-link-in-bio-3a99b58</guid>
-      <pubDate>Mon, 28 Dec 2026 17:04:00 -0500</pubDate>
-      <description>• [Link-in-bio] Update README for refreshed jao.life screenshots — https://github.com/john0ogletree/Link-in-bio/commit/3a99b58a4146a25991407669d77fecee10fa1e86</description>
-    </item>
-    <item>
-      <title>media: Refresh jao.life phone screenshots</title>
-      <link>https://updates.jao.life/#2026-12-28-1704-media-ba3cea9</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1704-media-ba3cea9</guid>
-      <pubDate>Mon, 28 Dec 2026 17:04:00 -0500</pubDate>
-      <description>• [media] Refresh jao.life phone screenshots — https://github.com/john0ogletree/media/commit/ba3cea99c7211da4c4ce16fcff8bb454fafbb65a</description>
-    </item>
-    <item>
-      <title>midnight: Match READMEs to the current sites</title>
-      <link>https://updates.jao.life/#2026-12-28-1649-midnight-48b26b7</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1649-midnight-48b26b7</guid>
-      <pubDate>Mon, 28 Dec 2026 16:49:00 -0500</pubDate>
-      <description>• [midnight] Match READMEs to the current sites — https://github.com/john0ogletree/midnight/commit/48b26b76d106ba40b4c02944290c6bb1f4e8d766</description>
-    </item>
-    <item>
-      <title>check: Match READMEs to the current sites</title>
-      <link>https://updates.jao.life/#2026-12-28-1649-check-7ea2470</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1649-check-7ea2470</guid>
-      <pubDate>Mon, 28 Dec 2026 16:49:00 -0500</pubDate>
-      <description>• [check] Match READMEs to the current sites — https://github.com/john0ogletree/check/commit/7ea2470308fb270194df5034afb3ac527769725a</description>
-    </item>
-    <item>
-      <title>calc: Match READMEs to the current sites</title>
-      <link>https://updates.jao.life/#2026-12-28-1649-calc-5c9de02</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1649-calc-5c9de02</guid>
-      <pubDate>Mon, 28 Dec 2026 16:49:00 -0500</pubDate>
-      <description>• [calc] Match READMEs to the current sites — https://github.com/john0ogletree/calc/commit/5c9de02d2475ebb650a54124e25c7076082572f6</description>
-    </item>
-    <item>
-      <title>js: Match READMEs to the current sites</title>
-      <link>https://updates.jao.life/#2026-12-28-1649-js-dc8ca04</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1649-js-dc8ca04</guid>
-      <pubDate>Mon, 28 Dec 2026 16:49:00 -0500</pubDate>
-      <description>• [js] Match READMEs to the current sites — https://github.com/john0ogletree/js/commit/dc8ca049732f1a3101499ac432567e0e45ea6405</description>
-    </item>
-    <item>
-      <title>css: Match READMEs to the current sites</title>
-      <link>https://updates.jao.life/#2026-12-28-1649-css-01c40f8</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1649-css-01c40f8</guid>
-      <pubDate>Mon, 28 Dec 2026 16:49:00 -0500</pubDate>
-      <description>• [css] Match READMEs to the current sites — https://github.com/john0ogletree/css/commit/01c40f8b167a009bdebbbc36960d7a85e8cd7727</description>
-    </item>
-    <item>
-      <title>privacy: Match READMEs to the current sites</title>
-      <link>https://updates.jao.life/#2026-12-28-1649-privacy-fb8498a</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1649-privacy-fb8498a</guid>
-      <pubDate>Mon, 28 Dec 2026 16:49:00 -0500</pubDate>
-      <description>• [privacy] Match READMEs to the current sites — https://github.com/john0ogletree/privacy/commit/fb8498ab53a7a71da796a35a2331182f490753d7</description>
-    </item>
-    <item>
-      <title>resume: Match READMEs to the current sites</title>
-      <link>https://updates.jao.life/#2026-12-28-1649-resume-1777671</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1649-resume-1777671</guid>
-      <pubDate>Mon, 28 Dec 2026 16:49:00 -0500</pubDate>
-      <description>• [resume] Match READMEs to the current sites — https://github.com/john0ogletree/resume/commit/1777671dcf161d238e2a0aa2b28e9644f4dfc71b</description>
-    </item>
-    <item>
-      <title>search: Match READMEs to the current sites</title>
-      <link>https://updates.jao.life/#2026-12-28-1649-search-51dea8b</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1649-search-51dea8b</guid>
-      <pubDate>Mon, 28 Dec 2026 16:49:00 -0500</pubDate>
-      <description>• [search] Match READMEs to the current sites — https://github.com/john0ogletree/search/commit/51dea8b732c6f7d1ac217f287da75da3349f52fd</description>
-    </item>
-    <item>
-      <title>media: Match READMEs to the current sites</title>
-      <link>https://updates.jao.life/#2026-12-28-1649-media-3850d14</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1649-media-3850d14</guid>
-      <pubDate>Mon, 28 Dec 2026 16:49:00 -0500</pubDate>
-      <description>• [media] Match READMEs to the current sites — https://github.com/john0ogletree/media/commit/3850d14c82d0f15c15adf3df85bee6a0361c1cb6</description>
-    </item>
-    <item>
-      <title>storyline: Match READMEs to the current sites</title>
-      <link>https://updates.jao.life/#2026-12-28-1649-storyline-a315d6c</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1649-storyline-a315d6c</guid>
-      <pubDate>Mon, 28 Dec 2026 16:49:00 -0500</pubDate>
-      <description>• [storyline] Match READMEs to the current sites — https://github.com/john0ogletree/storyline/commit/a315d6c1ed70681c6cca35ef158018a695ef0fc4</description>
-    </item>
-    <item>
-      <title>updates: Match READMEs to the current sites</title>
-      <link>https://updates.jao.life/#2026-12-28-1649-updates-a6ec8de</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1649-updates-a6ec8de</guid>
-      <pubDate>Mon, 28 Dec 2026 16:49:00 -0500</pubDate>
-      <description>• [updates] Match READMEs to the current sites — https://github.com/john0ogletree/updates/commit/a6ec8dee893fc67841bd1d1668542ddb6eee515a</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Match READMEs to the current sites</title>
-      <link>https://updates.jao.life/#2026-12-28-1648-link-in-bio-6b9ffda</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1648-link-in-bio-6b9ffda</guid>
-      <pubDate>Mon, 28 Dec 2026 16:48:00 -0500</pubDate>
-      <description>• [Link-in-bio] Match READMEs to the current sites — https://github.com/john0ogletree/Link-in-bio/commit/6b9ffda9ddfea2e0c81496184e9ba80082e8465b</description>
-    </item>
-    <item>
-      <title>banner: Rewrite READMEs in plain language</title>
-      <link>https://updates.jao.life/#2026-12-28-1326-banner-dfe6bc2</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1326-banner-dfe6bc2</guid>
-      <pubDate>Mon, 28 Dec 2026 13:26:00 -0500</pubDate>
-      <description>• [banner] Rewrite READMEs in plain language — https://github.com/john0ogletree/banner/commit/dfe6bc28b6731d21752b1e8ca5aa958049c6737d</description>
-    </item>
-    <item>
-      <title>calc: Rewrite READMEs in plain language</title>
-      <link>https://updates.jao.life/#2026-12-28-1326-calc-2cab6da</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1326-calc-2cab6da</guid>
-      <pubDate>Mon, 28 Dec 2026 13:26:00 -0500</pubDate>
-      <description>• [calc] Rewrite READMEs in plain language — https://github.com/john0ogletree/calc/commit/2cab6dab9bbecf850f3eeacd3a9ced48a305ba30</description>
-    </item>
-    <item>
-      <title>check: Rewrite READMEs in plain language</title>
-      <link>https://updates.jao.life/#2026-12-28-1326-check-c230b4e</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1326-check-c230b4e</guid>
-      <pubDate>Mon, 28 Dec 2026 13:26:00 -0500</pubDate>
-      <description>• [check] Rewrite READMEs in plain language — https://github.com/john0ogletree/check/commit/c230b4e2ee1ede5e40db42e8b18649d572747bbc</description>
-    </item>
-    <item>
-      <title>css: Rewrite READMEs in plain language</title>
-      <link>https://updates.jao.life/#2026-12-28-1326-css-7138183</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1326-css-7138183</guid>
-      <pubDate>Mon, 28 Dec 2026 13:26:00 -0500</pubDate>
-      <description>• [css] Rewrite READMEs in plain language — https://github.com/john0ogletree/css/commit/7138183d0151bb0d161d3e489807fff643f0a63d</description>
-    </item>
-    <item>
-      <title>js: Rewrite READMEs in plain language</title>
-      <link>https://updates.jao.life/#2026-12-28-1326-js-925c6ad</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1326-js-925c6ad</guid>
-      <pubDate>Mon, 28 Dec 2026 13:26:00 -0500</pubDate>
-      <description>• [js] Rewrite READMEs in plain language — https://github.com/john0ogletree/js/commit/925c6ad54b9ce8cf8aa3fe2032b48d8ba1ea4e2e</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Rewrite READMEs in plain language</title>
-      <link>https://updates.jao.life/#2026-12-28-1326-link-in-bio-a99fafa</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1326-link-in-bio-a99fafa</guid>
-      <pubDate>Mon, 28 Dec 2026 13:26:00 -0500</pubDate>
-      <description>• [Link-in-bio] Rewrite READMEs in plain language — https://github.com/john0ogletree/Link-in-bio/commit/a99fafadfb2a861107fc9bf4a91d4b32e3b3ba45</description>
-    </item>
-    <item>
-      <title>map: Rewrite READMEs in plain language</title>
-      <link>https://updates.jao.life/#2026-12-28-1326-map-82f329a</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1326-map-82f329a</guid>
-      <pubDate>Mon, 28 Dec 2026 13:26:00 -0500</pubDate>
-      <description>• [map] Rewrite READMEs in plain language — https://github.com/john0ogletree/map/commit/82f329a797198cfb4dd6bb50847791f083663a65</description>
-    </item>
-    <item>
-      <title>media: Rewrite READMEs in plain language</title>
-      <link>https://updates.jao.life/#2026-12-28-1326-media-50ea076</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1326-media-50ea076</guid>
-      <pubDate>Mon, 28 Dec 2026 13:26:00 -0500</pubDate>
-      <description>• [media] Rewrite READMEs in plain language — https://github.com/john0ogletree/media/commit/50ea076dce42b89b3fabb708d07811a983f968b4</description>
-    </item>
-    <item>
-      <title>midnight: Rewrite READMEs in plain language</title>
-      <link>https://updates.jao.life/#2026-12-28-1326-midnight-08a49ed</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1326-midnight-08a49ed</guid>
-      <pubDate>Mon, 28 Dec 2026 13:26:00 -0500</pubDate>
-      <description>• [midnight] Rewrite READMEs in plain language — https://github.com/john0ogletree/midnight/commit/08a49ed0fc41b9a079bca6d9561be1955196306b</description>
-    </item>
-    <item>
-      <title>privacy: Rewrite READMEs in plain language</title>
-      <link>https://updates.jao.life/#2026-12-28-1326-privacy-6af42b4</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1326-privacy-6af42b4</guid>
-      <pubDate>Mon, 28 Dec 2026 13:26:00 -0500</pubDate>
-      <description>• [privacy] Rewrite READMEs in plain language — https://github.com/john0ogletree/privacy/commit/6af42b483d62bc4da28c56bf941567afbddad7e0</description>
-    </item>
-    <item>
-      <title>resume: Rewrite READMEs in plain language</title>
-      <link>https://updates.jao.life/#2026-12-28-1326-resume-8667cec</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1326-resume-8667cec</guid>
-      <pubDate>Mon, 28 Dec 2026 13:26:00 -0500</pubDate>
-      <description>• [resume] Rewrite READMEs in plain language — https://github.com/john0ogletree/resume/commit/8667cecc5f11a20ac53942a73ed194e9b0408c57</description>
-    </item>
-    <item>
-      <title>review: Rewrite READMEs in plain language</title>
-      <link>https://updates.jao.life/#2026-12-28-1326-review-141750e</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1326-review-141750e</guid>
-      <pubDate>Mon, 28 Dec 2026 13:26:00 -0500</pubDate>
-      <description>• [review] Rewrite READMEs in plain language — https://github.com/john0ogletree/review/commit/141750ebd5fc4d18e0b5c4ee3fd233aa97be6db4</description>
-    </item>
-    <item>
-      <title>search: Rewrite READMEs in plain language</title>
-      <link>https://updates.jao.life/#2026-12-28-1326-search-37a0d79</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1326-search-37a0d79</guid>
-      <pubDate>Mon, 28 Dec 2026 13:26:00 -0500</pubDate>
-      <description>• [search] Rewrite READMEs in plain language — https://github.com/john0ogletree/search/commit/37a0d794c6f731a551020ea4d9eda7728928e244</description>
-    </item>
-    <item>
-      <title>storyline: Rewrite READMEs in plain language</title>
-      <link>https://updates.jao.life/#2026-12-28-1326-storyline-275df30</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1326-storyline-275df30</guid>
-      <pubDate>Mon, 28 Dec 2026 13:26:00 -0500</pubDate>
-      <description>• [storyline] Rewrite READMEs in plain language — https://github.com/john0ogletree/storyline/commit/275df30cb256c57c23bf868d8e44dd6e3e32f396</description>
-    </item>
-    <item>
-      <title>Tip: Rewrite READMEs in plain language</title>
-      <link>https://updates.jao.life/#2026-12-28-1326-tip-54a884e</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1326-tip-54a884e</guid>
-      <pubDate>Mon, 28 Dec 2026 13:26:00 -0500</pubDate>
-      <description>• [Tip] Rewrite READMEs in plain language — https://github.com/john0ogletree/Tip/commit/54a884e4e3a9d3f428c459995e0fce373e0f7fd3</description>
-    </item>
-    <item>
-      <title>updates: Rewrite READMEs in plain language</title>
-      <link>https://updates.jao.life/#2026-12-28-1326-updates-c348345</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1326-updates-c348345</guid>
-      <pubDate>Mon, 28 Dec 2026 13:26:00 -0500</pubDate>
-      <description>• [updates] Rewrite READMEs in plain language — https://github.com/john0ogletree/updates/commit/c348345cf4d5581b1edc52413fb0a5208070989c</description>
-    </item>
-    <item>
-      <title>video: Rewrite READMEs in plain language</title>
-      <link>https://updates.jao.life/#2026-12-28-1326-video-b3761bc</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1326-video-b3761bc</guid>
-      <pubDate>Mon, 28 Dec 2026 13:26:00 -0500</pubDate>
-      <description>• [video] Rewrite READMEs in plain language — https://github.com/john0ogletree/video/commit/b3761bc3fe8e8ee585feebb81b21000ee6882fd0</description>
-    </item>
-    <item>
-      <title>search: Cache all posters during the first service worker install</title>
-      <link>https://updates.jao.life/#2026-12-27-1743-search-ad8c9d6</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1743-search-ad8c9d6</guid>
-      <pubDate>Sun, 27 Dec 2026 17:43:00 -0500</pubDate>
-      <description>• [search] Cache all posters during the first service worker install — https://github.com/john0ogletree/search/commit/ad8c9d6adff9098fa6fe8565ee888ed032a652a2</description>
-    </item>
-    <item>
-      <title>search: Convert catalog posters to WebP to reduce size by 71 percent</title>
-      <link>https://updates.jao.life/#2026-12-27-1735-search-6502991</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1735-search-6502991</guid>
-      <pubDate>Sun, 27 Dec 2026 17:35:00 -0500</pubDate>
-      <description>• [search] Convert catalog posters to WebP to reduce size by 71 percent — https://github.com/john0ogletree/search/commit/6502991ece6dce57edf85a332963122831ff0d9f</description>
-    </item>
-    <item>
-      <title>search: Add poster images to catalog cards and fix phone link wrapping</title>
-      <link>https://updates.jao.life/#2026-12-27-1730-search-be2c8b8</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1730-search-be2c8b8</guid>
-      <pubDate>Sun, 27 Dec 2026 17:30:00 -0500</pubDate>
-      <description>• [search] Add poster images to catalog cards and fix phone link wrapping — https://github.com/john0ogletree/search/commit/be2c8b8ee5482f46fdf1bff8c1304348ea5c3aa5</description>
-    </item>
-    <item>
-      <title>css: Add poster styles and improve small-screen card readability</title>
-      <link>https://updates.jao.life/#2026-12-27-1730-css-ff1a6ba</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1730-css-ff1a6ba</guid>
-      <pubDate>Sun, 27 Dec 2026 17:30:00 -0500</pubDate>
-      <description>• [css] Add poster styles and improve small-screen card readability — https://github.com/john0ogletree/css/commit/ff1a6ba2f6cf32d56e3cf4fc789e00f1c45c0a81</description>
-    </item>
-    <item>
-      <title>search: Remove the compact tip badge from the catalog page</title>
-      <link>https://updates.jao.life/#2026-12-27-1708-search-af4394b</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1708-search-af4394b</guid>
-      <pubDate>Sun, 27 Dec 2026 17:08:00 -0500</pubDate>
-      <description>• [search] Remove the compact tip badge from the catalog page — https://github.com/john0ogletree/search/commit/af4394bc7d53d995f4fd74856684639986efd216</description>
-    </item>
-    <item>
-      <title>css: Style the catalog pager controls</title>
-      <link>https://updates.jao.life/#2026-12-27-1703-css-659891f</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1703-css-659891f</guid>
-      <pubDate>Sun, 27 Dec 2026 17:03:00 -0500</pubDate>
-      <description>• [css] Style the catalog pager controls — https://github.com/john0ogletree/css/commit/659891f2eba825cf5521290fed75d459258adfaf</description>
-    </item>
-    <item>
-      <title>search: Add paging to the catalog with 16 cards per page</title>
-      <link>https://updates.jao.life/#2026-12-27-1703-search-340edc5</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1703-search-340edc5</guid>
-      <pubDate>Sun, 27 Dec 2026 17:03:00 -0500</pubDate>
-      <description>• [search] Add paging to the catalog with 16 cards per page — https://github.com/john0ogletree/search/commit/340edc597bb864d11b3561218c424de798edb15f</description>
-    </item>
-    <item>
-      <title>search: Note the four-column catalog card grid in the README and changelog</title>
-      <link>https://updates.jao.life/#2026-12-27-1655-search-f637843</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1655-search-f637843</guid>
-      <pubDate>Sun, 27 Dec 2026 16:55:00 -0500</pubDate>
-      <description>• [search] Note the four-column catalog card grid in the README and changelog — https://github.com/john0ogletree/search/commit/f637843d3a3964e954597d7cebf0fd8045c05238</description>
-    </item>
-    <item>
-      <title>css: Put the catalog result cards in a four-column grid on all screen widths</title>
-      <link>https://updates.jao.life/#2026-12-27-1655-css-576e82e</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1655-css-576e82e</guid>
-      <pubDate>Sun, 27 Dec 2026 16:55:00 -0500</pubDate>
-      <description>• [css] Put the catalog result cards in a four-column grid on all screen widths — https://github.com/john0ogletree/css/commit/576e82ee88fb61feabb4d2f301955d1df039df61</description>
-    </item>
-    <item>
-      <title>search: Add the compact tip badge to the catalog page</title>
-      <link>https://updates.jao.life/#2026-12-27-1644-search-8d7a710</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1644-search-8d7a710</guid>
-      <pubDate>Sun, 27 Dec 2026 16:44:00 -0500</pubDate>
-      <description>• [search] Add the compact tip badge to the catalog page — https://github.com/john0ogletree/search/commit/8d7a710539aeeea365068b9d9fda726da3f00f12</description>
-    </item>
-    <item>
-      <title>search: Add 32 more 1980s, 1990s and 2000s TV shows to the catalog</title>
-      <link>https://updates.jao.life/#2026-12-27-1626-search-21a7000</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1626-search-21a7000</guid>
-      <pubDate>Sun, 27 Dec 2026 16:26:00 -0500</pubDate>
-      <description>• [search] Add 32 more 1980s, 1990s and 2000s TV shows to the catalog — https://github.com/john0ogletree/search/commit/21a700044ecf324b10f4ac6e1a2d346e3536caa3</description>
-    </item>
-    <item>
-      <title>search: Add 26 more 1980s and 1990s films and 30 more 1980s and 1990s songs to the catalog</title>
-      <link>https://updates.jao.life/#2026-12-27-1620-search-3b0497e</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1620-search-3b0497e</guid>
-      <pubDate>Sun, 27 Dec 2026 16:20:00 -0500</pubDate>
-      <description>• [search] Add 26 more 1980s and 1990s films and 30 more 1980s and 1990s songs to the catalog — https://github.com/john0ogletree/search/commit/3b0497ed44edb6af34a7061126978fdbef5b3ea4</description>
-    </item>
-    <item>
-      <title>search: Show the full catalog when the search box is empty</title>
-      <link>https://updates.jao.life/#2026-12-27-1613-search-bc705bd</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1613-search-bc705bd</guid>
-      <pubDate>Sun, 27 Dec 2026 16:13:00 -0500</pubDate>
-      <description>• [search] Show the full catalog when the search box is empty — https://github.com/john0ogletree/search/commit/bc705bd185d57904e5033d2e6dfd65eb823c0982</description>
-    </item>
-    <item>
-      <title>search: Rework the site into a catalog of links to IMDb, streaming, Wikipedia and trailers</title>
-      <link>https://updates.jao.life/#2026-12-27-1612-search-237cda5</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1612-search-237cda5</guid>
-      <pubDate>Sun, 27 Dec 2026 16:12:00 -0500</pubDate>
-      <description>• [search] Rework the site into a catalog of links to IMDb, streaming, Wikipedia and trailers — https://github.com/john0ogletree/search/commit/237cda5931498d6d854a3af90e80965b41ea594a</description>
     </item>
   </channel>
 </rss>
