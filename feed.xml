@@ -5,7 +5,126 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 10:03:00 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:20:00 -0500</lastBuildDate>
+    <item>
+      <title>media: Bump cache for semantic style sheets</title>
+      <link>https://updates.jao.life/#2026-12-30-1220-media-6622eba</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1220-media-6622eba</guid>
+      <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
+      <description>• [media] Bump cache for semantic style sheets — https://github.com/john0ogletree/media/commit/6622ebaebf8773f43c563b5e27e07803fe48916f</description>
+    </item>
+    <item>
+      <title>updates: Bump cache for semantic style sheets</title>
+      <link>https://updates.jao.life/#2026-12-30-1220-updates-6323bab</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1220-updates-6323bab</guid>
+      <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
+      <description>• [updates] Bump cache for semantic style sheets — https://github.com/john0ogletree/updates/commit/6323babcef9abf3384ee9f80a109e676ba28e227</description>
+    </item>
+    <item>
+      <title>search: Bump cache for semantic style sheets</title>
+      <link>https://updates.jao.life/#2026-12-30-1220-search-fcc4857</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1220-search-fcc4857</guid>
+      <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
+      <description>• [search] Bump cache for semantic style sheets — https://github.com/john0ogletree/search/commit/fcc4857451387c4a898139e55f3bd0d9f26dc511</description>
+    </item>
+    <item>
+      <title>banner: Replace utility classes with semantic component classes</title>
+      <link>https://updates.jao.life/#2026-12-30-1220-banner-e8ff92a</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1220-banner-e8ff92a</guid>
+      <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
+      <description>• [banner] Replace utility classes with semantic component classes — https://github.com/john0ogletree/banner/commit/e8ff92ae121d368397f481bfeafcc9534ff34625</description>
+    </item>
+    <item>
+      <title>review: Replace utility classes with semantic names and bump cache</title>
+      <link>https://updates.jao.life/#2026-12-30-1220-review-3338eee</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1220-review-3338eee</guid>
+      <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
+      <description>• [review] Replace utility classes with semantic names and bump cache — https://github.com/john0ogletree/review/commit/3338eee14d5387bc26ad7fae76ca2a610a8e665b</description>
+    </item>
+    <item>
+      <title>midnight: Replace utility classes with semantic names and bump cache</title>
+      <link>https://updates.jao.life/#2026-12-30-1220-midnight-e1fe135</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1220-midnight-e1fe135</guid>
+      <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
+      <description>• [midnight] Replace utility classes with semantic names and bump cache — https://github.com/john0ogletree/midnight/commit/e1fe1350407bbdb09f67b8be202d83c01326df51</description>
+    </item>
+    <item>
+      <title>video: Replace utility classes with semantic names and bump cache</title>
+      <link>https://updates.jao.life/#2026-12-30-1220-video-7e1a673</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1220-video-7e1a673</guid>
+      <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
+      <description>• [video] Replace utility classes with semantic names and bump cache — https://github.com/john0ogletree/video/commit/7e1a6731f951513d98dbcb309eb5aa0ef33db2e1</description>
+    </item>
+    <item>
+      <title>storyline: Replace utility classes with semantic names, load kernel v14, bump cache</title>
+      <link>https://updates.jao.life/#2026-12-30-1220-storyline-057cf9d</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1220-storyline-057cf9d</guid>
+      <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
+      <description>• [storyline] Replace utility classes with semantic names, load kernel v14, bump cache — https://github.com/john0ogletree/storyline/commit/057cf9da289587f1cc52df0a2afa33199ed419b9</description>
+    </item>
+    <item>
+      <title>resume: Replace utility classes with semantic names and bump cache</title>
+      <link>https://updates.jao.life/#2026-12-30-1220-resume-a9f5ee0</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1220-resume-a9f5ee0</guid>
+      <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
+      <description>• [resume] Replace utility classes with semantic names and bump cache — https://github.com/john0ogletree/resume/commit/a9f5ee0624eb8b06606e33e56cb7f5f3cb10fba7</description>
+    </item>
+    <item>
+      <title>privacy: Replace utility classes with semantic names and bump cache</title>
+      <link>https://updates.jao.life/#2026-12-30-1220-privacy-28a04dd</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1220-privacy-28a04dd</guid>
+      <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
+      <description>• [privacy] Replace utility classes with semantic names and bump cache — https://github.com/john0ogletree/privacy/commit/28a04ddacfe64aba2d6614cc6329b3f70011cb92</description>
+    </item>
+    <item>
+      <title>check: Replace utility classes with semantic names and bump cache</title>
+      <link>https://updates.jao.life/#2026-12-30-1220-check-7105c30</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1220-check-7105c30</guid>
+      <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
+      <description>• [check] Replace utility classes with semantic names and bump cache — https://github.com/john0ogletree/check/commit/7105c303c9bffa5047fa98f663815c3bd1f7c35a</description>
+    </item>
+    <item>
+      <title>calc: Replace utility classes with semantic names and bump cache</title>
+      <link>https://updates.jao.life/#2026-12-30-1220-calc-9a48ae5</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1220-calc-9a48ae5</guid>
+      <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
+      <description>• [calc] Replace utility classes with semantic names and bump cache — https://github.com/john0ogletree/calc/commit/9a48ae5e89f416db753c622a6aaf1186c9c3158f</description>
+    </item>
+    <item>
+      <title>css: Remove utility classes and rules; use semantic component styles</title>
+      <link>https://updates.jao.life/#2026-12-30-1219-css-238530a</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1219-css-238530a</guid>
+      <pubDate>Wed, 30 Dec 2026 12:19:00 -0500</pubDate>
+      <description>• [css] Remove utility classes and rules; use semantic component styles — https://github.com/john0ogletree/css/commit/238530af8b9d1f5c74af793f471ac4d327c7c79b</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Replace utility classes with semantic names across the site and style sheets</title>
+      <link>https://updates.jao.life/#2026-12-30-1219-link-in-bio-ad8ae95</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1219-link-in-bio-ad8ae95</guid>
+      <pubDate>Wed, 30 Dec 2026 12:19:00 -0500</pubDate>
+      <description>• [Link-in-bio] Replace utility classes with semantic names across the site and style sheets — https://github.com/john0ogletree/Link-in-bio/commit/ad8ae9593c36cfb753d2bffccef3f1d6ea4731cf</description>
+    </item>
+    <item>
+      <title>video: Drop unsafe-inline and css.jao.life connect from CSP; move inline styles to video.css</title>
+      <link>https://updates.jao.life/#2026-12-30-1119-video-b18b287</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1119-video-b18b287</guid>
+      <pubDate>Wed, 30 Dec 2026 11:19:00 -0500</pubDate>
+      <description>• [video] Drop unsafe-inline and css.jao.life connect from CSP; move inline styles to video.css — https://github.com/john0ogletree/video/commit/b18b2874c8363bec246d61004fb7070e820371a7</description>
+    </item>
+    <item>
+      <title>css: Add use-pre and copy-status classes to video.css</title>
+      <link>https://updates.jao.life/#2026-12-30-1119-css-762fa1c</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1119-css-762fa1c</guid>
+      <pubDate>Wed, 30 Dec 2026 11:19:00 -0500</pubDate>
+      <description>• [css] Add use-pre and copy-status classes to video.css — https://github.com/john0ogletree/css/commit/762fa1c9c1dbcd060ab8154086df8f4b3394fe0e</description>
+    </item>
+    <item>
+      <title>video: Link player.css in the Use it snippet instead of embedding styles</title>
+      <link>https://updates.jao.life/#2026-12-30-1054-video-a018dec</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1054-video-a018dec</guid>
+      <pubDate>Wed, 30 Dec 2026 10:54:00 -0500</pubDate>
+      <description>• [video] Link player.css in the Use it snippet instead of embedding styles — https://github.com/john0ogletree/video/commit/a018dec834a72108aa4e3fe59a691ff16e4e3929</description>
+    </item>
     <item>
       <title>calc: Load calc page CSS separately</title>
       <link>https://updates.jao.life/#2026-12-30-1003-calc-cdadbc7</link>
@@ -411,125 +530,6 @@
       <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-privacy-7f5a9be</guid>
       <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
       <description>• [privacy] Convert defined classes to utility classes — https://github.com/john0ogletree/privacy/commit/7f5a9bee3392caa151004765a45258c6992be25c</description>
-    </item>
-    <item>
-      <title>resume: Convert defined classes to utility classes</title>
-      <link>https://updates.jao.life/#2026-12-29-1840-resume-248407b</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-resume-248407b</guid>
-      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
-      <description>• [resume] Convert defined classes to utility classes — https://github.com/john0ogletree/resume/commit/248407b077ec70f93c67de82d45d784ead55803e</description>
-    </item>
-    <item>
-      <title>review: Convert defined classes to utility classes</title>
-      <link>https://updates.jao.life/#2026-12-29-1840-review-a967300</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-review-a967300</guid>
-      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
-      <description>• [review] Convert defined classes to utility classes — https://github.com/john0ogletree/review/commit/a9673002de3803da3c47b88c3a60f100f6b40615</description>
-    </item>
-    <item>
-      <title>search: Convert defined classes to utility classes</title>
-      <link>https://updates.jao.life/#2026-12-29-1840-search-8ca1ec4</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-search-8ca1ec4</guid>
-      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
-      <description>• [search] Convert defined classes to utility classes — https://github.com/john0ogletree/search/commit/8ca1ec4d1f517baaff6c0ea84fd51c81c6ccfff1</description>
-    </item>
-    <item>
-      <title>storyline: Convert defined classes to utility classes</title>
-      <link>https://updates.jao.life/#2026-12-29-1840-storyline-e15de6a</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-storyline-e15de6a</guid>
-      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
-      <description>• [storyline] Convert defined classes to utility classes — https://github.com/john0ogletree/storyline/commit/e15de6a7ce0a3b5fcb301a5a2047bc6dc35501c4</description>
-    </item>
-    <item>
-      <title>Tip: Convert defined classes to utility classes</title>
-      <link>https://updates.jao.life/#2026-12-29-1840-tip-5b6bab0</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-tip-5b6bab0</guid>
-      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
-      <description>• [Tip] Convert defined classes to utility classes — https://github.com/john0ogletree/Tip/commit/5b6bab0db24605f05c942629c501b197ad4ba3d5</description>
-    </item>
-    <item>
-      <title>updates: Convert defined classes to utility classes</title>
-      <link>https://updates.jao.life/#2026-12-29-1840-updates-b3fe02c</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-updates-b3fe02c</guid>
-      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
-      <description>• [updates] Convert defined classes to utility classes — https://github.com/john0ogletree/updates/commit/b3fe02ce92aec308e9bf0741b6d28d811f2a3291</description>
-    </item>
-    <item>
-      <title>video: Convert defined classes to utility classes</title>
-      <link>https://updates.jao.life/#2026-12-29-1840-video-3d5f941</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-video-3d5f941</guid>
-      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
-      <description>• [video] Convert defined classes to utility classes — https://github.com/john0ogletree/video/commit/3d5f94121af6149d1812d5f11fbec601fcb8646c</description>
-    </item>
-    <item>
-      <title>storyline: Remove the rest of the character limits in Storyline</title>
-      <link>https://updates.jao.life/#2026-12-29-0508-storyline-9a95c1c</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-0508-storyline-9a95c1c</guid>
-      <pubDate>Tue, 29 Dec 2026 05:08:00 -0500</pubDate>
-      <description>• [storyline] Remove the rest of the character limits in Storyline — https://github.com/john0ogletree/storyline/commit/9a95c1cbdafb4676a3a1d5987c6796c38aa7d713</description>
-    </item>
-    <item>
-      <title>storyline: Remove the 500-character limit on the update text</title>
-      <link>https://updates.jao.life/#2026-12-29-0502-storyline-b5c9949</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-0502-storyline-b5c9949</guid>
-      <pubDate>Tue, 29 Dec 2026 05:02:00 -0500</pubDate>
-      <description>• [storyline] Remove the 500-character limit on the update text — https://github.com/john0ogletree/storyline/commit/b5c9949f49d9212b73fcf186f36e723d4b948762</description>
-    </item>
-    <item>
-      <title>banner: Name both holidays when two share a day</title>
-      <link>https://updates.jao.life/#2026-12-29-0108-banner-31328e4</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-0108-banner-31328e4</guid>
-      <pubDate>Tue, 29 Dec 2026 01:08:00 -0500</pubDate>
-      <description>• [banner] Name both holidays when two share a day — https://github.com/john0ogletree/banner/commit/31328e4ef0d3384278ac0ab8a57ee38f23dedb09</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Show the next-holiday countdown in the bottom strip all year</title>
-      <link>https://updates.jao.life/#2026-12-29-0105-link-in-bio-339b750</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-0105-link-in-bio-339b750</guid>
-      <pubDate>Tue, 29 Dec 2026 01:05:00 -0500</pubDate>
-      <description>• [Link-in-bio] Show the next-holiday countdown in the bottom strip all year — https://github.com/john0ogletree/Link-in-bio/commit/339b7505f46db044401638627584b2ac29bd815a</description>
-    </item>
-    <item>
-      <title>banner: Count down to every US holiday and common day all year</title>
-      <link>https://updates.jao.life/#2026-12-29-0105-banner-6f8581d</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-0105-banner-6f8581d</guid>
-      <pubDate>Tue, 29 Dec 2026 01:05:00 -0500</pubDate>
-      <description>• [banner] Count down to every US holiday and common day all year — https://github.com/john0ogletree/banner/commit/6f8581d61f9f7a22db41a29bf4841e0a67bf0f78</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Color the banner text instead of the strip background</title>
-      <link>https://updates.jao.life/#2026-12-29-0057-link-in-bio-5b76835</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-0057-link-in-bio-5b76835</guid>
-      <pubDate>Tue, 29 Dec 2026 00:57:00 -0500</pubDate>
-      <description>• [Link-in-bio] Color the banner text instead of the strip background — https://github.com/john0ogletree/Link-in-bio/commit/5b7683572b98b45afe1f9ff048467afdaaf81806</description>
-    </item>
-    <item>
-      <title>storyline: Load kernel.css?v=13 for the banner text colors</title>
-      <link>https://updates.jao.life/#2026-12-29-0057-storyline-18c88f1</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-0057-storyline-18c88f1</guid>
-      <pubDate>Tue, 29 Dec 2026 00:57:00 -0500</pubDate>
-      <description>• [storyline] Load kernel.css?v=13 for the banner text colors — https://github.com/john0ogletree/storyline/commit/18c88f1c1e97abf4ae0fef4b483de72983c4cde2</description>
-    </item>
-    <item>
-      <title>css: Move the banner urgency color to the text, not the strip background</title>
-      <link>https://updates.jao.life/#2026-12-29-0057-css-7522dcd</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-0057-css-7522dcd</guid>
-      <pubDate>Tue, 29 Dec 2026 00:57:00 -0500</pubDate>
-      <description>• [css] Move the banner urgency color to the text, not the strip background — https://github.com/john0ogletree/css/commit/7522dcd370cb0b78eb8cd5fd8683202175a312e9</description>
-    </item>
-    <item>
-      <title>banner: Color the banner text instead of the strip background</title>
-      <link>https://updates.jao.life/#2026-12-29-0057-banner-9396e2d</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-0057-banner-9396e2d</guid>
-      <pubDate>Tue, 29 Dec 2026 00:57:00 -0500</pubDate>
-      <description>• [banner] Color the banner text instead of the strip background — https://github.com/john0ogletree/banner/commit/9396e2d664a43d5df1cf3931d86a2baea9af5b98</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Add a New Year countdown to the banner line</title>
-      <link>https://updates.jao.life/#2026-12-29-0049-link-in-bio-6226369</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-0049-link-in-bio-6226369</guid>
-      <pubDate>Tue, 29 Dec 2026 00:49:00 -0500</pubDate>
-      <description>• [Link-in-bio] Add a New Year countdown to the banner line — https://github.com/john0ogletree/Link-in-bio/commit/6226369b15833b79ef66eee2a7ed3c9b19097ffe</description>
     </item>
   </channel>
 </rss>
