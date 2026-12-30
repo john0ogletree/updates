@@ -2,532 +2,532 @@
 <rss version="2.0">
   <channel>
     <title>jao.life updates</title>
-    <link>https://updates.jao.life/</link>
+    <link>https://john0ogletree.github.io/updates/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
     <lastBuildDate>Wed, 30 Dec 2026 13:08:00 -0500</lastBuildDate>
     <item>
       <title>Link-in-bio: Add Icons link card to the links page and bump cache</title>
-      <link>https://updates.jao.life/#2026-12-30-1308-link-in-bio-5f9f9ba</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1308-link-in-bio-5f9f9ba</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1308-link-in-bio-5f9f9ba</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1308-link-in-bio-5f9f9ba</guid>
       <pubDate>Wed, 30 Dec 2026 13:08:00 -0500</pubDate>
       <description>• [Link-in-bio] Add Icons link card to the links page and bump cache — https://github.com/john0ogletree/Link-in-bio/commit/5f9f9ba28ae488f257d12482e411963dd851de23</description>
     </item>
     <item>
       <title>search: Load icons from icon.jao.life, allow it in img-src, bump cache</title>
-      <link>https://updates.jao.life/#2026-12-30-1250-search-0374428</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1250-search-0374428</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1250-search-0374428</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1250-search-0374428</guid>
       <pubDate>Wed, 30 Dec 2026 12:50:00 -0500</pubDate>
       <description>• [search] Load icons from icon.jao.life, allow it in img-src, bump cache — https://github.com/john0ogletree/search/commit/0374428e0617fb2584acb70671c0a78f5a102e59</description>
     </item>
     <item>
       <title>review: Load icons from icon.jao.life, allow it in img-src, bump cache</title>
-      <link>https://updates.jao.life/#2026-12-30-1250-review-981229e</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1250-review-981229e</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1250-review-981229e</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1250-review-981229e</guid>
       <pubDate>Wed, 30 Dec 2026 12:50:00 -0500</pubDate>
       <description>• [review] Load icons from icon.jao.life, allow it in img-src, bump cache — https://github.com/john0ogletree/review/commit/981229eeaf59254c20f448da8d2f2135e60897d6</description>
     </item>
     <item>
       <title>midnight: Load icons from icon.jao.life, allow it in img-src, bump cache</title>
-      <link>https://updates.jao.life/#2026-12-30-1250-midnight-ed92fc8</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1250-midnight-ed92fc8</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1250-midnight-ed92fc8</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1250-midnight-ed92fc8</guid>
       <pubDate>Wed, 30 Dec 2026 12:50:00 -0500</pubDate>
       <description>• [midnight] Load icons from icon.jao.life, allow it in img-src, bump cache — https://github.com/john0ogletree/midnight/commit/ed92fc8beac58a218ee0208d75936fa08a6312c1</description>
     </item>
     <item>
       <title>video: Load icons from icon.jao.life, allow it in img-src, bump cache</title>
-      <link>https://updates.jao.life/#2026-12-30-1250-video-a94c260</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1250-video-a94c260</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1250-video-a94c260</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1250-video-a94c260</guid>
       <pubDate>Wed, 30 Dec 2026 12:50:00 -0500</pubDate>
       <description>• [video] Load icons from icon.jao.life, allow it in img-src, bump cache — https://github.com/john0ogletree/video/commit/a94c2605f431133bb802d067f76d550840ce5e6e</description>
     </item>
     <item>
       <title>storyline: Load icons from icon.jao.life, allow it in img-src, bump cache</title>
-      <link>https://updates.jao.life/#2026-12-30-1250-storyline-2470846</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1250-storyline-2470846</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1250-storyline-2470846</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1250-storyline-2470846</guid>
       <pubDate>Wed, 30 Dec 2026 12:50:00 -0500</pubDate>
       <description>• [storyline] Load icons from icon.jao.life, allow it in img-src, bump cache — https://github.com/john0ogletree/storyline/commit/24708468df8aa20c83a3674415320a0c0b6a3d5d</description>
     </item>
     <item>
       <title>resume: Load icons from icon.jao.life, allow it in img-src, bump cache</title>
-      <link>https://updates.jao.life/#2026-12-30-1250-resume-7e1a296</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1250-resume-7e1a296</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1250-resume-7e1a296</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1250-resume-7e1a296</guid>
       <pubDate>Wed, 30 Dec 2026 12:50:00 -0500</pubDate>
       <description>• [resume] Load icons from icon.jao.life, allow it in img-src, bump cache — https://github.com/john0ogletree/resume/commit/7e1a296ad01ab0a0e2bfd08ac9d9af303eb65e23</description>
     </item>
     <item>
       <title>privacy: Load icons from icon.jao.life, allow it in img-src, bump cache</title>
-      <link>https://updates.jao.life/#2026-12-30-1250-privacy-efb7bd4</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1250-privacy-efb7bd4</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1250-privacy-efb7bd4</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1250-privacy-efb7bd4</guid>
       <pubDate>Wed, 30 Dec 2026 12:50:00 -0500</pubDate>
       <description>• [privacy] Load icons from icon.jao.life, allow it in img-src, bump cache — https://github.com/john0ogletree/privacy/commit/efb7bd445f3248dd1be1204e9890c8d310519226</description>
     </item>
     <item>
       <title>check: Load icons from icon.jao.life, allow it in img-src, bump cache</title>
-      <link>https://updates.jao.life/#2026-12-30-1250-check-12d9bdd</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1250-check-12d9bdd</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1250-check-12d9bdd</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1250-check-12d9bdd</guid>
       <pubDate>Wed, 30 Dec 2026 12:50:00 -0500</pubDate>
       <description>• [check] Load icons from icon.jao.life, allow it in img-src, bump cache — https://github.com/john0ogletree/check/commit/12d9bdd6f2760b274ecdac4452861ec0371bf15e</description>
     </item>
     <item>
       <title>calc: Load icons from icon.jao.life, allow it in img-src, bump cache</title>
-      <link>https://updates.jao.life/#2026-12-30-1250-calc-895186a</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1250-calc-895186a</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1250-calc-895186a</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1250-calc-895186a</guid>
       <pubDate>Wed, 30 Dec 2026 12:50:00 -0500</pubDate>
       <description>• [calc] Load icons from icon.jao.life, allow it in img-src, bump cache — https://github.com/john0ogletree/calc/commit/895186a8755811c258b586bc2519620dfd9cff76</description>
     </item>
     <item>
       <title>updates: Load icons from icon.jao.life, allow it in img-src, bump cache</title>
-      <link>https://updates.jao.life/#2026-12-30-1250-updates-bd0fa23</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1250-updates-bd0fa23</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1250-updates-bd0fa23</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1250-updates-bd0fa23</guid>
       <pubDate>Wed, 30 Dec 2026 12:50:00 -0500</pubDate>
       <description>• [updates] Load icons from icon.jao.life, allow it in img-src, bump cache — https://github.com/john0ogletree/updates/commit/bd0fa233d221afed80b226baff68db04d063218a</description>
     </item>
     <item>
       <title>map: Load map icons from icon.jao.life and allow it in img-src</title>
-      <link>https://updates.jao.life/#2026-12-30-1250-map-f99ee1c</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1250-map-f99ee1c</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1250-map-f99ee1c</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1250-map-f99ee1c</guid>
       <pubDate>Wed, 30 Dec 2026 12:50:00 -0500</pubDate>
       <description>• [map] Load map icons from icon.jao.life and allow it in img-src — https://github.com/john0ogletree/map/commit/f99ee1cb618a8fe424653fa77eef56100b8304c7</description>
     </item>
     <item>
       <title>Tip: Load icons from icon.jao.life and allow it in img-src</title>
-      <link>https://updates.jao.life/#2026-12-30-1250-tip-3c06f93</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1250-tip-3c06f93</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1250-tip-3c06f93</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1250-tip-3c06f93</guid>
       <pubDate>Wed, 30 Dec 2026 12:50:00 -0500</pubDate>
       <description>• [Tip] Load icons from icon.jao.life and allow it in img-src — https://github.com/john0ogletree/Tip/commit/3c06f93f49be03c2d5e91c2820485ed8f81a89bd</description>
     </item>
     <item>
       <title>banner: Load banner icons from icon.jao.life</title>
-      <link>https://updates.jao.life/#2026-12-30-1250-banner-feade21</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1250-banner-feade21</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1250-banner-feade21</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1250-banner-feade21</guid>
       <pubDate>Wed, 30 Dec 2026 12:50:00 -0500</pubDate>
       <description>• [banner] Load banner icons from icon.jao.life — https://github.com/john0ogletree/banner/commit/feade2125d9e6930709d38d8d3f1861276415833</description>
     </item>
     <item>
       <title>css: Load icons from icon.jao.life and allow icon.jao.life in img-src</title>
-      <link>https://updates.jao.life/#2026-12-30-1250-css-dfdc9ac</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1250-css-dfdc9ac</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1250-css-dfdc9ac</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1250-css-dfdc9ac</guid>
       <pubDate>Wed, 30 Dec 2026 12:50:00 -0500</pubDate>
       <description>• [css] Load icons from icon.jao.life and allow icon.jao.life in img-src — https://github.com/john0ogletree/css/commit/dfdc9ac84994d6777e6421fef3a8b68d3435c330</description>
     </item>
     <item>
       <title>media: Move icons to icon.jao.life and keep pictures and share cards here</title>
-      <link>https://updates.jao.life/#2026-12-30-1249-media-eb7a6a3</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1249-media-eb7a6a3</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1249-media-eb7a6a3</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1249-media-eb7a6a3</guid>
       <pubDate>Wed, 30 Dec 2026 12:49:00 -0500</pubDate>
       <description>• [media] Move icons to icon.jao.life and keep pictures and share cards here — https://github.com/john0ogletree/media/commit/eb7a6a3a5f4e52b640b463f80e3dc139492c885b</description>
     </item>
     <item>
       <title>Link-in-bio: Move icons to icon.jao.life and update icon links and policies</title>
-      <link>https://updates.jao.life/#2026-12-30-1249-link-in-bio-4ab3606</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1249-link-in-bio-4ab3606</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1249-link-in-bio-4ab3606</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1249-link-in-bio-4ab3606</guid>
       <pubDate>Wed, 30 Dec 2026 12:49:00 -0500</pubDate>
       <description>• [Link-in-bio] Move icons to icon.jao.life and update icon links and policies — https://github.com/john0ogletree/Link-in-bio/commit/4ab3606b3fd895032175bc0a758188901dea43e8</description>
     </item>
     <item>
       <title>icon: Create icon repository at icon.jao.life with site icons and icons page</title>
-      <link>https://updates.jao.life/#2026-12-30-1249-icon-f542224</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1249-icon-f542224</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1249-icon-f542224</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1249-icon-f542224</guid>
       <pubDate>Wed, 30 Dec 2026 12:49:00 -0500</pubDate>
       <description>• [icon] Create icon repository at icon.jao.life with site icons and icons page — https://github.com/john0ogletree/icon/commit/f5422248ef2d373ccdc13dd13d12b58cacad14c7</description>
     </item>
     <item>
       <title>media: Bump cache for semantic style sheets</title>
-      <link>https://updates.jao.life/#2026-12-30-1220-media-6622eba</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1220-media-6622eba</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1220-media-6622eba</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1220-media-6622eba</guid>
       <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
       <description>• [media] Bump cache for semantic style sheets — https://github.com/john0ogletree/media/commit/6622ebaebf8773f43c563b5e27e07803fe48916f</description>
     </item>
     <item>
       <title>updates: Bump cache for semantic style sheets</title>
-      <link>https://updates.jao.life/#2026-12-30-1220-updates-6323bab</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1220-updates-6323bab</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1220-updates-6323bab</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1220-updates-6323bab</guid>
       <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
       <description>• [updates] Bump cache for semantic style sheets — https://github.com/john0ogletree/updates/commit/6323babcef9abf3384ee9f80a109e676ba28e227</description>
     </item>
     <item>
       <title>search: Bump cache for semantic style sheets</title>
-      <link>https://updates.jao.life/#2026-12-30-1220-search-fcc4857</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1220-search-fcc4857</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1220-search-fcc4857</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1220-search-fcc4857</guid>
       <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
       <description>• [search] Bump cache for semantic style sheets — https://github.com/john0ogletree/search/commit/fcc4857451387c4a898139e55f3bd0d9f26dc511</description>
     </item>
     <item>
       <title>banner: Replace utility classes with semantic component classes</title>
-      <link>https://updates.jao.life/#2026-12-30-1220-banner-e8ff92a</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1220-banner-e8ff92a</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1220-banner-e8ff92a</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1220-banner-e8ff92a</guid>
       <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
       <description>• [banner] Replace utility classes with semantic component classes — https://github.com/john0ogletree/banner/commit/e8ff92ae121d368397f481bfeafcc9534ff34625</description>
     </item>
     <item>
       <title>review: Replace utility classes with semantic names and bump cache</title>
-      <link>https://updates.jao.life/#2026-12-30-1220-review-3338eee</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1220-review-3338eee</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1220-review-3338eee</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1220-review-3338eee</guid>
       <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
       <description>• [review] Replace utility classes with semantic names and bump cache — https://github.com/john0ogletree/review/commit/3338eee14d5387bc26ad7fae76ca2a610a8e665b</description>
     </item>
     <item>
       <title>midnight: Replace utility classes with semantic names and bump cache</title>
-      <link>https://updates.jao.life/#2026-12-30-1220-midnight-e1fe135</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1220-midnight-e1fe135</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1220-midnight-e1fe135</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1220-midnight-e1fe135</guid>
       <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
       <description>• [midnight] Replace utility classes with semantic names and bump cache — https://github.com/john0ogletree/midnight/commit/e1fe1350407bbdb09f67b8be202d83c01326df51</description>
     </item>
     <item>
       <title>video: Replace utility classes with semantic names and bump cache</title>
-      <link>https://updates.jao.life/#2026-12-30-1220-video-7e1a673</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1220-video-7e1a673</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1220-video-7e1a673</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1220-video-7e1a673</guid>
       <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
       <description>• [video] Replace utility classes with semantic names and bump cache — https://github.com/john0ogletree/video/commit/7e1a6731f951513d98dbcb309eb5aa0ef33db2e1</description>
     </item>
     <item>
       <title>storyline: Replace utility classes with semantic names, load kernel v14, bump cache</title>
-      <link>https://updates.jao.life/#2026-12-30-1220-storyline-057cf9d</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1220-storyline-057cf9d</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1220-storyline-057cf9d</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1220-storyline-057cf9d</guid>
       <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
       <description>• [storyline] Replace utility classes with semantic names, load kernel v14, bump cache — https://github.com/john0ogletree/storyline/commit/057cf9da289587f1cc52df0a2afa33199ed419b9</description>
     </item>
     <item>
       <title>resume: Replace utility classes with semantic names and bump cache</title>
-      <link>https://updates.jao.life/#2026-12-30-1220-resume-a9f5ee0</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1220-resume-a9f5ee0</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1220-resume-a9f5ee0</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1220-resume-a9f5ee0</guid>
       <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
       <description>• [resume] Replace utility classes with semantic names and bump cache — https://github.com/john0ogletree/resume/commit/a9f5ee0624eb8b06606e33e56cb7f5f3cb10fba7</description>
     </item>
     <item>
       <title>privacy: Replace utility classes with semantic names and bump cache</title>
-      <link>https://updates.jao.life/#2026-12-30-1220-privacy-28a04dd</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1220-privacy-28a04dd</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1220-privacy-28a04dd</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1220-privacy-28a04dd</guid>
       <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
       <description>• [privacy] Replace utility classes with semantic names and bump cache — https://github.com/john0ogletree/privacy/commit/28a04ddacfe64aba2d6614cc6329b3f70011cb92</description>
     </item>
     <item>
       <title>check: Replace utility classes with semantic names and bump cache</title>
-      <link>https://updates.jao.life/#2026-12-30-1220-check-7105c30</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1220-check-7105c30</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1220-check-7105c30</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1220-check-7105c30</guid>
       <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
       <description>• [check] Replace utility classes with semantic names and bump cache — https://github.com/john0ogletree/check/commit/7105c303c9bffa5047fa98f663815c3bd1f7c35a</description>
     </item>
     <item>
       <title>calc: Replace utility classes with semantic names and bump cache</title>
-      <link>https://updates.jao.life/#2026-12-30-1220-calc-9a48ae5</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1220-calc-9a48ae5</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1220-calc-9a48ae5</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1220-calc-9a48ae5</guid>
       <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
       <description>• [calc] Replace utility classes with semantic names and bump cache — https://github.com/john0ogletree/calc/commit/9a48ae5e89f416db753c622a6aaf1186c9c3158f</description>
     </item>
     <item>
       <title>css: Remove utility classes and rules; use semantic component styles</title>
-      <link>https://updates.jao.life/#2026-12-30-1219-css-238530a</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1219-css-238530a</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1219-css-238530a</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1219-css-238530a</guid>
       <pubDate>Wed, 30 Dec 2026 12:19:00 -0500</pubDate>
       <description>• [css] Remove utility classes and rules; use semantic component styles — https://github.com/john0ogletree/css/commit/238530af8b9d1f5c74af793f471ac4d327c7c79b</description>
     </item>
     <item>
       <title>Link-in-bio: Replace utility classes with semantic names across the site and style sheets</title>
-      <link>https://updates.jao.life/#2026-12-30-1219-link-in-bio-ad8ae95</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1219-link-in-bio-ad8ae95</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1219-link-in-bio-ad8ae95</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1219-link-in-bio-ad8ae95</guid>
       <pubDate>Wed, 30 Dec 2026 12:19:00 -0500</pubDate>
       <description>• [Link-in-bio] Replace utility classes with semantic names across the site and style sheets — https://github.com/john0ogletree/Link-in-bio/commit/ad8ae9593c36cfb753d2bffccef3f1d6ea4731cf</description>
     </item>
     <item>
       <title>video: Drop unsafe-inline and css.jao.life connect from CSP; move inline styles to video.css</title>
-      <link>https://updates.jao.life/#2026-12-30-1119-video-b18b287</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1119-video-b18b287</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1119-video-b18b287</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1119-video-b18b287</guid>
       <pubDate>Wed, 30 Dec 2026 11:19:00 -0500</pubDate>
       <description>• [video] Drop unsafe-inline and css.jao.life connect from CSP; move inline styles to video.css — https://github.com/john0ogletree/video/commit/b18b2874c8363bec246d61004fb7070e820371a7</description>
     </item>
     <item>
       <title>css: Add use-pre and copy-status classes to video.css</title>
-      <link>https://updates.jao.life/#2026-12-30-1119-css-762fa1c</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1119-css-762fa1c</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1119-css-762fa1c</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1119-css-762fa1c</guid>
       <pubDate>Wed, 30 Dec 2026 11:19:00 -0500</pubDate>
       <description>• [css] Add use-pre and copy-status classes to video.css — https://github.com/john0ogletree/css/commit/762fa1c9c1dbcd060ab8154086df8f4b3394fe0e</description>
     </item>
     <item>
       <title>video: Link player.css in the Use it snippet instead of embedding styles</title>
-      <link>https://updates.jao.life/#2026-12-30-1054-video-a018dec</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1054-video-a018dec</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1054-video-a018dec</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1054-video-a018dec</guid>
       <pubDate>Wed, 30 Dec 2026 10:54:00 -0500</pubDate>
       <description>• [video] Link player.css in the Use it snippet instead of embedding styles — https://github.com/john0ogletree/video/commit/a018dec834a72108aa4e3fe59a691ff16e4e3929</description>
     </item>
     <item>
       <title>calc: Load calc page CSS separately</title>
-      <link>https://updates.jao.life/#2026-12-30-1003-calc-cdadbc7</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1003-calc-cdadbc7</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1003-calc-cdadbc7</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1003-calc-cdadbc7</guid>
       <pubDate>Wed, 30 Dec 2026 10:03:00 -0500</pubDate>
       <description>• [calc] Load calc page CSS separately — https://github.com/john0ogletree/calc/commit/cdadbc726f528d412164e0d14ca1626fa2124874</description>
     </item>
     <item>
       <title>check: Load check page CSS separately</title>
-      <link>https://updates.jao.life/#2026-12-30-1003-check-7f896fe</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1003-check-7f896fe</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1003-check-7f896fe</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1003-check-7f896fe</guid>
       <pubDate>Wed, 30 Dec 2026 10:03:00 -0500</pubDate>
       <description>• [check] Load check page CSS separately — https://github.com/john0ogletree/check/commit/7f896fe61eb3f345948e43641c97a0629c4e74e0</description>
     </item>
     <item>
       <title>css: Split kernel.css into shared core and per-site files</title>
-      <link>https://updates.jao.life/#2026-12-30-1003-css-ae0da67</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1003-css-ae0da67</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1003-css-ae0da67</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1003-css-ae0da67</guid>
       <pubDate>Wed, 30 Dec 2026 10:03:00 -0500</pubDate>
       <description>• [css] Split kernel.css into shared core and per-site files — https://github.com/john0ogletree/css/commit/ae0da6746cb509bf453447b832f093bee2c3ac40</description>
     </item>
     <item>
       <title>Link-in-bio: Load links page CSS separately</title>
-      <link>https://updates.jao.life/#2026-12-30-1003-link-in-bio-8f36e02</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1003-link-in-bio-8f36e02</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1003-link-in-bio-8f36e02</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1003-link-in-bio-8f36e02</guid>
       <pubDate>Wed, 30 Dec 2026 10:03:00 -0500</pubDate>
       <description>• [Link-in-bio] Load links page CSS separately — https://github.com/john0ogletree/Link-in-bio/commit/8f36e02d1d0cb518233de48bc21c914266bf06bb</description>
     </item>
     <item>
       <title>media: Load separated page CSS and bump cache</title>
-      <link>https://updates.jao.life/#2026-12-30-1003-media-e0820a0</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1003-media-e0820a0</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1003-media-e0820a0</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1003-media-e0820a0</guid>
       <pubDate>Wed, 30 Dec 2026 10:03:00 -0500</pubDate>
       <description>• [media] Load separated page CSS and bump cache — https://github.com/john0ogletree/media/commit/e0820a06bf3b62b5f38e7ccd6afce808391ce9bc</description>
     </item>
     <item>
       <title>midnight: Load Midnight page CSS separately</title>
-      <link>https://updates.jao.life/#2026-12-30-1003-midnight-c939b55</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1003-midnight-c939b55</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1003-midnight-c939b55</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1003-midnight-c939b55</guid>
       <pubDate>Wed, 30 Dec 2026 10:03:00 -0500</pubDate>
       <description>• [midnight] Load Midnight page CSS separately — https://github.com/john0ogletree/midnight/commit/c939b550d7a5d0dc24a94ee920398f3915b31d21</description>
     </item>
     <item>
       <title>privacy: Load privacy page CSS separately</title>
-      <link>https://updates.jao.life/#2026-12-30-1003-privacy-5cecb05</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1003-privacy-5cecb05</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1003-privacy-5cecb05</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1003-privacy-5cecb05</guid>
       <pubDate>Wed, 30 Dec 2026 10:03:00 -0500</pubDate>
       <description>• [privacy] Load privacy page CSS separately — https://github.com/john0ogletree/privacy/commit/5cecb055936aa938ac535a4894f2b8266e200c44</description>
     </item>
     <item>
       <title>resume: Load resume page CSS separately</title>
-      <link>https://updates.jao.life/#2026-12-30-1003-resume-e3fdfc2</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1003-resume-e3fdfc2</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1003-resume-e3fdfc2</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1003-resume-e3fdfc2</guid>
       <pubDate>Wed, 30 Dec 2026 10:03:00 -0500</pubDate>
       <description>• [resume] Load resume page CSS separately — https://github.com/john0ogletree/resume/commit/e3fdfc2b494e27cd46513eeefed11b82ebdc8ac8</description>
     </item>
     <item>
       <title>review: Load review page CSS separately</title>
-      <link>https://updates.jao.life/#2026-12-30-1003-review-787560b</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1003-review-787560b</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1003-review-787560b</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1003-review-787560b</guid>
       <pubDate>Wed, 30 Dec 2026 10:03:00 -0500</pubDate>
       <description>• [review] Load review page CSS separately — https://github.com/john0ogletree/review/commit/787560ba0f89b5ca50ca3300c88887f1715cadfb</description>
     </item>
     <item>
       <title>search: Load search page CSS separately</title>
-      <link>https://updates.jao.life/#2026-12-30-1003-search-f34adba</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1003-search-f34adba</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1003-search-f34adba</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1003-search-f34adba</guid>
       <pubDate>Wed, 30 Dec 2026 10:03:00 -0500</pubDate>
       <description>• [search] Load search page CSS separately — https://github.com/john0ogletree/search/commit/f34adba6c2193c224fc695a9ed96561fd562b3c7</description>
     </item>
     <item>
       <title>storyline: Load Storyline page CSS separately</title>
-      <link>https://updates.jao.life/#2026-12-30-1003-storyline-6ee9e7b</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1003-storyline-6ee9e7b</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1003-storyline-6ee9e7b</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1003-storyline-6ee9e7b</guid>
       <pubDate>Wed, 30 Dec 2026 10:03:00 -0500</pubDate>
       <description>• [storyline] Load Storyline page CSS separately — https://github.com/john0ogletree/storyline/commit/6ee9e7b92d0b07417e8ce73beaf33c104f785f97</description>
     </item>
     <item>
       <title>updates: Load updates page CSS separately</title>
-      <link>https://updates.jao.life/#2026-12-30-1003-updates-892e103</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1003-updates-892e103</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1003-updates-892e103</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1003-updates-892e103</guid>
       <pubDate>Wed, 30 Dec 2026 10:03:00 -0500</pubDate>
       <description>• [updates] Load updates page CSS separately — https://github.com/john0ogletree/updates/commit/892e10332b5ea077f4791ae77ae74049cb1afb0b</description>
     </item>
     <item>
       <title>video: Load video page CSS separately</title>
-      <link>https://updates.jao.life/#2026-12-30-1003-video-85fd74f</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-1003-video-85fd74f</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1003-video-85fd74f</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1003-video-85fd74f</guid>
       <pubDate>Wed, 30 Dec 2026 10:03:00 -0500</pubDate>
       <description>• [video] Load video page CSS separately — https://github.com/john0ogletree/video/commit/85fd74f79e4b1e41ee0c8626d48686a0e9d47dcb</description>
     </item>
     <item>
       <title>css: Host map, Leaflet, player, media and tip styles</title>
-      <link>https://updates.jao.life/#2026-12-30-0937-css-4f752e4</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0937-css-4f752e4</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-0937-css-4f752e4</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-0937-css-4f752e4</guid>
       <pubDate>Wed, 30 Dec 2026 09:37:00 -0500</pubDate>
       <description>• [css] Host map, Leaflet, player, media and tip styles — https://github.com/john0ogletree/css/commit/4f752e40a143efdf04ccd2455c7367d103cc639c</description>
     </item>
     <item>
       <title>Link-in-bio: Make every site load CSS from css.jao.life</title>
-      <link>https://updates.jao.life/#2026-12-30-0937-link-in-bio-675d46e</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0937-link-in-bio-675d46e</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-0937-link-in-bio-675d46e</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-0937-link-in-bio-675d46e</guid>
       <pubDate>Wed, 30 Dec 2026 09:37:00 -0500</pubDate>
       <description>• [Link-in-bio] Make every site load CSS from css.jao.life — https://github.com/john0ogletree/Link-in-bio/commit/675d46e2a3d76f8c7e1ba3f6824cd2178f7d6aae</description>
     </item>
     <item>
       <title>map: Load map and Leaflet CSS from css.jao.life</title>
-      <link>https://updates.jao.life/#2026-12-30-0937-map-6189501</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0937-map-6189501</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-0937-map-6189501</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-0937-map-6189501</guid>
       <pubDate>Wed, 30 Dec 2026 09:37:00 -0500</pubDate>
       <description>• [map] Load map and Leaflet CSS from css.jao.life — https://github.com/john0ogletree/map/commit/61895018ac4883755d7590a702661b76d5f464c4</description>
     </item>
     <item>
       <title>media: Load media CSS from css.jao.life</title>
-      <link>https://updates.jao.life/#2026-12-30-0937-media-c9a93c2</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0937-media-c9a93c2</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-0937-media-c9a93c2</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-0937-media-c9a93c2</guid>
       <pubDate>Wed, 30 Dec 2026 09:37:00 -0500</pubDate>
       <description>• [media] Load media CSS from css.jao.life — https://github.com/john0ogletree/media/commit/c9a93c26219ff8b4fc21b2fab8006a8e63a19680</description>
     </item>
     <item>
       <title>Tip: Load tip CSS from css.jao.life</title>
-      <link>https://updates.jao.life/#2026-12-30-0937-tip-5be7189</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0937-tip-5be7189</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-0937-tip-5be7189</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-0937-tip-5be7189</guid>
       <pubDate>Wed, 30 Dec 2026 09:37:00 -0500</pubDate>
       <description>• [Tip] Load tip CSS from css.jao.life — https://github.com/john0ogletree/Tip/commit/5be718919131b09d30ddf7f69e10eb666d2e302c</description>
     </item>
     <item>
       <title>video: Load player CSS from css.jao.life</title>
-      <link>https://updates.jao.life/#2026-12-30-0937-video-048fbe2</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0937-video-048fbe2</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-0937-video-048fbe2</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-0937-video-048fbe2</guid>
       <pubDate>Wed, 30 Dec 2026 09:37:00 -0500</pubDate>
       <description>• [video] Load player CSS from css.jao.life — https://github.com/john0ogletree/video/commit/048fbe2e923232efd50dd5de7e4bc8e09c4fedf3</description>
     </item>
     <item>
       <title>banner: Restore the regular banner classes</title>
-      <link>https://updates.jao.life/#2026-12-30-0904-banner-f986f4f</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0904-banner-f986f4f</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-0904-banner-f986f4f</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-0904-banner-f986f4f</guid>
       <pubDate>Wed, 30 Dec 2026 09:04:00 -0500</pubDate>
       <description>• [banner] Restore the regular banner classes — https://github.com/john0ogletree/banner/commit/f986f4fa6a5c8e31d4992e5ab2011b07b4007a96</description>
     </item>
     <item>
       <title>calc: Restore the regular page markup and styles</title>
-      <link>https://updates.jao.life/#2026-12-30-0904-calc-03fdc4e</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0904-calc-03fdc4e</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-0904-calc-03fdc4e</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-0904-calc-03fdc4e</guid>
       <pubDate>Wed, 30 Dec 2026 09:04:00 -0500</pubDate>
       <description>• [calc] Restore the regular page markup and styles — https://github.com/john0ogletree/calc/commit/03fdc4e19150b95787b724fc2e7cd1f5de126bc2</description>
     </item>
     <item>
       <title>check: Restore the regular page markup and styles</title>
-      <link>https://updates.jao.life/#2026-12-30-0904-check-8cb23e9</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0904-check-8cb23e9</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-0904-check-8cb23e9</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-0904-check-8cb23e9</guid>
       <pubDate>Wed, 30 Dec 2026 09:04:00 -0500</pubDate>
       <description>• [check] Restore the regular page markup and styles — https://github.com/john0ogletree/check/commit/8cb23e9828a8201415e9ef781bc0f471dee57fb3</description>
     </item>
     <item>
       <title>css: Restore the regular style sheet and keep banner wrap</title>
-      <link>https://updates.jao.life/#2026-12-30-0904-css-0239f91</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0904-css-0239f91</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-0904-css-0239f91</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-0904-css-0239f91</guid>
       <pubDate>Wed, 30 Dec 2026 09:04:00 -0500</pubDate>
       <description>• [css] Restore the regular style sheet and keep banner wrap — https://github.com/john0ogletree/css/commit/0239f917de338a9334a14b45bc9a03bb4449f778</description>
     </item>
     <item>
       <title>js: Restore the regular theme switch and action classes</title>
-      <link>https://updates.jao.life/#2026-12-30-0904-js-ae5ff9a</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0904-js-ae5ff9a</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-0904-js-ae5ff9a</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-0904-js-ae5ff9a</guid>
       <pubDate>Wed, 30 Dec 2026 09:04:00 -0500</pubDate>
       <description>• [js] Restore the regular theme switch and action classes — https://github.com/john0ogletree/js/commit/ae5ff9a9e0fc161253d88df6637ce8331c9e51cc</description>
     </item>
     <item>
       <title>Link-in-bio: Restore the regular style sheet on css.jao.life</title>
-      <link>https://updates.jao.life/#2026-12-30-0904-link-in-bio-530b16d</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0904-link-in-bio-530b16d</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-0904-link-in-bio-530b16d</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-0904-link-in-bio-530b16d</guid>
       <pubDate>Wed, 30 Dec 2026 09:04:00 -0500</pubDate>
       <description>• [Link-in-bio] Restore the regular style sheet on css.jao.life — https://github.com/john0ogletree/Link-in-bio/commit/530b16d3b14341ce940934c8808efb016a624683</description>
     </item>
     <item>
       <title>media: Restore the regular page markup and styles</title>
-      <link>https://updates.jao.life/#2026-12-30-0904-media-4da5438</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0904-media-4da5438</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-0904-media-4da5438</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-0904-media-4da5438</guid>
       <pubDate>Wed, 30 Dec 2026 09:04:00 -0500</pubDate>
       <description>• [media] Restore the regular page markup and styles — https://github.com/john0ogletree/media/commit/4da543817cf348f275c460dc09971329d5c08b5e</description>
     </item>
     <item>
       <title>midnight: Restore the regular page markup and styles</title>
-      <link>https://updates.jao.life/#2026-12-30-0904-midnight-f2543de</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0904-midnight-f2543de</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-0904-midnight-f2543de</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-0904-midnight-f2543de</guid>
       <pubDate>Wed, 30 Dec 2026 09:04:00 -0500</pubDate>
       <description>• [midnight] Restore the regular page markup and styles — https://github.com/john0ogletree/midnight/commit/f2543deed6dfce31930080e3f5265c959eff239f</description>
     </item>
     <item>
       <title>privacy: Restore the regular page markup and styles</title>
-      <link>https://updates.jao.life/#2026-12-30-0904-privacy-33d1a0b</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0904-privacy-33d1a0b</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-0904-privacy-33d1a0b</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-0904-privacy-33d1a0b</guid>
       <pubDate>Wed, 30 Dec 2026 09:04:00 -0500</pubDate>
       <description>• [privacy] Restore the regular page markup and styles — https://github.com/john0ogletree/privacy/commit/33d1a0be7be5e0efaa6ae21ad7cb6da942c78dc3</description>
     </item>
     <item>
       <title>resume: Restore the regular page markup and styles</title>
-      <link>https://updates.jao.life/#2026-12-30-0904-resume-3c0f58d</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0904-resume-3c0f58d</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-0904-resume-3c0f58d</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-0904-resume-3c0f58d</guid>
       <pubDate>Wed, 30 Dec 2026 09:04:00 -0500</pubDate>
       <description>• [resume] Restore the regular page markup and styles — https://github.com/john0ogletree/resume/commit/3c0f58d41d8ae49a959a7c7c6d598d7896076d47</description>
     </item>
     <item>
       <title>review: Restore the regular review markup and scripts</title>
-      <link>https://updates.jao.life/#2026-12-30-0904-review-92262d2</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0904-review-92262d2</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-0904-review-92262d2</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-0904-review-92262d2</guid>
       <pubDate>Wed, 30 Dec 2026 09:04:00 -0500</pubDate>
       <description>• [review] Restore the regular review markup and scripts — https://github.com/john0ogletree/review/commit/92262d267591ac1b3ae158489fff5308acecfd5c</description>
     </item>
     <item>
       <title>search: Restore the regular catalog markup and scripts</title>
-      <link>https://updates.jao.life/#2026-12-30-0904-search-8058b50</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0904-search-8058b50</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-0904-search-8058b50</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-0904-search-8058b50</guid>
       <pubDate>Wed, 30 Dec 2026 09:04:00 -0500</pubDate>
       <description>• [search] Restore the regular catalog markup and scripts — https://github.com/john0ogletree/search/commit/8058b50429cec271f85d30ff5f19877753400dc6</description>
     </item>
     <item>
       <title>storyline: Restore the regular Storyline markup and styles</title>
-      <link>https://updates.jao.life/#2026-12-30-0904-storyline-b128d5c</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0904-storyline-b128d5c</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-0904-storyline-b128d5c</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-0904-storyline-b128d5c</guid>
       <pubDate>Wed, 30 Dec 2026 09:04:00 -0500</pubDate>
       <description>• [storyline] Restore the regular Storyline markup and styles — https://github.com/john0ogletree/storyline/commit/b128d5c91dd09b564404b0949dd38c476bb1ef2c</description>
     </item>
     <item>
       <title>Tip: Restore the regular page markup</title>
-      <link>https://updates.jao.life/#2026-12-30-0904-tip-e660910</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0904-tip-e660910</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-0904-tip-e660910</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-0904-tip-e660910</guid>
       <pubDate>Wed, 30 Dec 2026 09:04:00 -0500</pubDate>
       <description>• [Tip] Restore the regular page markup — https://github.com/john0ogletree/Tip/commit/e660910eaed779eb0b4de6e58f1151abe9e25967</description>
     </item>
     <item>
       <title>updates: Restore the regular updates page and builder</title>
-      <link>https://updates.jao.life/#2026-12-30-0904-updates-1d1fc08</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0904-updates-1d1fc08</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-0904-updates-1d1fc08</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-0904-updates-1d1fc08</guid>
       <pubDate>Wed, 30 Dec 2026 09:04:00 -0500</pubDate>
       <description>• [updates] Restore the regular updates page and builder — https://github.com/john0ogletree/updates/commit/1d1fc08e71bc8def487709d0c4f276da78282c05</description>
     </item>
     <item>
       <title>video: Restore the regular page markup and styles</title>
-      <link>https://updates.jao.life/#2026-12-30-0904-video-40c4ea3</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-30-0904-video-40c4ea3</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-0904-video-40c4ea3</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-0904-video-40c4ea3</guid>
       <pubDate>Wed, 30 Dec 2026 09:04:00 -0500</pubDate>
       <description>• [video] Restore the regular page markup and styles — https://github.com/john0ogletree/video/commit/40c4ea3b898e73eac5099347432bf8722020f893</description>
     </item>
     <item>
       <title>banner: Wrap the banner text on narrow screens with reduced motion</title>
-      <link>https://updates.jao.life/#2026-12-29-2319-banner-ada2021</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-2319-banner-ada2021</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-29-2319-banner-ada2021</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-29-2319-banner-ada2021</guid>
       <pubDate>Tue, 29 Dec 2026 23:19:00 -0500</pubDate>
       <description>• [banner] Wrap the banner text on narrow screens with reduced motion — https://github.com/john0ogletree/banner/commit/ada20212d722c67eb433e63c7a1e7548d35e0285</description>
     </item>
     <item>
       <title>css: Add reduced-motion banner wrap utilities</title>
-      <link>https://updates.jao.life/#2026-12-29-2319-css-024718a</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-2319-css-024718a</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-29-2319-css-024718a</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-29-2319-css-024718a</guid>
       <pubDate>Tue, 29 Dec 2026 23:19:00 -0500</pubDate>
       <description>• [css] Add reduced-motion banner wrap utilities — https://github.com/john0ogletree/css/commit/024718a3b31da2036f5bc34b7cbbb0fda636a9f4</description>
     </item>
     <item>
       <title>Link-in-bio: Wrap the banner text on narrow screens with reduced motion</title>
-      <link>https://updates.jao.life/#2026-12-29-2319-link-in-bio-eee1b77</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-2319-link-in-bio-eee1b77</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-29-2319-link-in-bio-eee1b77</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-29-2319-link-in-bio-eee1b77</guid>
       <pubDate>Tue, 29 Dec 2026 23:19:00 -0500</pubDate>
       <description>• [Link-in-bio] Wrap the banner text on narrow screens with reduced motion — https://github.com/john0ogletree/Link-in-bio/commit/eee1b77d809fed70fde7f65b13fde444c6742849</description>
     </item>
     <item>
       <title>banner: Hide the second banner count under reduced motion</title>
-      <link>https://updates.jao.life/#2026-12-29-2312-banner-9a941b7</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-2312-banner-9a941b7</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-29-2312-banner-9a941b7</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-29-2312-banner-9a941b7</guid>
       <pubDate>Tue, 29 Dec 2026 23:12:00 -0500</pubDate>
       <description>• [banner] Hide the second banner count under reduced motion — https://github.com/john0ogletree/banner/commit/9a941b74f205981ff5ecbb0814dc8220b5db1605</description>
     </item>
     <item>
       <title>calc: Center the calculator badge text</title>
-      <link>https://updates.jao.life/#2026-12-29-2312-calc-46443a1</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-2312-calc-46443a1</guid>
+      <link>https://john0ogletree.github.io/updates/#2026-12-29-2312-calc-46443a1</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-29-2312-calc-46443a1</guid>
       <pubDate>Tue, 29 Dec 2026 23:12:00 -0500</pubDate>
       <description>• [calc] Center the calculator badge text — https://github.com/john0ogletree/calc/commit/46443a10015aa79df1666ef9d198154943740e34</description>
     </item>

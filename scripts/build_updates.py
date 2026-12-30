@@ -303,13 +303,13 @@ def render_feed(entries):
         '<rss version="2.0">',
         "  <channel>",
         "    <title>jao.life updates</title>",
-        "    <link>https://updates.jao.life/</link>",
+        "    <link>https://john0ogletree.github.io/updates/</link>",
         "    <description>What changed on jao.life and its sites, newest first.</description>",
         "    <language>en</language>",
         f"    <lastBuildDate>{esc_xml(rss_date(latest[0]['et']))}</lastBuildDate>",
     ]
     for entry in latest:
-        anchor = f"https://updates.jao.life/#{entry['id']}"
+        anchor = f"https://john0ogletree.github.io/updates/#{entry['id']}"
         lines.extend([
             "    <item>",
             f"      <title>{esc_xml(entry['repo'] + ': ' + entry['subject'])}</title>",
