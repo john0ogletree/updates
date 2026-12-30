@@ -34,7 +34,7 @@ The RSS feed lists the newest 75 commits, newest first. Each item has the repo n
 ## How the page updates itself
 
 `scripts/build_updates.py` reads the commit history of every repo of the owner through GitHub's data service (the GitHub API).
-The repos are: `Link-in-bio`, `Tip`, `banner`, `calc`, `check`, `css`, `js`, `map`, `media`, `midnight`, `privacy`, `resume`, `review`, `search`, `storyline`, `updates`, `video`, and `icon`.
+The repos are: `Link-in-bio`, `Tip`, `banner`, `calc`, `check`, `css`, `js`, `media`, `midnight`, `privacy`, `resume`, `review`, `search`, `storyline`, `updates`, `video`, and `icon`.
 Copies of a project (forks) and read-only projects (archived repos) are left out.
 Every commit on the default branch is one entry: the repo name and the first line of the commit message. The commit time in Eastern Time sets the day and the minute block.
 

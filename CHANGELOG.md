@@ -4,6 +4,10 @@ Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-30
 
+### 16:05 ET
+
+- Remove map from the README repo list.
+
 ### 14:38 ET
 
 - Update the remaining jao.life titles, labels, and description text to use the GitHub Pages addresses, and bump the saved copy to `updates-page-v63`.
