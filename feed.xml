@@ -5,7 +5,119 @@
     <link>https://john0ogletree.github.io/updates/</link>
     <description>What changed on john0ogletree.github.io and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 14:40:00 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 16:08:00 -0500</lastBuildDate>
+    <item>
+      <title>css: Remove the map styles and Leaflet images</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1608-css-ba52cfa</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1608-css-ba52cfa</guid>
+      <pubDate>Wed, 30 Dec 2026 16:08:00 -0500</pubDate>
+      <description>• [css] Remove the map styles and Leaflet images — https://github.com/john0ogletree/css/commit/ba52cfa6139f643ddad4265ee95cf9a556627dba</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Remove the map links, sitemap entry, and README entry</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1608-link-in-bio-77f7baf</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1608-link-in-bio-77f7baf</guid>
+      <pubDate>Wed, 30 Dec 2026 16:08:00 -0500</pubDate>
+      <description>• [Link-in-bio] Remove the map links, sitemap entry, and README entry — https://github.com/john0ogletree/Link-in-bio/commit/77f7bafa23cecd94bef4db4f3c4c7fcc1fb9a1df</description>
+    </item>
+    <item>
+      <title>privacy: Remove the map link and policy section</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1608-privacy-a6d79eb</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1608-privacy-a6d79eb</guid>
+      <pubDate>Wed, 30 Dec 2026 16:08:00 -0500</pubDate>
+      <description>• [privacy] Remove the map link and policy section — https://github.com/john0ogletree/privacy/commit/a6d79eb7bb6fc953c8487978cd32cd9f84783edf</description>
+    </item>
+    <item>
+      <title>updates: Remove map from the README repo list</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1608-updates-d3e9ec0</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1608-updates-d3e9ec0</guid>
+      <pubDate>Wed, 30 Dec 2026 16:08:00 -0500</pubDate>
+      <description>• [updates] Remove map from the README repo list — https://github.com/john0ogletree/updates/commit/d3e9ec0e1891486c44b286cb7dd10517791f32ff</description>
+    </item>
+    <item>
+      <title>css: Note the Leaflet images folder in the README</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1602-css-020724d</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1602-css-020724d</guid>
+      <pubDate>Wed, 30 Dec 2026 16:02:00 -0500</pubDate>
+      <description>• [css] Note the Leaflet images folder in the README — https://github.com/john0ogletree/css/commit/020724d4623d889301009aaf2ce55fe7c4c5d15c</description>
+    </item>
+    <item>
+      <title>css: Add the missing Leaflet layer and marker images</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1556-css-342c51e</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1556-css-342c51e</guid>
+      <pubDate>Wed, 30 Dec 2026 15:56:00 -0500</pubDate>
+      <description>• [css] Add the missing Leaflet layer and marker images — https://github.com/john0ogletree/css/commit/342c51e98a5e6b11e55e356f30ac61d75b124b3b</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Update Bluesky profile links to the new handle</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1535-link-in-bio-4e61d8e</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1535-link-in-bio-4e61d8e</guid>
+      <pubDate>Wed, 30 Dec 2026 15:35:00 -0500</pubDate>
+      <description>• [Link-in-bio] Update Bluesky profile links to the new handle — https://github.com/john0ogletree/Link-in-bio/commit/4e61d8eaafa183c186ac856419a607bb43848345</description>
+    </item>
+    <item>
+      <title>resume: Update Bluesky profile links to the new handle</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1535-resume-6ababc0</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1535-resume-6ababc0</guid>
+      <pubDate>Wed, 30 Dec 2026 15:35:00 -0500</pubDate>
+      <description>• [resume] Update Bluesky profile links to the new handle — https://github.com/john0ogletree/resume/commit/6ababc0b07e7fff414769844038fb5606ffd1f19</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Add the icon, map, and search pages to the root sitemap</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1525-link-in-bio-2c3d153</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1525-link-in-bio-2c3d153</guid>
+      <pubDate>Wed, 30 Dec 2026 15:25:00 -0500</pubDate>
+      <description>• [Link-in-bio] Add the icon, map, and search pages to the root sitemap — https://github.com/john0ogletree/Link-in-bio/commit/2c3d153b6fa2cd87f0ee75d6f9c6b452b9d2fef3</description>
+    </item>
+    <item>
+      <title>media: Update remaining jao.life code comments to GitHub Pages addresses</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1501-media-ac46918</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1501-media-ac46918</guid>
+      <pubDate>Wed, 30 Dec 2026 15:01:00 -0500</pubDate>
+      <description>• [media] Update remaining jao.life code comments to GitHub Pages addresses — https://github.com/john0ogletree/media/commit/ac46918a416114cc6479042816ed7463d55ffce0</description>
+    </item>
+    <item>
+      <title>icon: Update remaining jao.life code comments to GitHub Pages addresses</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1501-icon-1d21468</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1501-icon-1d21468</guid>
+      <pubDate>Wed, 30 Dec 2026 15:01:00 -0500</pubDate>
+      <description>• [icon] Update remaining jao.life code comments to GitHub Pages addresses — https://github.com/john0ogletree/icon/commit/1d21468cf59f07df10dfbedc2045597e29eb2d0a</description>
+    </item>
+    <item>
+      <title>review: Update remaining jao.life code comments to GitHub Pages addresses</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1501-review-7bb2d93</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1501-review-7bb2d93</guid>
+      <pubDate>Wed, 30 Dec 2026 15:01:00 -0500</pubDate>
+      <description>• [review] Update remaining jao.life code comments to GitHub Pages addresses — https://github.com/john0ogletree/review/commit/7bb2d93ef54d0d1526810aa4d52c59985d1593e5</description>
+    </item>
+    <item>
+      <title>Tip: Update remaining jao.life code comments to GitHub Pages addresses</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1501-tip-8e71149</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1501-tip-8e71149</guid>
+      <pubDate>Wed, 30 Dec 2026 15:01:00 -0500</pubDate>
+      <description>• [Tip] Update remaining jao.life code comments to GitHub Pages addresses — https://github.com/john0ogletree/Tip/commit/8e711494bf3556298a699c86ba37d8de97076ee3</description>
+    </item>
+    <item>
+      <title>banner: Update remaining jao.life code comments to GitHub Pages addresses</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1501-banner-ed13347</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1501-banner-ed13347</guid>
+      <pubDate>Wed, 30 Dec 2026 15:01:00 -0500</pubDate>
+      <description>• [banner] Update remaining jao.life code comments to GitHub Pages addresses — https://github.com/john0ogletree/banner/commit/ed133478bdd112ea63813c19f7e92a89a0896256</description>
+    </item>
+    <item>
+      <title>js: Update remaining jao.life code comments to GitHub Pages addresses</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1501-js-5d61a08</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1501-js-5d61a08</guid>
+      <pubDate>Wed, 30 Dec 2026 15:01:00 -0500</pubDate>
+      <description>• [js] Update remaining jao.life code comments to GitHub Pages addresses — https://github.com/john0ogletree/js/commit/5d61a08987ea7bc61942cb63bf29dc1333e497bc</description>
+    </item>
+    <item>
+      <title>css: Update remaining jao.life code comments to GitHub Pages addresses</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-30-1501-css-3751959</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1501-css-3751959</guid>
+      <pubDate>Wed, 30 Dec 2026 15:01:00 -0500</pubDate>
+      <description>• [css] Update remaining jao.life code comments to GitHub Pages addresses — https://github.com/john0ogletree/css/commit/37519591072a409aeb2c2e4f02df5d36952d240e</description>
+    </item>
     <item>
       <title>banner: Update remaining jao.life text to GitHub Pages addresses</title>
       <link>https://john0ogletree.github.io/updates/#2026-12-30-1440-banner-d5f6ac7</link>
@@ -54,13 +166,6 @@
       <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1440-link-in-bio-709a6d4</guid>
       <pubDate>Wed, 30 Dec 2026 14:40:00 -0500</pubDate>
       <description>• [Link-in-bio] Update remaining jao.life text to GitHub Pages addresses — https://github.com/john0ogletree/Link-in-bio/commit/709a6d45673356c2b6446f019a059fc729f40634</description>
-    </item>
-    <item>
-      <title>map: Update remaining jao.life text to GitHub Pages addresses</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1440-map-55d4242</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1440-map-55d4242</guid>
-      <pubDate>Wed, 30 Dec 2026 14:40:00 -0500</pubDate>
-      <description>• [map] Update remaining jao.life text to GitHub Pages addresses — https://github.com/john0ogletree/map/commit/55d42422994bb18b8a481bcb542f68700a103490</description>
     </item>
     <item>
       <title>media: Update remaining jao.life text to GitHub Pages addresses</title>
@@ -166,13 +271,6 @@
       <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1353-link-in-bio-8ed8f3d</guid>
       <pubDate>Wed, 30 Dec 2026 13:53:00 -0500</pubDate>
       <description>• [Link-in-bio] Move all sites from jao.life to GitHub Pages — https://github.com/john0ogletree/Link-in-bio/commit/8ed8f3dbe1e78aa4f33e530f5ca79469c261b211</description>
-    </item>
-    <item>
-      <title>map: Move map to GitHub Pages</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1353-map-12a610c</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1353-map-12a610c</guid>
-      <pubDate>Wed, 30 Dec 2026 13:53:00 -0500</pubDate>
-      <description>• [map] Move map to GitHub Pages — https://github.com/john0ogletree/map/commit/12a610c67f055f8ee07c73b3682da9e84a4dde4d</description>
     </item>
     <item>
       <title>search: Move search to GitHub Pages</title>
@@ -364,13 +462,6 @@
       <description>• [updates] Load icons from icon.jao.life, allow it in img-src, bump cache — https://github.com/john0ogletree/updates/commit/bd0fa233d221afed80b226baff68db04d063218a</description>
     </item>
     <item>
-      <title>map: Load map icons from icon.jao.life and allow it in img-src</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1250-map-f99ee1c</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1250-map-f99ee1c</guid>
-      <pubDate>Wed, 30 Dec 2026 12:50:00 -0500</pubDate>
-      <description>• [map] Load map icons from icon.jao.life and allow it in img-src — https://github.com/john0ogletree/map/commit/f99ee1cb618a8fe424653fa77eef56100b8304c7</description>
-    </item>
-    <item>
       <title>Tip: Load icons from icon.jao.life and allow it in img-src</title>
       <link>https://john0ogletree.github.io/updates/#2026-12-30-1250-tip-3c06f93</link>
       <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1250-tip-3c06f93</guid>
@@ -439,97 +530,6 @@
       <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1220-banner-e8ff92a</guid>
       <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
       <description>• [banner] Replace utility classes with semantic component classes — https://github.com/john0ogletree/banner/commit/e8ff92ae121d368397f481bfeafcc9534ff34625</description>
-    </item>
-    <item>
-      <title>review: Replace utility classes with semantic names and bump cache</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1220-review-3338eee</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1220-review-3338eee</guid>
-      <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
-      <description>• [review] Replace utility classes with semantic names and bump cache — https://github.com/john0ogletree/review/commit/3338eee14d5387bc26ad7fae76ca2a610a8e665b</description>
-    </item>
-    <item>
-      <title>midnight: Replace utility classes with semantic names and bump cache</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1220-midnight-e1fe135</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1220-midnight-e1fe135</guid>
-      <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
-      <description>• [midnight] Replace utility classes with semantic names and bump cache — https://github.com/john0ogletree/midnight/commit/e1fe1350407bbdb09f67b8be202d83c01326df51</description>
-    </item>
-    <item>
-      <title>video: Replace utility classes with semantic names and bump cache</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1220-video-7e1a673</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1220-video-7e1a673</guid>
-      <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
-      <description>• [video] Replace utility classes with semantic names and bump cache — https://github.com/john0ogletree/video/commit/7e1a6731f951513d98dbcb309eb5aa0ef33db2e1</description>
-    </item>
-    <item>
-      <title>storyline: Replace utility classes with semantic names, load kernel v14, bump cache</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1220-storyline-057cf9d</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1220-storyline-057cf9d</guid>
-      <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
-      <description>• [storyline] Replace utility classes with semantic names, load kernel v14, bump cache — https://github.com/john0ogletree/storyline/commit/057cf9da289587f1cc52df0a2afa33199ed419b9</description>
-    </item>
-    <item>
-      <title>resume: Replace utility classes with semantic names and bump cache</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1220-resume-a9f5ee0</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1220-resume-a9f5ee0</guid>
-      <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
-      <description>• [resume] Replace utility classes with semantic names and bump cache — https://github.com/john0ogletree/resume/commit/a9f5ee0624eb8b06606e33e56cb7f5f3cb10fba7</description>
-    </item>
-    <item>
-      <title>privacy: Replace utility classes with semantic names and bump cache</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1220-privacy-28a04dd</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1220-privacy-28a04dd</guid>
-      <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
-      <description>• [privacy] Replace utility classes with semantic names and bump cache — https://github.com/john0ogletree/privacy/commit/28a04ddacfe64aba2d6614cc6329b3f70011cb92</description>
-    </item>
-    <item>
-      <title>check: Replace utility classes with semantic names and bump cache</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1220-check-7105c30</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1220-check-7105c30</guid>
-      <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
-      <description>• [check] Replace utility classes with semantic names and bump cache — https://github.com/john0ogletree/check/commit/7105c303c9bffa5047fa98f663815c3bd1f7c35a</description>
-    </item>
-    <item>
-      <title>calc: Replace utility classes with semantic names and bump cache</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1220-calc-9a48ae5</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1220-calc-9a48ae5</guid>
-      <pubDate>Wed, 30 Dec 2026 12:20:00 -0500</pubDate>
-      <description>• [calc] Replace utility classes with semantic names and bump cache — https://github.com/john0ogletree/calc/commit/9a48ae5e89f416db753c622a6aaf1186c9c3158f</description>
-    </item>
-    <item>
-      <title>css: Remove utility classes and rules; use semantic component styles</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1219-css-238530a</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1219-css-238530a</guid>
-      <pubDate>Wed, 30 Dec 2026 12:19:00 -0500</pubDate>
-      <description>• [css] Remove utility classes and rules; use semantic component styles — https://github.com/john0ogletree/css/commit/238530af8b9d1f5c74af793f471ac4d327c7c79b</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Replace utility classes with semantic names across the site and style sheets</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1219-link-in-bio-ad8ae95</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1219-link-in-bio-ad8ae95</guid>
-      <pubDate>Wed, 30 Dec 2026 12:19:00 -0500</pubDate>
-      <description>• [Link-in-bio] Replace utility classes with semantic names across the site and style sheets — https://github.com/john0ogletree/Link-in-bio/commit/ad8ae9593c36cfb753d2bffccef3f1d6ea4731cf</description>
-    </item>
-    <item>
-      <title>video: Drop unsafe-inline and css.jao.life connect from CSP; move inline styles to video.css</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1119-video-b18b287</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1119-video-b18b287</guid>
-      <pubDate>Wed, 30 Dec 2026 11:19:00 -0500</pubDate>
-      <description>• [video] Drop unsafe-inline and css.jao.life connect from CSP; move inline styles to video.css — https://github.com/john0ogletree/video/commit/b18b2874c8363bec246d61004fb7070e820371a7</description>
-    </item>
-    <item>
-      <title>css: Add use-pre and copy-status classes to video.css</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1119-css-762fa1c</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1119-css-762fa1c</guid>
-      <pubDate>Wed, 30 Dec 2026 11:19:00 -0500</pubDate>
-      <description>• [css] Add use-pre and copy-status classes to video.css — https://github.com/john0ogletree/css/commit/762fa1c9c1dbcd060ab8154086df8f4b3394fe0e</description>
-    </item>
-    <item>
-      <title>video: Link player.css in the Use it snippet instead of embedding styles</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1054-video-a018dec</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1054-video-a018dec</guid>
-      <pubDate>Wed, 30 Dec 2026 10:54:00 -0500</pubDate>
-      <description>• [video] Link player.css in the Use it snippet instead of embedding styles — https://github.com/john0ogletree/video/commit/a018dec834a72108aa4e3fe59a691ff16e4e3929</description>
     </item>
   </channel>
 </rss>
