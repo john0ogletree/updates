@@ -2,8 +2,9 @@
 // so the site opens with no network. The network answers first when there is
 // one, and a changed page shows on the next visit.
 
-const CACHE = 'updates-page-v55';
+const CACHE = 'updates-page-v56';
 const CSS = 'https://css.jao.life/kernel.css';
+const PAGE_CSS = 'https://css.jao.life/updates.css';
 const SITE = 'https://js.jao.life/site.js?v=1';
 const FILES = ['./', './index.html', './feed.xml'];
 
@@ -14,7 +15,7 @@ self.addEventListener('install', (event) => {
     // Keep the shared stylesheet and helper script too, so the page keeps
     // its look and theme switch offline. An opaque answer is enough; a
     // failure here does not stop the page cache.
-    for (const url of [CSS, SITE]) {
+    for (const url of [CSS, PAGE_CSS, SITE]) {
       try {
         const shared = await fetch(url, { mode: 'no-cors', cache: 'no-cache' });
         if (shared.ok || shared.type === 'opaque') await cache.put(url, shared);
@@ -38,7 +39,7 @@ self.addEventListener('fetch', (event) => {
   const request = event.request;
   if (request.method !== 'GET') return;
 
-  const shared = request.url === CSS || request.url === SITE;
+  const shared = request.url === CSS || request.url === PAGE_CSS || request.url === SITE;
   const network = shared
     ? fetch(request, { cache: 'no-cache' })
     : fetch(request);

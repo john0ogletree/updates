@@ -4,6 +4,10 @@ Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-30
 
+### 10:01 ET
+
+- Load the page style sheet `updates.css` from `css.jao.life` after `kernel.css`, keep it in the service worker, and bump the saved copy to `updates-page-v56`.
+
 ### 09:03 ET
 
 - Restore the regular updates page, builder script and cache name used with the regular style sheet, so the next sync builds the utility-free markup.
