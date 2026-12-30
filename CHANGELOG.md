@@ -4,6 +4,10 @@ Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-30
 
+### 14:38 ET
+
+- Update the remaining jao.life titles, labels, and description text to use the GitHub Pages addresses, and bump the saved copy to `updates-page-v63`.
+
 ### 13:51 ET
 
 - Move the updates page and feed to `https://john0ogletree.github.io/updates/`, update the generator addresses, remove the custom domain and CNAME file, and bump the saved copy to `updates-page-v62`.

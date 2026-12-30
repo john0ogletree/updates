@@ -1,7 +1,7 @@
 {
-  "name": "Updates — jao.life",
+  "name": "Updates — john0ogletree.github.io/updates",
   "short_name": "Updates",
-  "description": "What changed on jao.life and its sites, newest first.",
+  "description": "What changed on john0ogletree.github.io and its sites, newest first.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

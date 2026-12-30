@@ -302,9 +302,9 @@ def render_feed(entries):
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<rss version="2.0">',
         "  <channel>",
-        "    <title>jao.life updates</title>",
+        "    <title>Updates — john0ogletree.github.io/updates</title>",
         "    <link>https://john0ogletree.github.io/updates/</link>",
-        "    <description>What changed on jao.life and its sites, newest first.</description>",
+        "    <description>What changed on john0ogletree.github.io and its sites, newest first.</description>",
         "    <language>en</language>",
         f"    <lastBuildDate>{esc_xml(rss_date(latest[0]['et']))}</lastBuildDate>",
     ]
