@@ -35,6 +35,7 @@ The RSS feed lists the newest 75 commits, newest first. Each item has the repo n
 
 `scripts/build_updates.py` reads the commit history of every repo of the owner through GitHub's data service (the GitHub API).
 The repos are: `Link-in-bio`, `Tip`, `banner`, `calc`, `check`, `css`, `js`, `media`, `midnight`, `privacy`, `resume`, `review`, `search`, `storyline`, `updates`, `video`, and `icon`.
+The single-image repos are: `calc-og`, `calc-screenshot-phone`, `calc-screenshot-wide`, `check-og`, `check-screenshot-phone`, `check-screenshot-wide`, `jao-og`, `jao-phones`, `jao-phones-android`, `jao-screenshot-phone`, `jao-screenshot-wide`, `midnight-og`, `midnight-screenshot-phone`, `midnight-screenshot-wide`, `og`, `privacy-og`, `privacy-screenshot-phone`, `privacy-screenshot-wide`, `resume-og`, `resume-phones`, `resume-phones-android`, `resume-print-a4`, `resume-print-head`, `resume-screenshot-phone`, `resume-screenshot-wide`, `review-avengers-doomsday`, `review-frasier`, `review-og`, `screenshot-phone`, `screenshot-wide`, `storyline-og`, `storyline-screenshot-phone`, `storyline-screenshot-wide`, `tip-og`, `video-og`.
 Copies of a project (forks) and read-only projects (archived repos) are left out.
 Every commit on the default branch is one entry: the repo name and the first line of the commit message. The commit time in Eastern Time sets the day and the minute block.
 
@@ -59,9 +60,9 @@ The only saved choice is the theme, kept in this browser only, in local storage 
 
 The page shows a work-in-progress notice under the links and above the entries. It also shows a line in the footer.
 The footer has an About this site note, the updated date, links to `john0ogletree.github.io/Link-in-bio`, the RSS feed, and the privacy policy, and the **Auto / Light / Dark** theme switch from `john0ogletree.github.io/js/site.js?v=1`.
-A service worker keeps the page, the RSS feed, the shared style sheets, and the shared helper script for offline use in the saved copy `updates-page-v64`. The update script changes that name when the page or feed changes.
+A service worker keeps the page, the RSS feed, the shared style sheets, and the shared helper script for offline use in the saved copy `updates-page-v65`. The update script changes that name when the page or feed changes.
 
-The tab icon and home-screen icons are in the `icon` repo at `john0ogletree.github.io/icon/jao/`. The share card is in the `media` repo at `john0ogletree.github.io/media/jao/`.
+The tab icon and home-screen icons are in the `icon` repo at `john0ogletree.github.io/icon/jao/`. The share card is in the `jao-og` repo at `john0ogletree.github.io/jao-og/og.png`.
 The tab icon follows the light or dark setting of the device. The home-screen icons stay black on white.
 
 ## Screen sizes
@@ -72,7 +73,7 @@ The page is one centered column. Text stays at 12 px or larger, links are at lea
 
 - `index.html` — the updates page, built by the sync script.
 - `feed.xml` — the RSS feed, built by the sync script. It keeps the newest 75 commits, newest first.
-- `sw.js` — keeps the page, the feed, and the shared files for offline use. The saved copy is named `updates-page-v64`. The update script changes that name when the content changes.
+- `sw.js` — keeps the page, the feed, and the shared files for offline use. The saved copy is named `updates-page-v65`. The update script changes that name when the content changes.
 - `scripts/build_updates.py` — builds the page entries, feed, footer date, and saved copy name from the commit history of the repos.
 - `.github/workflows/sync-updates.yml` — runs the sync on a dispatch, a push, a schedule, and by hand. Then it commits the built files.
 - `manifest.webmanifest` — the web manifest. It gives the site its name, colours, and icons for the home screen.

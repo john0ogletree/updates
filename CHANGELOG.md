@@ -4,6 +4,10 @@ Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-30
 
+### 16:31 ET
+
+- Point the page share card at the `jao-og` repo, list the single-image repos in README, and bump the page cache to `updates-page-v65`.
+
 ### 16:05 ET
 
 - Remove map from the README repo list.
