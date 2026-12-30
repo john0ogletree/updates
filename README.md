@@ -59,7 +59,7 @@ The only saved choice is the theme, kept in this browser only, in local storage 
 
 The page shows a work-in-progress notice under the links and above the entries. It also shows a line in the footer.
 The footer has an About this site note, the updated date, links to `jao.life`, the RSS feed, and the privacy policy, and the **Auto / Light / Dark** theme switch from `js.jao.life/site.js?v=1`.
-A service worker keeps the page, the RSS feed, the shared style sheets, and the shared helper script for offline use in the saved copy `updates-page-v56`. The update script changes that name when the page or feed changes.
+A service worker keeps the page, the RSS feed, the shared style sheets, and the shared helper script for offline use in the saved copy `updates-page-v57`. The update script changes that name when the page or feed changes.
 
 The tab icon, home-screen icons, and share card are in the `media` repo at `media.jao.life/jao/`.
 The tab icon follows the light or dark setting of the device. The home-screen icons stay black on white.
@@ -72,7 +72,7 @@ The page is one centered column. Text stays at 12 px or larger, links are at lea
 
 - `index.html` — the updates page, built by the sync script.
 - `feed.xml` — the RSS feed, built by the sync script. It keeps the newest 75 commits, newest first.
-- `sw.js` — keeps the page, the feed, and the shared files for offline use. The saved copy is named `updates-page-v56`. The update script changes that name when the content changes.
+- `sw.js` — keeps the page, the feed, and the shared files for offline use. The saved copy is named `updates-page-v57`. The update script changes that name when the content changes.
 - `scripts/build_updates.py` — builds the page entries, feed, footer date, and saved copy name from the commit history of the repos.
 - `.github/workflows/sync-updates.yml` — runs the sync on a dispatch, a push, a schedule, and by hand. Then it commits the built files.
 - `manifest.webmanifest` — the web manifest. It gives the site its name, colours, and icons for the home screen.
