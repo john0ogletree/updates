@@ -4,6 +4,9 @@ Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-30
 
+### 12:47 ET
+
+- Load icons from `icon.jao.life`, allow `icon.jao.life` in the content security policy image list, and bump the saved copy to `updates-page-v59`.
 ### 12:18 ET
 
 - Bump the saved copy to `updates-page-v57` so the page picks up the semantic style sheets.
