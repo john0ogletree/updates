@@ -4,6 +4,10 @@ Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-30
 
+### 12:18 ET
+
+- Bump the saved copy to `updates-page-v57` so the page picks up the semantic style sheets.
+
 ### 10:01 ET
 
 - Load the page style sheet `updates.css` from `css.jao.life` after `kernel.css`, keep it in the service worker, and bump the saved copy to `updates-page-v56`.
