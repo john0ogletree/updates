@@ -42,6 +42,13 @@
       <description>• [js] Convert defined classes to utility classes — https://github.com/john0ogletree/js/commit/040bc88009e31aea8b130c640c0be58f9501c425</description>
     </item>
     <item>
+      <title>Link-in-bio: Make kernel.css utility-only across the sites</title>
+      <link>https://updates.jao.life/#2026-12-29-1840-link-in-bio-9ae0f06</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-link-in-bio-9ae0f06</guid>
+      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
+      <description>• [Link-in-bio] Make kernel.css utility-only across the sites — https://github.com/john0ogletree/Link-in-bio/commit/9ae0f06765714db80c082907277cf73ecb09f261</description>
+    </item>
+    <item>
       <title>media: Convert defined classes to utility classes</title>
       <link>https://updates.jao.life/#2026-12-29-1840-media-faa0efe</link>
       <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-media-faa0efe</guid>
@@ -523,13 +530,6 @@
       <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1326-tip-54a884e</guid>
       <pubDate>Mon, 28 Dec 2026 13:26:00 -0500</pubDate>
       <description>• [Tip] Rewrite READMEs in plain language — https://github.com/john0ogletree/Tip/commit/54a884e4e3a9d3f428c459995e0fce373e0f7fd3</description>
-    </item>
-    <item>
-      <title>updates: Rewrite READMEs in plain language</title>
-      <link>https://updates.jao.life/#2026-12-28-1326-updates-c348345</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1326-updates-c348345</guid>
-      <pubDate>Mon, 28 Dec 2026 13:26:00 -0500</pubDate>
-      <description>• [updates] Rewrite READMEs in plain language — https://github.com/john0ogletree/updates/commit/c348345cf4d5581b1edc52413fb0a5208070989c</description>
     </item>
   </channel>
 </rss>
