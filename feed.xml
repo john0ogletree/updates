@@ -5,119 +5,7 @@
     <link>https://updates.jao.life/</link>
     <description>What changed on jao.life and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 18:40:00 -0500</lastBuildDate>
-    <item>
-      <title>banner: Convert defined classes to utility classes</title>
-      <link>https://updates.jao.life/#2026-12-29-1840-banner-af55a6e</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-banner-af55a6e</guid>
-      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
-      <description>• [banner] Convert defined classes to utility classes — https://github.com/john0ogletree/banner/commit/af55a6e3f808afc268cd83a2309365a17d65f6b1</description>
-    </item>
-    <item>
-      <title>calc: Convert defined classes to utility classes</title>
-      <link>https://updates.jao.life/#2026-12-29-1840-calc-473e919</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-calc-473e919</guid>
-      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
-      <description>• [calc] Convert defined classes to utility classes — https://github.com/john0ogletree/calc/commit/473e9197c1a5da829cea8e6098e9aeb34a7e9305</description>
-    </item>
-    <item>
-      <title>check: Convert defined classes to utility classes</title>
-      <link>https://updates.jao.life/#2026-12-29-1840-check-da8aabf</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-check-da8aabf</guid>
-      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
-      <description>• [check] Convert defined classes to utility classes — https://github.com/john0ogletree/check/commit/da8aabfb56ad845a5337f710c9a932df83b52f29</description>
-    </item>
-    <item>
-      <title>css: Convert defined classes to utility classes</title>
-      <link>https://updates.jao.life/#2026-12-29-1840-css-9819473</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-css-9819473</guid>
-      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
-      <description>• [css] Convert defined classes to utility classes — https://github.com/john0ogletree/css/commit/98194734141612ba4c6aeaca20ae988a8eee2d76</description>
-    </item>
-    <item>
-      <title>js: Convert defined classes to utility classes</title>
-      <link>https://updates.jao.life/#2026-12-29-1840-js-040bc88</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-js-040bc88</guid>
-      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
-      <description>• [js] Convert defined classes to utility classes — https://github.com/john0ogletree/js/commit/040bc88009e31aea8b130c640c0be58f9501c425</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Make kernel.css utility-only across the sites</title>
-      <link>https://updates.jao.life/#2026-12-29-1840-link-in-bio-9ae0f06</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-link-in-bio-9ae0f06</guid>
-      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
-      <description>• [Link-in-bio] Make kernel.css utility-only across the sites — https://github.com/john0ogletree/Link-in-bio/commit/9ae0f06765714db80c082907277cf73ecb09f261</description>
-    </item>
-    <item>
-      <title>media: Convert defined classes to utility classes</title>
-      <link>https://updates.jao.life/#2026-12-29-1840-media-faa0efe</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-media-faa0efe</guid>
-      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
-      <description>• [media] Convert defined classes to utility classes — https://github.com/john0ogletree/media/commit/faa0efebe6a9ef33912cb663039a9b1e0c209635</description>
-    </item>
-    <item>
-      <title>midnight: Convert defined classes to utility classes</title>
-      <link>https://updates.jao.life/#2026-12-29-1840-midnight-a32d9a0</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-midnight-a32d9a0</guid>
-      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
-      <description>• [midnight] Convert defined classes to utility classes — https://github.com/john0ogletree/midnight/commit/a32d9a0dd3ed0a9abd3611294eb94bdb8548a32b</description>
-    </item>
-    <item>
-      <title>privacy: Convert defined classes to utility classes</title>
-      <link>https://updates.jao.life/#2026-12-29-1840-privacy-7f5a9be</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-privacy-7f5a9be</guid>
-      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
-      <description>• [privacy] Convert defined classes to utility classes — https://github.com/john0ogletree/privacy/commit/7f5a9bee3392caa151004765a45258c6992be25c</description>
-    </item>
-    <item>
-      <title>resume: Convert defined classes to utility classes</title>
-      <link>https://updates.jao.life/#2026-12-29-1840-resume-248407b</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-resume-248407b</guid>
-      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
-      <description>• [resume] Convert defined classes to utility classes — https://github.com/john0ogletree/resume/commit/248407b077ec70f93c67de82d45d784ead55803e</description>
-    </item>
-    <item>
-      <title>review: Convert defined classes to utility classes</title>
-      <link>https://updates.jao.life/#2026-12-29-1840-review-a967300</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-review-a967300</guid>
-      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
-      <description>• [review] Convert defined classes to utility classes — https://github.com/john0ogletree/review/commit/a9673002de3803da3c47b88c3a60f100f6b40615</description>
-    </item>
-    <item>
-      <title>search: Convert defined classes to utility classes</title>
-      <link>https://updates.jao.life/#2026-12-29-1840-search-8ca1ec4</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-search-8ca1ec4</guid>
-      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
-      <description>• [search] Convert defined classes to utility classes — https://github.com/john0ogletree/search/commit/8ca1ec4d1f517baaff6c0ea84fd51c81c6ccfff1</description>
-    </item>
-    <item>
-      <title>storyline: Convert defined classes to utility classes</title>
-      <link>https://updates.jao.life/#2026-12-29-1840-storyline-e15de6a</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-storyline-e15de6a</guid>
-      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
-      <description>• [storyline] Convert defined classes to utility classes — https://github.com/john0ogletree/storyline/commit/e15de6a7ce0a3b5fcb301a5a2047bc6dc35501c4</description>
-    </item>
-    <item>
-      <title>Tip: Convert defined classes to utility classes</title>
-      <link>https://updates.jao.life/#2026-12-29-1840-tip-5b6bab0</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-tip-5b6bab0</guid>
-      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
-      <description>• [Tip] Convert defined classes to utility classes — https://github.com/john0ogletree/Tip/commit/5b6bab0db24605f05c942629c501b197ad4ba3d5</description>
-    </item>
-    <item>
-      <title>updates: Convert defined classes to utility classes</title>
-      <link>https://updates.jao.life/#2026-12-29-1840-updates-b3fe02c</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-updates-b3fe02c</guid>
-      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
-      <description>• [updates] Convert defined classes to utility classes — https://github.com/john0ogletree/updates/commit/b3fe02ce92aec308e9bf0741b6d28d811f2a3291</description>
-    </item>
-    <item>
-      <title>video: Convert defined classes to utility classes</title>
-      <link>https://updates.jao.life/#2026-12-29-1840-video-3d5f941</link>
-      <guid isPermaLink="true">https://updates.jao.life/#2026-12-29-1840-video-3d5f941</guid>
-      <pubDate>Tue, 29 Dec 2026 18:40:00 -0500</pubDate>
-      <description>• [video] Convert defined classes to utility classes — https://github.com/john0ogletree/video/commit/3d5f94121af6149d1812d5f11fbec601fcb8646c</description>
-    </item>
+    <lastBuildDate>Tue, 29 Dec 2026 05:08:00 -0500</lastBuildDate>
     <item>
       <title>storyline: Remove the rest of the character limits in Storyline</title>
       <link>https://updates.jao.life/#2026-12-29-0508-storyline-9a95c1c</link>
@@ -530,6 +418,118 @@
       <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1326-tip-54a884e</guid>
       <pubDate>Mon, 28 Dec 2026 13:26:00 -0500</pubDate>
       <description>• [Tip] Rewrite READMEs in plain language — https://github.com/john0ogletree/Tip/commit/54a884e4e3a9d3f428c459995e0fce373e0f7fd3</description>
+    </item>
+    <item>
+      <title>updates: Rewrite READMEs in plain language</title>
+      <link>https://updates.jao.life/#2026-12-28-1326-updates-c348345</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1326-updates-c348345</guid>
+      <pubDate>Mon, 28 Dec 2026 13:26:00 -0500</pubDate>
+      <description>• [updates] Rewrite READMEs in plain language — https://github.com/john0ogletree/updates/commit/c348345cf4d5581b1edc52413fb0a5208070989c</description>
+    </item>
+    <item>
+      <title>video: Rewrite READMEs in plain language</title>
+      <link>https://updates.jao.life/#2026-12-28-1326-video-b3761bc</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-28-1326-video-b3761bc</guid>
+      <pubDate>Mon, 28 Dec 2026 13:26:00 -0500</pubDate>
+      <description>• [video] Rewrite READMEs in plain language — https://github.com/john0ogletree/video/commit/b3761bc3fe8e8ee585feebb81b21000ee6882fd0</description>
+    </item>
+    <item>
+      <title>search: Cache all posters during the first service worker install</title>
+      <link>https://updates.jao.life/#2026-12-27-1743-search-ad8c9d6</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1743-search-ad8c9d6</guid>
+      <pubDate>Sun, 27 Dec 2026 17:43:00 -0500</pubDate>
+      <description>• [search] Cache all posters during the first service worker install — https://github.com/john0ogletree/search/commit/ad8c9d6adff9098fa6fe8565ee888ed032a652a2</description>
+    </item>
+    <item>
+      <title>search: Convert catalog posters to WebP to reduce size by 71 percent</title>
+      <link>https://updates.jao.life/#2026-12-27-1735-search-6502991</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1735-search-6502991</guid>
+      <pubDate>Sun, 27 Dec 2026 17:35:00 -0500</pubDate>
+      <description>• [search] Convert catalog posters to WebP to reduce size by 71 percent — https://github.com/john0ogletree/search/commit/6502991ece6dce57edf85a332963122831ff0d9f</description>
+    </item>
+    <item>
+      <title>search: Add poster images to catalog cards and fix phone link wrapping</title>
+      <link>https://updates.jao.life/#2026-12-27-1730-search-be2c8b8</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1730-search-be2c8b8</guid>
+      <pubDate>Sun, 27 Dec 2026 17:30:00 -0500</pubDate>
+      <description>• [search] Add poster images to catalog cards and fix phone link wrapping — https://github.com/john0ogletree/search/commit/be2c8b8ee5482f46fdf1bff8c1304348ea5c3aa5</description>
+    </item>
+    <item>
+      <title>css: Add poster styles and improve small-screen card readability</title>
+      <link>https://updates.jao.life/#2026-12-27-1730-css-ff1a6ba</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1730-css-ff1a6ba</guid>
+      <pubDate>Sun, 27 Dec 2026 17:30:00 -0500</pubDate>
+      <description>• [css] Add poster styles and improve small-screen card readability — https://github.com/john0ogletree/css/commit/ff1a6ba2f6cf32d56e3cf4fc789e00f1c45c0a81</description>
+    </item>
+    <item>
+      <title>search: Remove the compact tip badge from the catalog page</title>
+      <link>https://updates.jao.life/#2026-12-27-1708-search-af4394b</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1708-search-af4394b</guid>
+      <pubDate>Sun, 27 Dec 2026 17:08:00 -0500</pubDate>
+      <description>• [search] Remove the compact tip badge from the catalog page — https://github.com/john0ogletree/search/commit/af4394bc7d53d995f4fd74856684639986efd216</description>
+    </item>
+    <item>
+      <title>css: Style the catalog pager controls</title>
+      <link>https://updates.jao.life/#2026-12-27-1703-css-659891f</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1703-css-659891f</guid>
+      <pubDate>Sun, 27 Dec 2026 17:03:00 -0500</pubDate>
+      <description>• [css] Style the catalog pager controls — https://github.com/john0ogletree/css/commit/659891f2eba825cf5521290fed75d459258adfaf</description>
+    </item>
+    <item>
+      <title>search: Add paging to the catalog with 16 cards per page</title>
+      <link>https://updates.jao.life/#2026-12-27-1703-search-340edc5</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1703-search-340edc5</guid>
+      <pubDate>Sun, 27 Dec 2026 17:03:00 -0500</pubDate>
+      <description>• [search] Add paging to the catalog with 16 cards per page — https://github.com/john0ogletree/search/commit/340edc597bb864d11b3561218c424de798edb15f</description>
+    </item>
+    <item>
+      <title>search: Note the four-column catalog card grid in the README and changelog</title>
+      <link>https://updates.jao.life/#2026-12-27-1655-search-f637843</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1655-search-f637843</guid>
+      <pubDate>Sun, 27 Dec 2026 16:55:00 -0500</pubDate>
+      <description>• [search] Note the four-column catalog card grid in the README and changelog — https://github.com/john0ogletree/search/commit/f637843d3a3964e954597d7cebf0fd8045c05238</description>
+    </item>
+    <item>
+      <title>css: Put the catalog result cards in a four-column grid on all screen widths</title>
+      <link>https://updates.jao.life/#2026-12-27-1655-css-576e82e</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1655-css-576e82e</guid>
+      <pubDate>Sun, 27 Dec 2026 16:55:00 -0500</pubDate>
+      <description>• [css] Put the catalog result cards in a four-column grid on all screen widths — https://github.com/john0ogletree/css/commit/576e82ee88fb61feabb4d2f301955d1df039df61</description>
+    </item>
+    <item>
+      <title>search: Add the compact tip badge to the catalog page</title>
+      <link>https://updates.jao.life/#2026-12-27-1644-search-8d7a710</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1644-search-8d7a710</guid>
+      <pubDate>Sun, 27 Dec 2026 16:44:00 -0500</pubDate>
+      <description>• [search] Add the compact tip badge to the catalog page — https://github.com/john0ogletree/search/commit/8d7a710539aeeea365068b9d9fda726da3f00f12</description>
+    </item>
+    <item>
+      <title>search: Add 32 more 1980s, 1990s and 2000s TV shows to the catalog</title>
+      <link>https://updates.jao.life/#2026-12-27-1626-search-21a7000</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1626-search-21a7000</guid>
+      <pubDate>Sun, 27 Dec 2026 16:26:00 -0500</pubDate>
+      <description>• [search] Add 32 more 1980s, 1990s and 2000s TV shows to the catalog — https://github.com/john0ogletree/search/commit/21a700044ecf324b10f4ac6e1a2d346e3536caa3</description>
+    </item>
+    <item>
+      <title>search: Add 26 more 1980s and 1990s films and 30 more 1980s and 1990s songs to the catalog</title>
+      <link>https://updates.jao.life/#2026-12-27-1620-search-3b0497e</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1620-search-3b0497e</guid>
+      <pubDate>Sun, 27 Dec 2026 16:20:00 -0500</pubDate>
+      <description>• [search] Add 26 more 1980s and 1990s films and 30 more 1980s and 1990s songs to the catalog — https://github.com/john0ogletree/search/commit/3b0497ed44edb6af34a7061126978fdbef5b3ea4</description>
+    </item>
+    <item>
+      <title>search: Show the full catalog when the search box is empty</title>
+      <link>https://updates.jao.life/#2026-12-27-1613-search-bc705bd</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1613-search-bc705bd</guid>
+      <pubDate>Sun, 27 Dec 2026 16:13:00 -0500</pubDate>
+      <description>• [search] Show the full catalog when the search box is empty — https://github.com/john0ogletree/search/commit/bc705bd185d57904e5033d2e6dfd65eb823c0982</description>
+    </item>
+    <item>
+      <title>search: Rework the site into a catalog of links to IMDb, streaming, Wikipedia and trailers</title>
+      <link>https://updates.jao.life/#2026-12-27-1612-search-237cda5</link>
+      <guid isPermaLink="true">https://updates.jao.life/#2026-12-27-1612-search-237cda5</guid>
+      <pubDate>Sun, 27 Dec 2026 16:12:00 -0500</pubDate>
+      <description>• [search] Rework the site into a catalog of links to IMDb, streaming, Wikipedia and trailers — https://github.com/john0ogletree/search/commit/237cda5931498d6d854a3af90e80965b41ea594a</description>
     </item>
   </channel>
 </rss>

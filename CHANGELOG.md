@@ -2,6 +2,12 @@
 
 Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2026-12-30
+
+### 09:03 ET
+
+- Restore the regular updates page, builder script and cache name used with the regular style sheet, so the next sync builds the utility-free markup.
+
 ## 2026-12-29
 
 ### 18:06 ET
