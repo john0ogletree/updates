@@ -4,6 +4,10 @@ Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-31
 
+### 15:46 ET
+
+- Add the new `minesweeper` repo and the `minesweeper-og` picture repo to the README, and add the Minesweeper share card to `scripts/check_pictures.py`, now 36 pictures.
+
 ### 15:17 ET
 
 - Make the Updates page fill the screen width by dropping the 720 px width cap in `updates.css`, update the README, and bump the cache to `updates-page-v67`.

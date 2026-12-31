@@ -39,6 +39,7 @@ PICTURES = [
     ("midnight-og", "og.png"),
     ("midnight-screenshot-phone", "screenshot-phone.png"),
     ("midnight-screenshot-wide", "screenshot-wide.png"),
+    ("minesweeper-og", "og.png"),
     ("og", "og.png"),
     ("privacy-og", "og.png"),
     ("privacy-screenshot-phone", "screenshot-phone.png"),
