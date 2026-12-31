@@ -4,6 +4,10 @@ Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-31
 
+### 15:17 ET
+
+- Make the Updates page fill the screen width by dropping the 720 px width cap in `updates.css`, update the README, and bump the cache to `updates-page-v67`.
+
 ### 14:17 ET
 
 - Add `scripts/check_pictures.py` and a workflow step that checks the 35 single-image picture addresses on each sync run. The run fails if any picture does not answer with 200 and an image type. Update the README.

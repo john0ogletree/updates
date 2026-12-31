@@ -67,7 +67,7 @@ The tab icon follows the light or dark setting of the device. The home-screen ic
 
 ## Screen sizes
 
-The page is one centered column. Text stays at 12 px or larger, links are at least 44 px tall, and the page has no sideways scroll on phones.
+The page fills the screen at every width and has no column cap. Text stays at 12 px or larger, links are at least 44 px tall, and the page has no sideways scroll on phones.
 
 ## Files
 
