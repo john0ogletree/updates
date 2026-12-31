@@ -5,7 +5,84 @@
     <link>https://john0ogletree.github.io/updates/</link>
     <description>What changed on john0ogletree.github.io and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:19:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:20:00 -0500</lastBuildDate>
+    <item>
+      <title>updates: Make the Updates page fill the screen width</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-1520-updates-1aa0a88</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1520-updates-1aa0a88</guid>
+      <pubDate>Thu, 31 Dec 2026 15:20:00 -0500</pubDate>
+      <description>• [updates] Make the Updates page fill the screen width — https://github.com/john0ogletree/updates/commit/1aa0a88e5abdd7beeb84255fea21ddbbf6c65420</description>
+    </item>
+    <item>
+      <title>video: Make the video page fill the screen width</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-1520-video-5761a94</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1520-video-5761a94</guid>
+      <pubDate>Thu, 31 Dec 2026 15:20:00 -0500</pubDate>
+      <description>• [video] Make the video page fill the screen width — https://github.com/john0ogletree/video/commit/5761a940660927296adae185b48f19b65c4a415e</description>
+    </item>
+    <item>
+      <title>search: Make the Search page fill the screen width</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-1520-search-b0dfffe</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1520-search-b0dfffe</guid>
+      <pubDate>Thu, 31 Dec 2026 15:20:00 -0500</pubDate>
+      <description>• [search] Make the Search page fill the screen width — https://github.com/john0ogletree/search/commit/b0dfffe197a882076948a21d5305a0a349ccdf70</description>
+    </item>
+    <item>
+      <title>review: Make the Reviews page fill the screen width</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-1520-review-c602de0</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1520-review-c602de0</guid>
+      <pubDate>Thu, 31 Dec 2026 15:20:00 -0500</pubDate>
+      <description>• [review] Make the Reviews page fill the screen width — https://github.com/john0ogletree/review/commit/c602de0bb28dfbe2383ebfab809aba1d11b3330a</description>
+    </item>
+    <item>
+      <title>storyline: Make the Storyline page fill the screen width</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-1520-storyline-6885ddc</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1520-storyline-6885ddc</guid>
+      <pubDate>Thu, 31 Dec 2026 15:20:00 -0500</pubDate>
+      <description>• [storyline] Make the Storyline page fill the screen width — https://github.com/john0ogletree/storyline/commit/6885ddc73d45f54bb29b28204f99b45b878d71a0</description>
+    </item>
+    <item>
+      <title>midnight: Make the Midnight countdown fill the screen width</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-1520-midnight-b698821</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1520-midnight-b698821</guid>
+      <pubDate>Thu, 31 Dec 2026 15:20:00 -0500</pubDate>
+      <description>• [midnight] Make the Midnight countdown fill the screen width — https://github.com/john0ogletree/midnight/commit/b698821634b3dbdd22c12d031ceb6a0fabcc6db2</description>
+    </item>
+    <item>
+      <title>calc: Make the calculator fill the screen width</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-1520-calc-35e2ee9</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1520-calc-35e2ee9</guid>
+      <pubDate>Thu, 31 Dec 2026 15:20:00 -0500</pubDate>
+      <description>• [calc] Make the calculator fill the screen width — https://github.com/john0ogletree/calc/commit/35e2ee9f280f5b3c2ba53799fe85d6dfa3e39c60</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Make the link page fill the screen at every width</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-1520-link-in-bio-c322dab</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1520-link-in-bio-c322dab</guid>
+      <pubDate>Thu, 31 Dec 2026 15:20:00 -0500</pubDate>
+      <description>• [Link-in-bio] Make the link page fill the screen at every width — https://github.com/john0ogletree/Link-in-bio/commit/c322dab96dba2ff00890fceb9483046eadfdf371</description>
+    </item>
+    <item>
+      <title>css: Remove the page width caps so every page fills the screen</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-1520-css-47c2531</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1520-css-47c2531</guid>
+      <pubDate>Thu, 31 Dec 2026 15:20:00 -0500</pubDate>
+      <description>• [css] Remove the page width caps so every page fills the screen — https://github.com/john0ogletree/css/commit/47c25312141f0046135017e0a79e9d5b5eeba98d</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Add 35 picture link cards to the link page</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-1508-link-in-bio-ddf35cd</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1508-link-in-bio-ddf35cd</guid>
+      <pubDate>Thu, 31 Dec 2026 15:08:00 -0500</pubDate>
+      <description>• [Link-in-bio] Add 35 picture link cards to the link page — https://github.com/john0ogletree/Link-in-bio/commit/ddf35cd3d1d7500c8c02db2d63cfacfc36519e48</description>
+    </item>
+    <item>
+      <title>css: Add picture tile styles for the link page picture cards</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-1508-css-2c35b80</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1508-css-2c35b80</guid>
+      <pubDate>Thu, 31 Dec 2026 15:08:00 -0500</pubDate>
+      <description>• [css] Add picture tile styles for the link page picture cards — https://github.com/john0ogletree/css/commit/2c35b8079ebf8bdb72cc8f7b55ef9f318bdc7c3c</description>
+    </item>
     <item>
       <title>updates: Check the 35 picture links on each updates sync</title>
       <link>https://john0ogletree.github.io/updates/#2026-12-31-1419-updates-7f06667</link>
@@ -453,83 +530,6 @@
       <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1501-banner-ed13347</guid>
       <pubDate>Wed, 30 Dec 2026 15:01:00 -0500</pubDate>
       <description>• [banner] Update remaining jao.life code comments to GitHub Pages addresses — https://github.com/john0ogletree/banner/commit/ed133478bdd112ea63813c19f7e92a89a0896256</description>
-    </item>
-    <item>
-      <title>js: Update remaining jao.life code comments to GitHub Pages addresses</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1501-js-5d61a08</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1501-js-5d61a08</guid>
-      <pubDate>Wed, 30 Dec 2026 15:01:00 -0500</pubDate>
-      <description>• [js] Update remaining jao.life code comments to GitHub Pages addresses — https://github.com/john0ogletree/js/commit/5d61a08987ea7bc61942cb63bf29dc1333e497bc</description>
-    </item>
-    <item>
-      <title>css: Update remaining jao.life code comments to GitHub Pages addresses</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1501-css-3751959</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1501-css-3751959</guid>
-      <pubDate>Wed, 30 Dec 2026 15:01:00 -0500</pubDate>
-      <description>• [css] Update remaining jao.life code comments to GitHub Pages addresses — https://github.com/john0ogletree/css/commit/37519591072a409aeb2c2e4f02df5d36952d240e</description>
-    </item>
-    <item>
-      <title>banner: Update remaining jao.life text to GitHub Pages addresses</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1440-banner-d5f6ac7</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1440-banner-d5f6ac7</guid>
-      <pubDate>Wed, 30 Dec 2026 14:40:00 -0500</pubDate>
-      <description>• [banner] Update remaining jao.life text to GitHub Pages addresses — https://github.com/john0ogletree/banner/commit/d5f6ac702e74e89a66348acf736141c550dd06a6</description>
-    </item>
-    <item>
-      <title>calc: Update remaining jao.life text to GitHub Pages addresses</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1440-calc-9e7996c</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1440-calc-9e7996c</guid>
-      <pubDate>Wed, 30 Dec 2026 14:40:00 -0500</pubDate>
-      <description>• [calc] Update remaining jao.life text to GitHub Pages addresses — https://github.com/john0ogletree/calc/commit/9e7996c4d5d2b93ef05113df0769f84122b63493</description>
-    </item>
-    <item>
-      <title>check: Update remaining jao.life text to GitHub Pages addresses</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1440-check-842df66</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1440-check-842df66</guid>
-      <pubDate>Wed, 30 Dec 2026 14:40:00 -0500</pubDate>
-      <description>• [check] Update remaining jao.life text to GitHub Pages addresses — https://github.com/john0ogletree/check/commit/842df66496266e5d88cf05b5baca749a53bede5a</description>
-    </item>
-    <item>
-      <title>css: Update remaining jao.life text to GitHub Pages addresses</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1440-css-256b7ac</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1440-css-256b7ac</guid>
-      <pubDate>Wed, 30 Dec 2026 14:40:00 -0500</pubDate>
-      <description>• [css] Update remaining jao.life text to GitHub Pages addresses — https://github.com/john0ogletree/css/commit/256b7ac82e45cef191a49b15c290f6f6a97f27d1</description>
-    </item>
-    <item>
-      <title>icon: Update remaining jao.life text to GitHub Pages addresses</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1440-icon-56770f7</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1440-icon-56770f7</guid>
-      <pubDate>Wed, 30 Dec 2026 14:40:00 -0500</pubDate>
-      <description>• [icon] Update remaining jao.life text to GitHub Pages addresses — https://github.com/john0ogletree/icon/commit/56770f7e8c15b192a594a554f6a29791ffa87a34</description>
-    </item>
-    <item>
-      <title>js: Update remaining jao.life text to GitHub Pages addresses</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1440-js-a40a77c</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1440-js-a40a77c</guid>
-      <pubDate>Wed, 30 Dec 2026 14:40:00 -0500</pubDate>
-      <description>• [js] Update remaining jao.life text to GitHub Pages addresses — https://github.com/john0ogletree/js/commit/a40a77c3c81e06d9b468ee681a645ba7c7dd0512</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Update remaining jao.life text to GitHub Pages addresses</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1440-link-in-bio-709a6d4</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1440-link-in-bio-709a6d4</guid>
-      <pubDate>Wed, 30 Dec 2026 14:40:00 -0500</pubDate>
-      <description>• [Link-in-bio] Update remaining jao.life text to GitHub Pages addresses — https://github.com/john0ogletree/Link-in-bio/commit/709a6d45673356c2b6446f019a059fc729f40634</description>
-    </item>
-    <item>
-      <title>media: Update remaining jao.life text to GitHub Pages addresses</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1440-media-a73ed23</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1440-media-a73ed23</guid>
-      <pubDate>Wed, 30 Dec 2026 14:40:00 -0500</pubDate>
-      <description>• [media] Update remaining jao.life text to GitHub Pages addresses — https://github.com/john0ogletree/media/commit/a73ed23ffc0b40117a918cf5e9709c5caf083705</description>
-    </item>
-    <item>
-      <title>midnight: Update remaining jao.life text to GitHub Pages addresses</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1440-midnight-b3e2c56</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1440-midnight-b3e2c56</guid>
-      <pubDate>Wed, 30 Dec 2026 14:40:00 -0500</pubDate>
-      <description>• [midnight] Update remaining jao.life text to GitHub Pages addresses — https://github.com/john0ogletree/midnight/commit/b3e2c563d679980800ff91a66aa39d04dd3ce604</description>
     </item>
   </channel>
 </rss>
