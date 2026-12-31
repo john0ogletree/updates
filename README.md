@@ -35,7 +35,7 @@ The RSS feed lists the newest 75 commits, newest first. Each item has the repo n
 
 `scripts/build_updates.py` reads the commit history of every repo of the owner through GitHub's data service (the GitHub API).
 The repos are: `Link-in-bio`, `Tip`, `banner`, `calc`, `check`, `css`, `js`, `media`, `midnight`, `minesweeper`, `privacy`, `resume`, `review`, `search`, `storyline`, `updates`, `video`, and `icon`.
-The single-image repos are: `calc-og`, `calc-screenshot-phone`, `calc-screenshot-wide`, `check-og`, `check-screenshot-phone`, `check-screenshot-wide`, `jao-og`, `jao-phones`, `jao-phones-android`, `jao-screenshot-phone`, `jao-screenshot-wide`, `midnight-og`, `midnight-screenshot-phone`, `midnight-screenshot-wide`, `minesweeper-og`, `og`, `privacy-og`, `privacy-screenshot-phone`, `privacy-screenshot-wide`, `resume-og`, `resume-phones`, `resume-phones-android`, `resume-print-a4`, `resume-print-head`, `resume-screenshot-phone`, `resume-screenshot-wide`, `review-avengers-doomsday`, `review-frasier`, `review-og`, `screenshot-phone`, `screenshot-wide`, `storyline-og`, `storyline-screenshot-phone`, `storyline-screenshot-wide`, `tip-og`, `video-og`.
+The single-image repos are: `calc-og`, `calc-screenshot-phone`, `calc-screenshot-wide`, `check-og`, `check-screenshot-phone`, `check-screenshot-wide`, `jao-og`, `jao-phones`, `jao-phones-android`, `jao-screenshot-phone`, `jao-screenshot-wide`, `midnight-og`, `midnight-screenshot-phone`, `midnight-screenshot-wide`, `minesweeper-og`, `minesweeper-screenshot-phone`, `minesweeper-screenshot-wide`, `og`, `privacy-og`, `privacy-screenshot-phone`, `privacy-screenshot-wide`, `resume-og`, `resume-phones`, `resume-phones-android`, `resume-print-a4`, `resume-print-head`, `resume-screenshot-phone`, `resume-screenshot-wide`, `review-avengers-doomsday`, `review-frasier`, `review-og`, `screenshot-phone`, `screenshot-wide`, `storyline-og`, `storyline-screenshot-phone`, `storyline-screenshot-wide`, `tip-og`, `video-og`.
 Copies of a project (forks) and read-only projects (archived repos) are left out.
 Every commit on the default branch is one entry: the repo name and the first line of the commit message. The commit time in Eastern Time sets the day and the minute block.
 
@@ -46,7 +46,7 @@ A merge commit joins two lines of work. It has more than one earlier commit (cal
 The script rebuilds the entries in `index.html` in full each run. It writes `feed.xml` with the newest 75 entries, sets the footer Updated date to the day of the newest entry, and, when the page or feed changes, gives the saved copy in `sw.js` a new name and updates this README.
 It does not read the `CHANGELOG.md` files (the hand-written lists of changes) any more.
 
-The workflow `.github/workflows/sync-updates.yml` runs the script and commits the built files when they change. Then it runs `scripts/check_pictures.py`, which asks each of the 36 single-image repos for its picture and fails the run if any picture does not answer with 200 and an image type. The check tries twice before it fails.
+The workflow `.github/workflows/sync-updates.yml` runs the script and commits the built files when they change. Then it runs `scripts/check_pictures.py`, which asks each of the 38 single-image repos for its picture and fails the run if any picture does not answer with 200 and an image type. The check tries twice before it fails.
 It runs every 15 minutes, when GitHub receives a special request called `changelog-updated`, when changes are pushed (uploaded) to `scripts/**`, `CHANGELOG.md`, or the workflow, and by hand.
 No child repo has a workflow or a private password (secret) for the update. A new commit shows on the next 15-minute run.
 
@@ -75,7 +75,7 @@ The page fills the screen at every width and has no column cap. Text stays at 12
 - `feed.xml` — the RSS feed, built by the sync script. It keeps the newest 75 commits, newest first.
 - `sw.js` — keeps the page, the feed, and the shared files for offline use. The saved copy is named `updates-page-v69`. The update script changes that name when the content changes.
 - `scripts/build_updates.py` — builds the page entries, feed, footer date, and saved copy name from the commit history of the repos.
-- `scripts/check_pictures.py` — checks that each of the 36 single-image picture addresses answers with 200 and an image type.
+- `scripts/check_pictures.py` — checks that each of the 38 single-image picture addresses answers with 200 and an image type.
 - `.github/workflows/sync-updates.yml` — runs the sync on a dispatch, a push, a schedule, and by hand. Then it commits the built files.
 - `manifest.webmanifest` — the web manifest. It gives the site its name, colours, and icons for the home screen.
 - `404.html` — the shared not-found page.

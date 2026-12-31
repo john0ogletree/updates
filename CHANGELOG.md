@@ -4,6 +4,10 @@ Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-31
 
+### 15:50 ET
+
+- Add the `minesweeper-screenshot-phone` and `minesweeper-screenshot-wide` picture repos to the README and the picture check, now 38 pictures.
+
 ### 15:46 ET
 
 - Add the new `minesweeper` repo and the `minesweeper-og` picture repo to the README, and add the Minesweeper share card to `scripts/check_pictures.py`, now 36 pictures.
