@@ -5,7 +5,14 @@
     <link>https://john0ogletree.github.io/updates/</link>
     <description>What changed on john0ogletree.github.io and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 18:01:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:19:00 -0500</lastBuildDate>
+    <item>
+      <title>updates: Check the 35 picture links on each updates sync</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-1419-updates-7f06667</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1419-updates-7f06667</guid>
+      <pubDate>Thu, 31 Dec 2026 14:19:00 -0500</pubDate>
+      <description>• [updates] Check the 35 picture links on each updates sync — https://github.com/john0ogletree/updates/commit/7f066679f6261399202dc7f5cedbc35b0256917c</description>
+    </item>
     <item>
       <title>video-og: Add og.png</title>
       <link>https://john0ogletree.github.io/updates/#2026-12-30-1801-video-og-6ffad99</link>
@@ -523,13 +530,6 @@
       <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1440-midnight-b3e2c56</guid>
       <pubDate>Wed, 30 Dec 2026 14:40:00 -0500</pubDate>
       <description>• [midnight] Update remaining jao.life text to GitHub Pages addresses — https://github.com/john0ogletree/midnight/commit/b3e2c563d679980800ff91a66aa39d04dd3ce604</description>
-    </item>
-    <item>
-      <title>privacy: Update remaining jao.life text to GitHub Pages addresses</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1440-privacy-2bc0c12</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1440-privacy-2bc0c12</guid>
-      <pubDate>Wed, 30 Dec 2026 14:40:00 -0500</pubDate>
-      <description>• [privacy] Update remaining jao.life text to GitHub Pages addresses — https://github.com/john0ogletree/privacy/commit/2bc0c12f38eb5df756ed630feb7836724966b22f</description>
     </item>
   </channel>
 </rss>
