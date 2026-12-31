@@ -5,7 +5,49 @@
     <link>https://john0ogletree.github.io/updates/</link>
     <description>What changed on john0ogletree.github.io and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 15:59:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 16:14:00 -0500</lastBuildDate>
+    <item>
+      <title>minesweeper-screenshot-wide: Redraw the Minesweeper wide screenshot with the Best stat</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-1614-minesweeper-screenshot-wide-e0bc608</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1614-minesweeper-screenshot-wide-e0bc608</guid>
+      <pubDate>Thu, 31 Dec 2026 16:14:00 -0500</pubDate>
+      <description>• [minesweeper-screenshot-wide] Redraw the Minesweeper wide screenshot with the Best stat — https://github.com/john0ogletree/minesweeper-screenshot-wide/commit/e0bc608993ea3833baf438883ab7571fc87fcb21</description>
+    </item>
+    <item>
+      <title>minesweeper-screenshot-phone: Redraw the Minesweeper phone screenshot with the Best stat</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-1614-minesweeper-screenshot-phone-83c25f7</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1614-minesweeper-screenshot-phone-83c25f7</guid>
+      <pubDate>Thu, 31 Dec 2026 16:14:00 -0500</pubDate>
+      <description>• [minesweeper-screenshot-phone] Redraw the Minesweeper phone screenshot with the Best stat — https://github.com/john0ogletree/minesweeper-screenshot-phone/commit/83c25f71bfdc2991c6b2b5847f595195598374cc</description>
+    </item>
+    <item>
+      <title>media: Bump the media cache to v48 for the new Minesweeper screenshots</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-1612-media-793069f</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1612-media-793069f</guid>
+      <pubDate>Thu, 31 Dec 2026 16:12:00 -0500</pubDate>
+      <description>• [media] Bump the media cache to v48 for the new Minesweeper screenshots — https://github.com/john0ogletree/media/commit/793069ffcd1bad2f6590a4accd10c79c3b6f8be6</description>
+    </item>
+    <item>
+      <title>privacy: Name the Minesweeper best-time key in the policy and bump the saved copy</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-1612-privacy-4f111ee</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1612-privacy-4f111ee</guid>
+      <pubDate>Thu, 31 Dec 2026 16:12:00 -0500</pubDate>
+      <description>• [privacy] Name the Minesweeper best-time key in the policy and bump the saved copy — https://github.com/john0ogletree/privacy/commit/4f111ee44a5081df2053ce2af2f48eb7ae72fc47</description>
+    </item>
+    <item>
+      <title>minesweeper: Add best times for each level, saved in this browser only</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-1612-minesweeper-7552ab6</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1612-minesweeper-7552ab6</guid>
+      <pubDate>Thu, 31 Dec 2026 16:12:00 -0500</pubDate>
+      <description>• [minesweeper] Add best times for each level, saved in this browser only — https://github.com/john0ogletree/minesweeper/commit/7552ab60ffd0a055e44e40720026a34807a7d8ec</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Update the link page footer date and bump the page cache to v63</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-1601-link-in-bio-fa58e3c</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1601-link-in-bio-fa58e3c</guid>
+      <pubDate>Thu, 31 Dec 2026 16:01:00 -0500</pubDate>
+      <description>• [Link-in-bio] Update the link page footer date and bump the page cache to v63 — https://github.com/john0ogletree/Link-in-bio/commit/fa58e3ca971dbbc85276dfb41954a74b8d140370</description>
+    </item>
     <item>
       <title>updates: Check the Minesweeper screenshots and update the picture counts</title>
       <link>https://john0ogletree.github.io/updates/#2026-12-31-1559-updates-21adb28</link>
@@ -488,48 +530,6 @@
       <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1636-media-ea163ee</guid>
       <pubDate>Wed, 30 Dec 2026 16:36:00 -0500</pubDate>
       <description>• [media] Move pictures to single-file repos and update links — https://github.com/john0ogletree/media/commit/ea163ee89a08e91d386260c372a46eff049a7568</description>
-    </item>
-    <item>
-      <title>midnight: Move pictures to single-file repos and update links</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1636-midnight-d9c4572</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1636-midnight-d9c4572</guid>
-      <pubDate>Wed, 30 Dec 2026 16:36:00 -0500</pubDate>
-      <description>• [midnight] Move pictures to single-file repos and update links — https://github.com/john0ogletree/midnight/commit/d9c45729ce12b1bd12c90a5dc4ae999126aca4ac</description>
-    </item>
-    <item>
-      <title>privacy: Move pictures to single-file repos and update links</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1636-privacy-ebdfcfa</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1636-privacy-ebdfcfa</guid>
-      <pubDate>Wed, 30 Dec 2026 16:36:00 -0500</pubDate>
-      <description>• [privacy] Move pictures to single-file repos and update links — https://github.com/john0ogletree/privacy/commit/ebdfcfa978a6c12fad5f95a9300960e45e8c75c7</description>
-    </item>
-    <item>
-      <title>resume: Move pictures to single-file repos and update links</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1636-resume-c5830be</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1636-resume-c5830be</guid>
-      <pubDate>Wed, 30 Dec 2026 16:36:00 -0500</pubDate>
-      <description>• [resume] Move pictures to single-file repos and update links — https://github.com/john0ogletree/resume/commit/c5830be9da0dbf016ed3b0343edddd6d161c1f0a</description>
-    </item>
-    <item>
-      <title>review: Move covers and share card to single-file repos</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1636-review-00a3122</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1636-review-00a3122</guid>
-      <pubDate>Wed, 30 Dec 2026 16:36:00 -0500</pubDate>
-      <description>• [review] Move covers and share card to single-file repos — https://github.com/john0ogletree/review/commit/00a312247b2e409cfdd0a2b8a22fad7b797ecac6</description>
-    </item>
-    <item>
-      <title>search: Point share card at jao-og repo and bump cache</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1636-search-e438c42</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1636-search-e438c42</guid>
-      <pubDate>Wed, 30 Dec 2026 16:36:00 -0500</pubDate>
-      <description>• [search] Point share card at jao-og repo and bump cache — https://github.com/john0ogletree/search/commit/e438c42bcec2585df3b26b13e046df04a37c3bd4</description>
-    </item>
-    <item>
-      <title>storyline: Move pictures to single-file repos and update links</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1636-storyline-101552b</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1636-storyline-101552b</guid>
-      <pubDate>Wed, 30 Dec 2026 16:36:00 -0500</pubDate>
-      <description>• [storyline] Move pictures to single-file repos and update links — https://github.com/john0ogletree/storyline/commit/101552b21fd5ca9a4dca62814459418376f25a44</description>
     </item>
   </channel>
 </rss>
