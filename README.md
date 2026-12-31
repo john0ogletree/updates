@@ -46,7 +46,7 @@ A merge commit joins two lines of work. It has more than one earlier commit (cal
 The script rebuilds the entries in `index.html` in full each run. It writes `feed.xml` with the newest 75 entries, sets the footer Updated date to the day of the newest entry, and, when the page or feed changes, gives the saved copy in `sw.js` a new name and updates this README.
 It does not read the `CHANGELOG.md` files (the hand-written lists of changes) any more.
 
-The workflow `.github/workflows/sync-updates.yml` runs the script and commits the built files when they change.
+The workflow `.github/workflows/sync-updates.yml` runs the script and commits the built files when they change. Then it runs `scripts/check_pictures.py`, which asks each of the 35 single-image repos for its picture and fails the run if any picture does not answer with 200 and an image type. The check tries twice before it fails.
 It runs every 15 minutes, when GitHub receives a special request called `changelog-updated`, when changes are pushed (uploaded) to `scripts/**`, `CHANGELOG.md`, or the workflow, and by hand.
 No child repo has a workflow or a private password (secret) for the update. A new commit shows on the next 15-minute run.
 
@@ -75,6 +75,7 @@ The page is one centered column. Text stays at 12 px or larger, links are at lea
 - `feed.xml` — the RSS feed, built by the sync script. It keeps the newest 75 commits, newest first.
 - `sw.js` — keeps the page, the feed, and the shared files for offline use. The saved copy is named `updates-page-v66`. The update script changes that name when the content changes.
 - `scripts/build_updates.py` — builds the page entries, feed, footer date, and saved copy name from the commit history of the repos.
+- `scripts/check_pictures.py` — checks that each of the 35 single-image picture addresses answers with 200 and an image type.
 - `.github/workflows/sync-updates.yml` — runs the sync on a dispatch, a push, a schedule, and by hand. Then it commits the built files.
 - `manifest.webmanifest` — the web manifest. It gives the site its name, colours, and icons for the home screen.
 - `404.html` — the shared not-found page.

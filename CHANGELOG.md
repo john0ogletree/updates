@@ -2,6 +2,12 @@
 
 Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2026-12-31
+
+### 14:17 ET
+
+- Add `scripts/check_pictures.py` and a workflow step that checks the 35 single-image picture addresses on each sync run. The run fails if any picture does not answer with 200 and an image type. Update the README.
+
 ## 2026-12-30
 
 ### 16:31 ET
