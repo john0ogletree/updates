@@ -4,6 +4,10 @@ Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-31
 
+### 18:25 ET
+
+- Add the new `snake` repo and the `snake-og`, `snake-screenshot-phone` and `snake-screenshot-wide` picture repos to the README and the picture check, now 41 pictures.
+
 ### 15:50 ET
 
 - Add the `minesweeper-screenshot-phone` and `minesweeper-screenshot-wide` picture repos to the README and the picture check, now 38 pictures.
