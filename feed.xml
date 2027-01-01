@@ -5,7 +5,70 @@
     <link>https://john0ogletree.github.io/updates/</link>
     <description>What changed on john0ogletree.github.io and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 03:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:07:00 -0500</lastBuildDate>
+    <item>
+      <title>updates: Add the markdown repos to the README and the picture check</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-1607-updates-465035a</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-1607-updates-465035a</guid>
+      <pubDate>Fri, 01 Jan 2027 16:07:00 -0500</pubDate>
+      <description>• [updates] Add the markdown repos to the README and the picture check — https://github.com/john0ogletree/updates/commit/465035a7c35a1f8d7b84edcdfa104fc32f01c7b4</description>
+    </item>
+    <item>
+      <title>privacy: Add Markdown Preview and its draft key to the privacy policy</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-1606-privacy-f787062</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-1606-privacy-f787062</guid>
+      <pubDate>Fri, 01 Jan 2027 16:06:00 -0500</pubDate>
+      <description>• [privacy] Add Markdown Preview and its draft key to the privacy policy — https://github.com/john0ogletree/privacy/commit/f787062b71e645f5e180c8bfd2264ba857e97d2f</description>
+    </item>
+    <item>
+      <title>media: Add the Markdown Preview screenshots and share card</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-1606-media-a5c83af</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-1606-media-a5c83af</guid>
+      <pubDate>Fri, 01 Jan 2027 16:06:00 -0500</pubDate>
+      <description>• [media] Add the Markdown Preview screenshots and share card — https://github.com/john0ogletree/media/commit/a5c83afa291e3ff8660a328c32ae1021c7b9110e</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Add the Markdown Preview link card, picture cards and sitemap entry</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-1606-link-in-bio-d23117c</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-1606-link-in-bio-d23117c</guid>
+      <pubDate>Fri, 01 Jan 2027 16:06:00 -0500</pubDate>
+      <description>• [Link-in-bio] Add the Markdown Preview link card, picture cards and sitemap entry — https://github.com/john0ogletree/Link-in-bio/commit/d23117c0e3c9d91856b023cc14dd06443f1115be</description>
+    </item>
+    <item>
+      <title>markdown-screenshot-wide: Add the markdown-screenshot-wide picture</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-1605-markdown-screenshot-wide-c75399b</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-1605-markdown-screenshot-wide-c75399b</guid>
+      <pubDate>Fri, 01 Jan 2027 16:05:00 -0500</pubDate>
+      <description>• [markdown-screenshot-wide] Add the markdown-screenshot-wide picture — https://github.com/john0ogletree/markdown-screenshot-wide/commit/c75399bb15f8a7077105407f5dfc1f8a0a74b3be</description>
+    </item>
+    <item>
+      <title>markdown-screenshot-phone: Add the markdown-screenshot-phone picture</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-1605-markdown-screenshot-phone-3845416</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-1605-markdown-screenshot-phone-3845416</guid>
+      <pubDate>Fri, 01 Jan 2027 16:05:00 -0500</pubDate>
+      <description>• [markdown-screenshot-phone] Add the markdown-screenshot-phone picture — https://github.com/john0ogletree/markdown-screenshot-phone/commit/38454167f283f3cdf531adfa6738f2cec51eb203</description>
+    </item>
+    <item>
+      <title>icon: Add Markdown Preview icons and bump the icon cache</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-1600-icon-36a6624</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-1600-icon-36a6624</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 -0500</pubDate>
+      <description>• [icon] Add Markdown Preview icons and bump the icon cache — https://github.com/john0ogletree/icon/commit/36a662451f300a7974c6122cb4ac34314b4bceee</description>
+    </item>
+    <item>
+      <title>css: Add markdown.css for the Markdown Preview site</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-1600-css-511af74</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-1600-css-511af74</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 -0500</pubDate>
+      <description>• [css] Add markdown.css for the Markdown Preview site — https://github.com/john0ogletree/css/commit/511af74160cc610b34ba3f633a4bcc12922b4114</description>
+    </item>
+    <item>
+      <title>storyline: Match the service worker CSS version to the page and bump the cache</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-1507-storyline-65b2e3c</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-1507-storyline-65b2e3c</guid>
+      <pubDate>Fri, 01 Jan 2027 15:07:00 -0500</pubDate>
+      <description>• [storyline] Match the service worker CSS version to the page and bump the cache — https://github.com/john0ogletree/storyline/commit/65b2e3c4ed8f918574413f6c7517ea3dd0b4f019</description>
+    </item>
     <item>
       <title>storyline: Add a Picture side choice for the side-by-side picture layout</title>
       <link>https://john0ogletree.github.io/updates/#2027-01-01-0320-storyline-3179fa7</link>
@@ -159,6 +222,20 @@
       <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2313-banner-125c38a</guid>
       <pubDate>Thu, 31 Dec 2026 23:13:00 -0500</pubDate>
       <description>• [banner] Repeat the banner line to fill the strip at any width — https://github.com/john0ogletree/banner/commit/125c38ab561b2f10e6bcba15af6a8dad00cd8f73</description>
+    </item>
+    <item>
+      <title>markdown-og: Add the markdown-og site</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-2253-markdown-og-de5761b</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2253-markdown-og-de5761b</guid>
+      <pubDate>Thu, 31 Dec 2026 22:53:00 -0500</pubDate>
+      <description>• [markdown-og] Add the markdown-og site — https://github.com/john0ogletree/markdown-og/commit/de5761bff22fe29817c285608d9e4d4cbbf18e05</description>
+    </item>
+    <item>
+      <title>markdown: Add the markdown site</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-2253-markdown-95b193b</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2253-markdown-95b193b</guid>
+      <pubDate>Thu, 31 Dec 2026 22:53:00 -0500</pubDate>
+      <description>• [markdown] Add the markdown site — https://github.com/john0ogletree/markdown/commit/95b193b37ef24176cc88dc00e1b5de1723dc704c</description>
     </item>
     <item>
       <title>notes-og: Add the notes-og site</title>
@@ -453,83 +530,6 @@
       <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1601-link-in-bio-fa58e3c</guid>
       <pubDate>Thu, 31 Dec 2026 16:01:00 -0500</pubDate>
       <description>• [Link-in-bio] Update the link page footer date and bump the page cache to v63 — https://github.com/john0ogletree/Link-in-bio/commit/fa58e3ca971dbbc85276dfb41954a74b8d140370</description>
-    </item>
-    <item>
-      <title>updates: Check the Minesweeper screenshots and update the picture counts</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1559-updates-21adb28</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1559-updates-21adb28</guid>
-      <pubDate>Thu, 31 Dec 2026 15:59:00 -0500</pubDate>
-      <description>• [updates] Check the Minesweeper screenshots and update the picture counts — https://github.com/john0ogletree/updates/commit/21adb283cc8dddd34da020e6007bd305c56743de</description>
-    </item>
-    <item>
-      <title>media: Add the Minesweeper screenshots to the gallery and bump the media cache to v47</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1559-media-219384c</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1559-media-219384c</guid>
-      <pubDate>Thu, 31 Dec 2026 15:59:00 -0500</pubDate>
-      <description>• [media] Add the Minesweeper screenshots to the gallery and bump the media cache to v47 — https://github.com/john0ogletree/media/commit/219384cb4766b9831a485bfcdc5d660b2b2d892a</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Add Minesweeper screenshot picture cards and bump the page cache to v62</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1559-link-in-bio-de8d67b</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1559-link-in-bio-de8d67b</guid>
-      <pubDate>Thu, 31 Dec 2026 15:59:00 -0500</pubDate>
-      <description>• [Link-in-bio] Add Minesweeper screenshot picture cards and bump the page cache to v62 — https://github.com/john0ogletree/Link-in-bio/commit/de8d67b7c4206965667e95eead158af5cd18de55</description>
-    </item>
-    <item>
-      <title>minesweeper: Note the Minesweeper install screenshots in the README</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1559-minesweeper-f35b883</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1559-minesweeper-f35b883</guid>
-      <pubDate>Thu, 31 Dec 2026 15:59:00 -0500</pubDate>
-      <description>• [minesweeper] Note the Minesweeper install screenshots in the README — https://github.com/john0ogletree/minesweeper/commit/f35b883239e5b0835fe8b3f7df5ec7ca94f7b2d8</description>
-    </item>
-    <item>
-      <title>minesweeper-screenshot-wide: Add the Minesweeper wide screenshot</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1557-minesweeper-screenshot-wide-9da6535</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1557-minesweeper-screenshot-wide-9da6535</guid>
-      <pubDate>Thu, 31 Dec 2026 15:57:00 -0500</pubDate>
-      <description>• [minesweeper-screenshot-wide] Add the Minesweeper wide screenshot — https://github.com/john0ogletree/minesweeper-screenshot-wide/commit/9da65353973f9d4e9051b0d56ccd6e7568cd97ef</description>
-    </item>
-    <item>
-      <title>minesweeper-screenshot-phone: Add the Minesweeper phone screenshot</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1557-minesweeper-screenshot-phone-e0ba03e</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1557-minesweeper-screenshot-phone-e0ba03e</guid>
-      <pubDate>Thu, 31 Dec 2026 15:57:00 -0500</pubDate>
-      <description>• [minesweeper-screenshot-phone] Add the Minesweeper phone screenshot — https://github.com/john0ogletree/minesweeper-screenshot-phone/commit/e0ba03ecb231407884e891f12ae544b08842777b</description>
-    </item>
-    <item>
-      <title>minesweeper: Update the game line when the first cell opens</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1552-minesweeper-268e167</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1552-minesweeper-268e167</guid>
-      <pubDate>Thu, 31 Dec 2026 15:52:00 -0500</pubDate>
-      <description>• [minesweeper] Update the game line when the first cell opens — https://github.com/john0ogletree/minesweeper/commit/268e1674e51fb9bb0b48a1807b1f6795fa0367d5</description>
-    </item>
-    <item>
-      <title>css: Add the minesweeper.css page style sheet</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1550-css-7b907a8</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1550-css-7b907a8</guid>
-      <pubDate>Thu, 31 Dec 2026 15:50:00 -0500</pubDate>
-      <description>• [css] Add the minesweeper.css page style sheet — https://github.com/john0ogletree/css/commit/7b907a89b1d9aa91cd358fea08e68cd709f59625</description>
-    </item>
-    <item>
-      <title>updates: Check the Minesweeper share card and list the new repos</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1548-updates-20216a4</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1548-updates-20216a4</guid>
-      <pubDate>Thu, 31 Dec 2026 15:48:00 -0500</pubDate>
-      <description>• [updates] Check the Minesweeper share card and list the new repos — https://github.com/john0ogletree/updates/commit/20216a4374b9d8c8e0f485b4838533a03892a2b2</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Add Minesweeper link card and share card picture card</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1548-link-in-bio-7f9ecd4</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1548-link-in-bio-7f9ecd4</guid>
-      <pubDate>Thu, 31 Dec 2026 15:48:00 -0500</pubDate>
-      <description>• [Link-in-bio] Add Minesweeper link card and share card picture card — https://github.com/john0ogletree/Link-in-bio/commit/7f9ecd4d9681fb835df2b8a4987c6b5b26429918</description>
-    </item>
-    <item>
-      <title>privacy: Name Minesweeper in the policy and bump the saved copy</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1548-privacy-23b1647</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1548-privacy-23b1647</guid>
-      <pubDate>Thu, 31 Dec 2026 15:48:00 -0500</pubDate>
-      <description>• [privacy] Name Minesweeper in the policy and bump the saved copy — https://github.com/john0ogletree/privacy/commit/23b16472cebd8afba5b4d19ee035b74ea4e0c3ba</description>
     </item>
   </channel>
 </rss>
