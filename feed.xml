@@ -5,7 +5,35 @@
     <link>https://john0ogletree.github.io/updates/</link>
     <description>What changed on john0ogletree.github.io and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 01:21:00 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:20:00 -0500</lastBuildDate>
+    <item>
+      <title>storyline: Add a Picture side choice for the side-by-side picture layout</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-0320-storyline-3179fa7</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-0320-storyline-3179fa7</guid>
+      <pubDate>Fri, 01 Jan 2027 03:20:00 -0500</pubDate>
+      <description>• [storyline] Add a Picture side choice for the side-by-side picture layout — https://github.com/john0ogletree/storyline/commit/3179fa76b4f0fda70e873a1b1308f9ce13c5d1e9</description>
+    </item>
+    <item>
+      <title>storyline: Keep footer usernames readable and whole</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-0302-storyline-4282739</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-0302-storyline-4282739</guid>
+      <pubDate>Fri, 01 Jan 2027 03:02:00 -0500</pubDate>
+      <description>• [storyline] Keep footer usernames readable and whole — https://github.com/john0ogletree/storyline/commit/4282739254c71a67bd675cf6cc261bfd2ec0ba2b</description>
+    </item>
+    <item>
+      <title>storyline: Put tall pictures beside the words in Storyline</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-0251-storyline-461862f</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-0251-storyline-461862f</guid>
+      <pubDate>Fri, 01 Jan 2027 02:51:00 -0500</pubDate>
+      <description>• [storyline] Put tall pictures beside the words in Storyline — https://github.com/john0ogletree/storyline/commit/461862ff36242bff48f0c9422069ae40bbb8ac6b</description>
+    </item>
+    <item>
+      <title>storyline: Show the Storyline picture as a large full-width card</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-0244-storyline-cc0c053</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-0244-storyline-cc0c053</guid>
+      <pubDate>Fri, 01 Jan 2027 02:44:00 -0500</pubDate>
+      <description>• [storyline] Show the Storyline picture as a large full-width card — https://github.com/john0ogletree/storyline/commit/cc0c05364464785dc78cdaca5153f579835314cd</description>
+    </item>
     <item>
       <title>Link-in-bio: Point picture links at the new Tip share card</title>
       <link>https://john0ogletree.github.io/updates/#2027-01-01-0121-link-in-bio-380db59</link>
@@ -502,34 +530,6 @@
       <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1548-privacy-23b1647</guid>
       <pubDate>Thu, 31 Dec 2026 15:48:00 -0500</pubDate>
       <description>• [privacy] Name Minesweeper in the policy and bump the saved copy — https://github.com/john0ogletree/privacy/commit/23b16472cebd8afba5b4d19ee035b74ea4e0c3ba</description>
-    </item>
-    <item>
-      <title>media: Add the Minesweeper share card and bump the media cache to v46</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1548-media-8c5f58b</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1548-media-8c5f58b</guid>
-      <pubDate>Thu, 31 Dec 2026 15:48:00 -0500</pubDate>
-      <description>• [media] Add the Minesweeper share card and bump the media cache to v46 — https://github.com/john0ogletree/media/commit/8c5f58b515590095c1f273cd7d80206bd3014613</description>
-    </item>
-    <item>
-      <title>icon: Add the Minesweeper icons</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1548-icon-523ef65</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1548-icon-523ef65</guid>
-      <pubDate>Thu, 31 Dec 2026 15:48:00 -0500</pubDate>
-      <description>• [icon] Add the Minesweeper icons — https://github.com/john0ogletree/icon/commit/523ef655f280c6dad2c14797a06dc43b7657953e</description>
-    </item>
-    <item>
-      <title>css: Add Minesweeper page styles</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1548-css-e48550a</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1548-css-e48550a</guid>
-      <pubDate>Thu, 31 Dec 2026 15:48:00 -0500</pubDate>
-      <description>• [css] Add Minesweeper page styles — https://github.com/john0ogletree/css/commit/e48550a199444dd91778df110537595ddb1bf30c</description>
-    </item>
-    <item>
-      <title>minesweeper-og: Add the Minesweeper share card</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1548-minesweeper-og-812767d</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1548-minesweeper-og-812767d</guid>
-      <pubDate>Thu, 31 Dec 2026 15:48:00 -0500</pubDate>
-      <description>• [minesweeper-og] Add the Minesweeper share card — https://github.com/john0ogletree/minesweeper-og/commit/812767d9beba2fa6eee4c4bee7d65594d18adff0</description>
     </item>
   </channel>
 </rss>
