@@ -5,7 +5,14 @@
     <link>https://john0ogletree.github.io/updates/</link>
     <description>What changed on john0ogletree.github.io and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 17:34:00 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:37:00 -0500</lastBuildDate>
+    <item>
+      <title>Link-in-bio: Note the search box on every other site</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-1737-link-in-bio-4276e34</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-1737-link-in-bio-4276e34</guid>
+      <pubDate>Fri, 01 Jan 2027 17:37:00 -0500</pubDate>
+      <description>• [Link-in-bio] Note the search box on every other site — https://github.com/john0ogletree/Link-in-bio/commit/4276e3443c514dd926a625b641401efcd2b0b39e</description>
+    </item>
     <item>
       <title>updates: Add the shared search box and bump the cache</title>
       <link>https://john0ogletree.github.io/updates/#2027-01-01-1734-updates-798186c</link>
@@ -523,13 +530,6 @@
       <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2222-icon-014df67</guid>
       <pubDate>Thu, 31 Dec 2026 22:22:00 -0500</pubDate>
       <description>• [icon] Add 2048 icons and list them on the icons page — https://github.com/john0ogletree/icon/commit/014df67717ebb140e9718cc16cf7985fb49bd462</description>
-    </item>
-    <item>
-      <title>2048: Add the 2048 site</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-2222-2048-74eb1d4</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2222-2048-74eb1d4</guid>
-      <pubDate>Thu, 31 Dec 2026 22:22:00 -0500</pubDate>
-      <description>• [2048] Add the 2048 site — https://github.com/john0ogletree/2048/commit/74eb1d420bf3f86091e083d135349c617717c941</description>
     </item>
   </channel>
 </rss>
