@@ -5,7 +5,91 @@
     <link>https://john0ogletree.github.io/updates/</link>
     <description>What changed on john0ogletree.github.io and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 18:27:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:22:00 -0500</lastBuildDate>
+    <item>
+      <title>updates: Add the 2048 repos to the README and the picture check</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-2222-updates-389b8c5</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2222-updates-389b8c5</guid>
+      <pubDate>Thu, 31 Dec 2026 22:22:00 -0500</pubDate>
+      <description>• [updates] Add the 2048 repos to the README and the picture check — https://github.com/john0ogletree/updates/commit/389b8c5557a6f078847607e0248bdecb036dde04</description>
+    </item>
+    <item>
+      <title>media: Add 2048 screenshots and share card to the pictures page</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-2222-media-dadf963</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2222-media-dadf963</guid>
+      <pubDate>Thu, 31 Dec 2026 22:22:00 -0500</pubDate>
+      <description>• [media] Add 2048 screenshots and share card to the pictures page — https://github.com/john0ogletree/media/commit/dadf9637b5fc93add834d49fccc2088b2f876888</description>
+    </item>
+    <item>
+      <title>privacy: Add 2048 and its best-score key to the privacy policy</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-2222-privacy-b1f2898</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2222-privacy-b1f2898</guid>
+      <pubDate>Thu, 31 Dec 2026 22:22:00 -0500</pubDate>
+      <description>• [privacy] Add 2048 and its best-score key to the privacy policy — https://github.com/john0ogletree/privacy/commit/b1f2898518c1e9dc93d90ae12bb62deb106e1d32</description>
+    </item>
+    <item>
+      <title>icon: Add 2048 icons and list them on the icons page</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-2222-icon-014df67</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2222-icon-014df67</guid>
+      <pubDate>Thu, 31 Dec 2026 22:22:00 -0500</pubDate>
+      <description>• [icon] Add 2048 icons and list them on the icons page — https://github.com/john0ogletree/icon/commit/014df67717ebb140e9718cc16cf7985fb49bd462</description>
+    </item>
+    <item>
+      <title>2048: Add the 2048 site</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-2222-2048-74eb1d4</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2222-2048-74eb1d4</guid>
+      <pubDate>Thu, 31 Dec 2026 22:22:00 -0500</pubDate>
+      <description>• [2048] Add the 2048 site — https://github.com/john0ogletree/2048/commit/74eb1d420bf3f86091e083d135349c617717c941</description>
+    </item>
+    <item>
+      <title>css: Add 2048.css for the 2048 site</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-2222-css-4732164</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2222-css-4732164</guid>
+      <pubDate>Thu, 31 Dec 2026 22:22:00 -0500</pubDate>
+      <description>• [css] Add 2048.css for the 2048 site — https://github.com/john0ogletree/css/commit/4732164dda7d5f7dfd79f457b406487796b61cb3</description>
+    </item>
+    <item>
+      <title>snake-screenshot-wide: Redraw the Snake install screenshot with the speed buttons</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-2206-snake-screenshot-wide-195a52f</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2206-snake-screenshot-wide-195a52f</guid>
+      <pubDate>Thu, 31 Dec 2026 22:06:00 -0500</pubDate>
+      <description>• [snake-screenshot-wide] Redraw the Snake install screenshot with the speed buttons — https://github.com/john0ogletree/snake-screenshot-wide/commit/195a52fd278bb321f8c9e11ef8f3952590578e63</description>
+    </item>
+    <item>
+      <title>snake-screenshot-phone: Redraw the Snake install screenshot with the speed buttons</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-2206-snake-screenshot-phone-bb72d6d</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2206-snake-screenshot-phone-bb72d6d</guid>
+      <pubDate>Thu, 31 Dec 2026 22:06:00 -0500</pubDate>
+      <description>• [snake-screenshot-phone] Redraw the Snake install screenshot with the speed buttons — https://github.com/john0ogletree/snake-screenshot-phone/commit/bb72d6db784dab14fc91e64e2d3f7d9fdd2a6cdf</description>
+    </item>
+    <item>
+      <title>media: Update the Snake picture text for the speed buttons</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-2205-media-1e7be57</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2205-media-1e7be57</guid>
+      <pubDate>Thu, 31 Dec 2026 22:05:00 -0500</pubDate>
+      <description>• [media] Update the Snake picture text for the speed buttons — https://github.com/john0ogletree/media/commit/1e7be575bfe333ed54115200ddf33254af686a15</description>
+    </item>
+    <item>
+      <title>privacy: Name the Snake best-score keys for each speed in the policy</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-2205-privacy-3b90f47</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2205-privacy-3b90f47</guid>
+      <pubDate>Thu, 31 Dec 2026 22:05:00 -0500</pubDate>
+      <description>• [privacy] Name the Snake best-score keys for each speed in the policy — https://github.com/john0ogletree/privacy/commit/3b90f47f728e2bac2a736138b489f40e3cf7f32b</description>
+    </item>
+    <item>
+      <title>css: Add styles for the Snake speed buttons</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-2205-css-41218ce</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2205-css-41218ce</guid>
+      <pubDate>Thu, 31 Dec 2026 22:05:00 -0500</pubDate>
+      <description>• [css] Add styles for the Snake speed buttons — https://github.com/john0ogletree/css/commit/41218cedcef8f9b5bd5cda6bdcc28f2602070c82</description>
+    </item>
+    <item>
+      <title>snake: Add Slow, Normal, and Fast speed choices with a best score for each speed</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-2205-snake-3a7938c</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2205-snake-3a7938c</guid>
+      <pubDate>Thu, 31 Dec 2026 22:05:00 -0500</pubDate>
+      <description>• [snake] Add Slow, Normal, and Fast speed choices with a best score for each speed — https://github.com/john0ogletree/snake/commit/3a7938c68ee6c5fcc2bd2dcb5418feb1001298ec</description>
+    </item>
     <item>
       <title>Link-in-bio: Add the Snake site link card, pictures, sitemap entry and README notes</title>
       <link>https://john0ogletree.github.io/updates/#2026-12-31-1827-link-in-bio-550e405</link>
@@ -446,90 +530,6 @@
       <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1801-tip-og-0402588</guid>
       <pubDate>Wed, 30 Dec 2026 18:01:00 -0500</pubDate>
       <description>• [tip-og] Add og.png — https://github.com/john0ogletree/tip-og/commit/04025886b0ea6dec37ee176aef2528c626b7612a</description>
-    </item>
-    <item>
-      <title>storyline-screenshot-wide: Add screenshot-wide.png</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1801-storyline-screenshot-wide-5e695b0</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1801-storyline-screenshot-wide-5e695b0</guid>
-      <pubDate>Wed, 30 Dec 2026 18:01:00 -0500</pubDate>
-      <description>• [storyline-screenshot-wide] Add screenshot-wide.png — https://github.com/john0ogletree/storyline-screenshot-wide/commit/5e695b0ece397df0e6d698d300079a0df0e8f5f4</description>
-    </item>
-    <item>
-      <title>storyline-screenshot-phone: Add screenshot-phone.png</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1801-storyline-screenshot-phone-b12ffa2</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1801-storyline-screenshot-phone-b12ffa2</guid>
-      <pubDate>Wed, 30 Dec 2026 18:01:00 -0500</pubDate>
-      <description>• [storyline-screenshot-phone] Add screenshot-phone.png — https://github.com/john0ogletree/storyline-screenshot-phone/commit/b12ffa210de2a93ecb9492b8706a34abda7f4872</description>
-    </item>
-    <item>
-      <title>storyline-og: Add og.png</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1801-storyline-og-1d9b88a</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1801-storyline-og-1d9b88a</guid>
-      <pubDate>Wed, 30 Dec 2026 18:01:00 -0500</pubDate>
-      <description>• [storyline-og] Add og.png — https://github.com/john0ogletree/storyline-og/commit/1d9b88ae754bfaa8ad94708a5b57b809db733912</description>
-    </item>
-    <item>
-      <title>screenshot-wide: Add screenshot-wide.png</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1801-screenshot-wide-6daeb28</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1801-screenshot-wide-6daeb28</guid>
-      <pubDate>Wed, 30 Dec 2026 18:01:00 -0500</pubDate>
-      <description>• [screenshot-wide] Add screenshot-wide.png — https://github.com/john0ogletree/screenshot-wide/commit/6daeb28f2389017c2dd8f9d7a16d0c65a26ca374</description>
-    </item>
-    <item>
-      <title>screenshot-phone: Add screenshot-phone.png</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1730-screenshot-phone-bd4235e</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1730-screenshot-phone-bd4235e</guid>
-      <pubDate>Wed, 30 Dec 2026 17:30:00 -0500</pubDate>
-      <description>• [screenshot-phone] Add screenshot-phone.png — https://github.com/john0ogletree/screenshot-phone/commit/bd4235e61940be1da1dc598e03fac46238600bca</description>
-    </item>
-    <item>
-      <title>review-og: Add og.png</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1730-review-og-c679d6c</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1730-review-og-c679d6c</guid>
-      <pubDate>Wed, 30 Dec 2026 17:30:00 -0500</pubDate>
-      <description>• [review-og] Add og.png — https://github.com/john0ogletree/review-og/commit/c679d6c6d35249eb596abea0700fdc96eac9178f</description>
-    </item>
-    <item>
-      <title>review-frasier: Add frasier.jpg</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1728-review-frasier-48fb755</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1728-review-frasier-48fb755</guid>
-      <pubDate>Wed, 30 Dec 2026 17:28:00 -0500</pubDate>
-      <description>• [review-frasier] Add frasier.jpg — https://github.com/john0ogletree/review-frasier/commit/48fb7555eeabf49038d6319edab0328bd6ebe497</description>
-    </item>
-    <item>
-      <title>review-avengers-doomsday: Add avengers-doomsday.jpg</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1728-review-avengers-doomsday-d2f4905</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1728-review-avengers-doomsday-d2f4905</guid>
-      <pubDate>Wed, 30 Dec 2026 17:28:00 -0500</pubDate>
-      <description>• [review-avengers-doomsday] Add avengers-doomsday.jpg — https://github.com/john0ogletree/review-avengers-doomsday/commit/d2f4905103d6455bbcb2e6077a243d1733c32cbf</description>
-    </item>
-    <item>
-      <title>resume-screenshot-wide: Add screenshot-wide.png</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1728-resume-screenshot-wide-b9b536e</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1728-resume-screenshot-wide-b9b536e</guid>
-      <pubDate>Wed, 30 Dec 2026 17:28:00 -0500</pubDate>
-      <description>• [resume-screenshot-wide] Add screenshot-wide.png — https://github.com/john0ogletree/resume-screenshot-wide/commit/b9b536e5cd18579233ad13bbf1e9f6abaa9118ae</description>
-    </item>
-    <item>
-      <title>resume-screenshot-phone: Add screenshot-phone.png</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1728-resume-screenshot-phone-e0c3bdd</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1728-resume-screenshot-phone-e0c3bdd</guid>
-      <pubDate>Wed, 30 Dec 2026 17:28:00 -0500</pubDate>
-      <description>• [resume-screenshot-phone] Add screenshot-phone.png — https://github.com/john0ogletree/resume-screenshot-phone/commit/e0c3bdd57ddd6eb0d579361dec4eff31ddc9a021</description>
-    </item>
-    <item>
-      <title>resume-print-head: Add print-head.png</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1727-resume-print-head-91c5ca7</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1727-resume-print-head-91c5ca7</guid>
-      <pubDate>Wed, 30 Dec 2026 17:27:00 -0500</pubDate>
-      <description>• [resume-print-head] Add print-head.png — https://github.com/john0ogletree/resume-print-head/commit/91c5ca7f0fa6d7b2dfef7431dba30c5c305f19de</description>
-    </item>
-    <item>
-      <title>resume-print-a4: Add print-a4.png</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1727-resume-print-a4-7fd3f76</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1727-resume-print-a4-7fd3f76</guid>
-      <pubDate>Wed, 30 Dec 2026 17:27:00 -0500</pubDate>
-      <description>• [resume-print-a4] Add print-a4.png — https://github.com/john0ogletree/resume-print-a4/commit/7fd3f76ad6c52c785b5a252973051f56cd9e476c</description>
     </item>
   </channel>
 </rss>
