@@ -2,6 +2,12 @@
 
 Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2027-01-01
+
+### 16:05 ET
+
+- Add the new `markdown` repo and the `markdown-og`, `markdown-screenshot-phone` and `markdown-screenshot-wide` picture repos to the README and the picture check, now 47 pictures.
+
 ## 2026-12-31
 
 ### 22:20 ET
