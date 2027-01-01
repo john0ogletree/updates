@@ -5,7 +5,182 @@
     <link>https://john0ogletree.github.io/updates/</link>
     <description>What changed on john0ogletree.github.io and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 22:22:00 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 01:21:00 -0500</lastBuildDate>
+    <item>
+      <title>Link-in-bio: Point picture links at the new Tip share card</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-0121-link-in-bio-380db59</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-0121-link-in-bio-380db59</guid>
+      <pubDate>Fri, 01 Jan 2027 01:21:00 -0500</pubDate>
+      <description>• [Link-in-bio] Point picture links at the new Tip share card — https://github.com/john0ogletree/Link-in-bio/commit/380db5975b1997ae744304303e8715451b126949</description>
+    </item>
+    <item>
+      <title>updates: Check the renamed Tip share card</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-0121-updates-6bf983c</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-0121-updates-6bf983c</guid>
+      <pubDate>Fri, 01 Jan 2027 01:21:00 -0500</pubDate>
+      <description>• [updates] Check the renamed Tip share card — https://github.com/john0ogletree/updates/commit/6bf983ce3c484c49966dbccc0e29fde8bba96d3f</description>
+    </item>
+    <item>
+      <title>media: Point the pictures page at the new Tip share card</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-0120-media-759206e</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-0120-media-759206e</guid>
+      <pubDate>Fri, 01 Jan 2027 01:20:00 -0500</pubDate>
+      <description>• [media] Point the pictures page at the new Tip share card — https://github.com/john0ogletree/media/commit/759206e9ac6f40a56d7dccfdb9e16bda81870d01</description>
+    </item>
+    <item>
+      <title>Tip: Point the Tip share card links at og-v2.png</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-0120-tip-6a20072</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-0120-tip-6a20072</guid>
+      <pubDate>Fri, 01 Jan 2027 01:20:00 -0500</pubDate>
+      <description>• [Tip] Point the Tip share card links at og-v2.png — https://github.com/john0ogletree/Tip/commit/6a2007289f6a11dfe614456dfe9ead8c4e96a760</description>
+    </item>
+    <item>
+      <title>tip-og: Move the Tip share card to og-v2.png</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-0120-tip-og-14bd5e4</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-0120-tip-og-14bd5e4</guid>
+      <pubDate>Fri, 01 Jan 2027 01:20:00 -0500</pubDate>
+      <description>• [tip-og] Move the Tip share card to og-v2.png — https://github.com/john0ogletree/tip-og/commit/14bd5e4173fc1599df0277459eecd8907f0508a7</description>
+    </item>
+    <item>
+      <title>check: Remove Chime from the tip card text</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-0054-check-55dc0ec</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-0054-check-55dc0ec</guid>
+      <pubDate>Fri, 01 Jan 2027 00:54:00 -0500</pubDate>
+      <description>• [check] Remove Chime from the tip card text — https://github.com/john0ogletree/check/commit/55dc0ec72bb5533c50c085f437a7a735187c21c8</description>
+    </item>
+    <item>
+      <title>privacy: Remove Chime from the tip policy text</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-0054-privacy-932eb51</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-0054-privacy-932eb51</guid>
+      <pubDate>Fri, 01 Jan 2027 00:54:00 -0500</pubDate>
+      <description>• [privacy] Remove Chime from the tip policy text — https://github.com/john0ogletree/privacy/commit/932eb517cfd43b2a66960fb0346652dc9997ef23</description>
+    </item>
+    <item>
+      <title>resume: Remove Chime from the tip and payment text</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-0054-resume-c7fb998</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-0054-resume-c7fb998</guid>
+      <pubDate>Fri, 01 Jan 2027 00:54:00 -0500</pubDate>
+      <description>• [resume] Remove Chime from the tip and payment text — https://github.com/john0ogletree/resume/commit/c7fb9983145afd159d3e73f57de028ec74c1990b</description>
+    </item>
+    <item>
+      <title>review: Remove Chime from the tip card text</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-0054-review-5a18212</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-0054-review-5a18212</guid>
+      <pubDate>Fri, 01 Jan 2027 00:54:00 -0500</pubDate>
+      <description>• [review] Remove Chime from the tip card text — https://github.com/john0ogletree/review/commit/5a18212793b0e735bc1ea35d48df8152a428fd72</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Remove Chime from the tip card and payment text</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-0054-link-in-bio-8658fca</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-0054-link-in-bio-8658fca</guid>
+      <pubDate>Fri, 01 Jan 2027 00:54:00 -0500</pubDate>
+      <description>• [Link-in-bio] Remove Chime from the tip card and payment text — https://github.com/john0ogletree/Link-in-bio/commit/8658fca154cf10ec6bcfc3217eda5c7984a2258e</description>
+    </item>
+    <item>
+      <title>media: Show four ways to pay on the Tip share card card</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-0054-media-62e3a00</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-0054-media-62e3a00</guid>
+      <pubDate>Fri, 01 Jan 2027 00:54:00 -0500</pubDate>
+      <description>• [media] Show four ways to pay on the Tip share card card — https://github.com/john0ogletree/media/commit/62e3a002759f42821c385f602dc8b2461ec8d644</description>
+    </item>
+    <item>
+      <title>tip-og: Redraw the Tip share card without Chime</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-0054-tip-og-0a76d15</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-0054-tip-og-0a76d15</guid>
+      <pubDate>Fri, 01 Jan 2027 00:54:00 -0500</pubDate>
+      <description>• [tip-og] Redraw the Tip share card without Chime — https://github.com/john0ogletree/tip-og/commit/0a76d1526bdee3097bed94545cb15067147178ab</description>
+    </item>
+    <item>
+      <title>Tip: Remove Chime from the tip dialog</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-0054-tip-789ca89</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-0054-tip-789ca89</guid>
+      <pubDate>Fri, 01 Jan 2027 00:54:00 -0500</pubDate>
+      <description>• [Tip] Remove Chime from the tip dialog — https://github.com/john0ogletree/Tip/commit/789ca890918c932e715f88006bdadf88795111b7</description>
+    </item>
+    <item>
+      <title>banner: Remove the Android notice after 31 January 2027</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-2354-banner-1fafab1</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2354-banner-1fafab1</guid>
+      <pubDate>Thu, 31 Dec 2026 23:54:00 -0500</pubDate>
+      <description>• [banner] Remove the Android notice after 31 January 2027 — https://github.com/john0ogletree/banner/commit/1fafab12380d728698e067fc22b32f0f6a022483</description>
+    </item>
+    <item>
+      <title>banner: Count down to the Android deadline in the notice</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-2350-banner-3ea4a84</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2350-banner-3ea4a84</guid>
+      <pubDate>Thu, 31 Dec 2026 23:50:00 -0500</pubDate>
+      <description>• [banner] Count down to the Android deadline in the notice — https://github.com/john0ogletree/banner/commit/3ea4a84e4b877367f3025c5732623c554ba22523</description>
+    </item>
+    <item>
+      <title>banner: Show the Android notice once per holiday loop</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-2345-banner-7360779</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2345-banner-7360779</guid>
+      <pubDate>Thu, 31 Dec 2026 23:45:00 -0500</pubDate>
+      <description>• [banner] Show the Android notice once per holiday loop — https://github.com/john0ogletree/banner/commit/7360779f2ddc590a5b980cb5d990de3a91584ba5</description>
+    </item>
+    <item>
+      <title>banner: Roll every holiday after each other in the banner</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-2319-banner-b16c6cb</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2319-banner-b16c6cb</guid>
+      <pubDate>Thu, 31 Dec 2026 23:19:00 -0500</pubDate>
+      <description>• [banner] Roll every holiday after each other in the banner — https://github.com/john0ogletree/banner/commit/b16c6cb3d5a6bfea613339a42dce2238ae57e6f2</description>
+    </item>
+    <item>
+      <title>banner: Repeat the banner line to fill the strip at any width</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-2313-banner-125c38a</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2313-banner-125c38a</guid>
+      <pubDate>Thu, 31 Dec 2026 23:13:00 -0500</pubDate>
+      <description>• [banner] Repeat the banner line to fill the strip at any width — https://github.com/john0ogletree/banner/commit/125c38ab561b2f10e6bcba15af6a8dad00cd8f73</description>
+    </item>
+    <item>
+      <title>notes-og: Add the notes-og site</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-2253-notes-og-776264e</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2253-notes-og-776264e</guid>
+      <pubDate>Thu, 31 Dec 2026 22:53:00 -0500</pubDate>
+      <description>• [notes-og] Add the notes-og site — https://github.com/john0ogletree/notes-og/commit/776264ec99130b3c05a9b2acbd815264be40b99f</description>
+    </item>
+    <item>
+      <title>notes: Add the notes site</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-2253-notes-1938140</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2253-notes-1938140</guid>
+      <pubDate>Thu, 31 Dec 2026 22:53:00 -0500</pubDate>
+      <description>• [notes] Add the notes site — https://github.com/john0ogletree/notes/commit/1938140e6b71691190dce8ce9487591d67c596b8</description>
+    </item>
+    <item>
+      <title>flashcards-og: Add the flashcards-og site</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-2253-flashcards-og-0f38018</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2253-flashcards-og-0f38018</guid>
+      <pubDate>Thu, 31 Dec 2026 22:53:00 -0500</pubDate>
+      <description>• [flashcards-og] Add the flashcards-og site — https://github.com/john0ogletree/flashcards-og/commit/0f380180107fd881945a6c4d69586139fa0e8cbd</description>
+    </item>
+    <item>
+      <title>flashcards: Add the flashcards site</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-2253-flashcards-c1e21b9</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2253-flashcards-c1e21b9</guid>
+      <pubDate>Thu, 31 Dec 2026 22:53:00 -0500</pubDate>
+      <description>• [flashcards] Add the flashcards site — https://github.com/john0ogletree/flashcards/commit/c1e21b97d40ccd58fdee1900efedc3ca1e9dd330</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Add 2048 link card, picture cards, sitemap entry and README notes</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-2224-link-in-bio-2a89cfb</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2224-link-in-bio-2a89cfb</guid>
+      <pubDate>Thu, 31 Dec 2026 22:24:00 -0500</pubDate>
+      <description>• [Link-in-bio] Add 2048 link card, picture cards, sitemap entry and README notes — https://github.com/john0ogletree/Link-in-bio/commit/2a89cfbf827ce14f3a27016684c92f3b6eb7f672</description>
+    </item>
+    <item>
+      <title>2048-screenshot-wide: Add the 2048 install screenshot</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-2224-2048-screenshot-wide-3fe35dd</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2224-2048-screenshot-wide-3fe35dd</guid>
+      <pubDate>Thu, 31 Dec 2026 22:24:00 -0500</pubDate>
+      <description>• [2048-screenshot-wide] Add the 2048 install screenshot — https://github.com/john0ogletree/2048-screenshot-wide/commit/3fe35dd2ef879f5a988b7bdc229e1ccb408a61b7</description>
+    </item>
+    <item>
+      <title>2048-screenshot-phone: Add the 2048 install screenshot</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-2224-2048-screenshot-phone-ef017a0</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2224-2048-screenshot-phone-ef017a0</guid>
+      <pubDate>Thu, 31 Dec 2026 22:24:00 -0500</pubDate>
+      <description>• [2048-screenshot-phone] Add the 2048 install screenshot — https://github.com/john0ogletree/2048-screenshot-phone/commit/ef017a0700008f5732690060ca246c41e4e40b8d</description>
+    </item>
     <item>
       <title>updates: Add the 2048 repos to the README and the picture check</title>
       <link>https://john0ogletree.github.io/updates/#2026-12-31-2222-updates-389b8c5</link>
@@ -40,6 +215,13 @@
       <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2222-2048-74eb1d4</guid>
       <pubDate>Thu, 31 Dec 2026 22:22:00 -0500</pubDate>
       <description>• [2048] Add the 2048 site — https://github.com/john0ogletree/2048/commit/74eb1d420bf3f86091e083d135349c617717c941</description>
+    </item>
+    <item>
+      <title>2048-og: Add the 2048 site</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-2222-2048-og-cf1dc35</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2222-2048-og-cf1dc35</guid>
+      <pubDate>Thu, 31 Dec 2026 22:22:00 -0500</pubDate>
+      <description>• [2048-og] Add the 2048 site — https://github.com/john0ogletree/2048-og/commit/cf1dc35c26dd4a70ac2a9582539117541d5239e0</description>
     </item>
     <item>
       <title>css: Add 2048.css for the 2048 site</title>
@@ -348,188 +530,6 @@
       <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1548-minesweeper-og-812767d</guid>
       <pubDate>Thu, 31 Dec 2026 15:48:00 -0500</pubDate>
       <description>• [minesweeper-og] Add the Minesweeper share card — https://github.com/john0ogletree/minesweeper-og/commit/812767d9beba2fa6eee4c4bee7d65594d18adff0</description>
-    </item>
-    <item>
-      <title>minesweeper: Create the Minesweeper site</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1548-minesweeper-f753681</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1548-minesweeper-f753681</guid>
-      <pubDate>Thu, 31 Dec 2026 15:48:00 -0500</pubDate>
-      <description>• [minesweeper] Create the Minesweeper site — https://github.com/john0ogletree/minesweeper/commit/f7536815a5e66216db9d387a93faca81d9e906e4</description>
-    </item>
-    <item>
-      <title>media: Note the full-width screenshots and bump the media cache to v45</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1528-media-ad1d41c</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1528-media-ad1d41c</guid>
-      <pubDate>Thu, 31 Dec 2026 15:28:00 -0500</pubDate>
-      <description>• [media] Note the full-width screenshots and bump the media cache to v45 — https://github.com/john0ogletree/media/commit/ad1d41c8f8c8fd3bf901834332d6f1461cfb0f9a</description>
-    </item>
-    <item>
-      <title>jao-phones-android: Redraw the Android strip for the full-width link page</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1528-jao-phones-android-1979cc3</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1528-jao-phones-android-1979cc3</guid>
-      <pubDate>Thu, 31 Dec 2026 15:28:00 -0500</pubDate>
-      <description>• [jao-phones-android] Redraw the Android strip for the full-width link page — https://github.com/john0ogletree/jao-phones-android/commit/1979cc3997472058ba28c009b08f43f01ff90412</description>
-    </item>
-    <item>
-      <title>jao-phones: Redraw the phone strip for the full-width link page</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1528-jao-phones-fd4299c</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1528-jao-phones-fd4299c</guid>
-      <pubDate>Thu, 31 Dec 2026 15:28:00 -0500</pubDate>
-      <description>• [jao-phones] Redraw the phone strip for the full-width link page — https://github.com/john0ogletree/jao-phones/commit/fd4299c8750caeb7d9f8ea27a156315ec239718e</description>
-    </item>
-    <item>
-      <title>storyline-screenshot-wide: Redraw the desktop screenshot for the full-width page</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1528-storyline-screenshot-wide-29ccef8</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1528-storyline-screenshot-wide-29ccef8</guid>
-      <pubDate>Thu, 31 Dec 2026 15:28:00 -0500</pubDate>
-      <description>• [storyline-screenshot-wide] Redraw the desktop screenshot for the full-width page — https://github.com/john0ogletree/storyline-screenshot-wide/commit/29ccef848297b621502dd428eb5a0ec0ba16600e</description>
-    </item>
-    <item>
-      <title>storyline-screenshot-phone: Redraw the phone screenshot for the full-width page</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1528-storyline-screenshot-phone-1f5774e</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1528-storyline-screenshot-phone-1f5774e</guid>
-      <pubDate>Thu, 31 Dec 2026 15:28:00 -0500</pubDate>
-      <description>• [storyline-screenshot-phone] Redraw the phone screenshot for the full-width page — https://github.com/john0ogletree/storyline-screenshot-phone/commit/1f5774ebe249991d42751db9b0beed480dd68ccb</description>
-    </item>
-    <item>
-      <title>midnight-screenshot-wide: Redraw the desktop screenshot for the full-width page</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1528-midnight-screenshot-wide-6025004</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1528-midnight-screenshot-wide-6025004</guid>
-      <pubDate>Thu, 31 Dec 2026 15:28:00 -0500</pubDate>
-      <description>• [midnight-screenshot-wide] Redraw the desktop screenshot for the full-width page — https://github.com/john0ogletree/midnight-screenshot-wide/commit/60250041e2b5113ca2a5049f1022b5f2c6ea8995</description>
-    </item>
-    <item>
-      <title>midnight-screenshot-phone: Redraw the phone screenshot for the full-width page</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1528-midnight-screenshot-phone-bf75677</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1528-midnight-screenshot-phone-bf75677</guid>
-      <pubDate>Thu, 31 Dec 2026 15:28:00 -0500</pubDate>
-      <description>• [midnight-screenshot-phone] Redraw the phone screenshot for the full-width page — https://github.com/john0ogletree/midnight-screenshot-phone/commit/bf75677cb60f3ef3a29b546920e954bff17d2938</description>
-    </item>
-    <item>
-      <title>calc-screenshot-wide: Redraw the desktop screenshot for the full-width page</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1528-calc-screenshot-wide-e18aea4</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1528-calc-screenshot-wide-e18aea4</guid>
-      <pubDate>Thu, 31 Dec 2026 15:28:00 -0500</pubDate>
-      <description>• [calc-screenshot-wide] Redraw the desktop screenshot for the full-width page — https://github.com/john0ogletree/calc-screenshot-wide/commit/e18aea4a5b375cc0bb7801ad5f4886f9aa6e2405</description>
-    </item>
-    <item>
-      <title>calc-screenshot-phone: Redraw the phone screenshot for the full-width page</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1528-calc-screenshot-phone-5b3fef3</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1528-calc-screenshot-phone-5b3fef3</guid>
-      <pubDate>Thu, 31 Dec 2026 15:28:00 -0500</pubDate>
-      <description>• [calc-screenshot-phone] Redraw the phone screenshot for the full-width page — https://github.com/john0ogletree/calc-screenshot-phone/commit/5b3fef37abe726b60883dee581da52515190ee37</description>
-    </item>
-    <item>
-      <title>jao-screenshot-wide: Redraw the desktop screenshot for the full-width page</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1528-jao-screenshot-wide-59e4802</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1528-jao-screenshot-wide-59e4802</guid>
-      <pubDate>Thu, 31 Dec 2026 15:28:00 -0500</pubDate>
-      <description>• [jao-screenshot-wide] Redraw the desktop screenshot for the full-width page — https://github.com/john0ogletree/jao-screenshot-wide/commit/59e480204cc448fb8cfbe7c4995f34ef1c2c4941</description>
-    </item>
-    <item>
-      <title>jao-screenshot-phone: Redraw the phone screenshot for the full-width page</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1528-jao-screenshot-phone-37f14d5</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1528-jao-screenshot-phone-37f14d5</guid>
-      <pubDate>Thu, 31 Dec 2026 15:28:00 -0500</pubDate>
-      <description>• [jao-screenshot-phone] Redraw the phone screenshot for the full-width page — https://github.com/john0ogletree/jao-screenshot-phone/commit/37f14d5b2dedfa88378a652c51d915e2938ee62d</description>
-    </item>
-    <item>
-      <title>updates: Make the Updates page fill the screen width</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1520-updates-1aa0a88</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1520-updates-1aa0a88</guid>
-      <pubDate>Thu, 31 Dec 2026 15:20:00 -0500</pubDate>
-      <description>• [updates] Make the Updates page fill the screen width — https://github.com/john0ogletree/updates/commit/1aa0a88e5abdd7beeb84255fea21ddbbf6c65420</description>
-    </item>
-    <item>
-      <title>video: Make the video page fill the screen width</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1520-video-5761a94</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1520-video-5761a94</guid>
-      <pubDate>Thu, 31 Dec 2026 15:20:00 -0500</pubDate>
-      <description>• [video] Make the video page fill the screen width — https://github.com/john0ogletree/video/commit/5761a940660927296adae185b48f19b65c4a415e</description>
-    </item>
-    <item>
-      <title>search: Make the Search page fill the screen width</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1520-search-b0dfffe</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1520-search-b0dfffe</guid>
-      <pubDate>Thu, 31 Dec 2026 15:20:00 -0500</pubDate>
-      <description>• [search] Make the Search page fill the screen width — https://github.com/john0ogletree/search/commit/b0dfffe197a882076948a21d5305a0a349ccdf70</description>
-    </item>
-    <item>
-      <title>review: Make the Reviews page fill the screen width</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1520-review-c602de0</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1520-review-c602de0</guid>
-      <pubDate>Thu, 31 Dec 2026 15:20:00 -0500</pubDate>
-      <description>• [review] Make the Reviews page fill the screen width — https://github.com/john0ogletree/review/commit/c602de0bb28dfbe2383ebfab809aba1d11b3330a</description>
-    </item>
-    <item>
-      <title>storyline: Make the Storyline page fill the screen width</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1520-storyline-6885ddc</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1520-storyline-6885ddc</guid>
-      <pubDate>Thu, 31 Dec 2026 15:20:00 -0500</pubDate>
-      <description>• [storyline] Make the Storyline page fill the screen width — https://github.com/john0ogletree/storyline/commit/6885ddc73d45f54bb29b28204f99b45b878d71a0</description>
-    </item>
-    <item>
-      <title>midnight: Make the Midnight countdown fill the screen width</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1520-midnight-b698821</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1520-midnight-b698821</guid>
-      <pubDate>Thu, 31 Dec 2026 15:20:00 -0500</pubDate>
-      <description>• [midnight] Make the Midnight countdown fill the screen width — https://github.com/john0ogletree/midnight/commit/b698821634b3dbdd22c12d031ceb6a0fabcc6db2</description>
-    </item>
-    <item>
-      <title>calc: Make the calculator fill the screen width</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1520-calc-35e2ee9</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1520-calc-35e2ee9</guid>
-      <pubDate>Thu, 31 Dec 2026 15:20:00 -0500</pubDate>
-      <description>• [calc] Make the calculator fill the screen width — https://github.com/john0ogletree/calc/commit/35e2ee9f280f5b3c2ba53799fe85d6dfa3e39c60</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Make the link page fill the screen at every width</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1520-link-in-bio-c322dab</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1520-link-in-bio-c322dab</guid>
-      <pubDate>Thu, 31 Dec 2026 15:20:00 -0500</pubDate>
-      <description>• [Link-in-bio] Make the link page fill the screen at every width — https://github.com/john0ogletree/Link-in-bio/commit/c322dab96dba2ff00890fceb9483046eadfdf371</description>
-    </item>
-    <item>
-      <title>css: Remove the page width caps so every page fills the screen</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1520-css-47c2531</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1520-css-47c2531</guid>
-      <pubDate>Thu, 31 Dec 2026 15:20:00 -0500</pubDate>
-      <description>• [css] Remove the page width caps so every page fills the screen — https://github.com/john0ogletree/css/commit/47c25312141f0046135017e0a79e9d5b5eeba98d</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Add 35 picture link cards to the link page</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1508-link-in-bio-ddf35cd</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1508-link-in-bio-ddf35cd</guid>
-      <pubDate>Thu, 31 Dec 2026 15:08:00 -0500</pubDate>
-      <description>• [Link-in-bio] Add 35 picture link cards to the link page — https://github.com/john0ogletree/Link-in-bio/commit/ddf35cd3d1d7500c8c02db2d63cfacfc36519e48</description>
-    </item>
-    <item>
-      <title>css: Add picture tile styles for the link page picture cards</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1508-css-2c35b80</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1508-css-2c35b80</guid>
-      <pubDate>Thu, 31 Dec 2026 15:08:00 -0500</pubDate>
-      <description>• [css] Add picture tile styles for the link page picture cards — https://github.com/john0ogletree/css/commit/2c35b8079ebf8bdb72cc8f7b55ef9f318bdc7c3c</description>
-    </item>
-    <item>
-      <title>updates: Check the 35 picture links on each updates sync</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-1419-updates-7f06667</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1419-updates-7f06667</guid>
-      <pubDate>Thu, 31 Dec 2026 14:19:00 -0500</pubDate>
-      <description>• [updates] Check the 35 picture links on each updates sync — https://github.com/john0ogletree/updates/commit/7f066679f6261399202dc7f5cedbc35b0256917c</description>
-    </item>
-    <item>
-      <title>video-og: Add og.png</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1801-video-og-6ffad99</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1801-video-og-6ffad99</guid>
-      <pubDate>Wed, 30 Dec 2026 18:01:00 -0500</pubDate>
-      <description>• [video-og] Add og.png — https://github.com/john0ogletree/video-og/commit/6ffad991ece4a69ad9e7cc08e3febcefa036b78b</description>
-    </item>
-    <item>
-      <title>tip-og: Add og.png</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1801-tip-og-0402588</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1801-tip-og-0402588</guid>
-      <pubDate>Wed, 30 Dec 2026 18:01:00 -0500</pubDate>
-      <description>• [tip-og] Add og.png — https://github.com/john0ogletree/tip-og/commit/04025886b0ea6dec37ee176aef2528c626b7612a</description>
     </item>
   </channel>
 </rss>
