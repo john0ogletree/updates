@@ -67,7 +67,7 @@ PICTURES = [
     ("storyline-og", "og.png"),
     ("storyline-screenshot-phone", "screenshot-phone.png"),
     ("storyline-screenshot-wide", "screenshot-wide.png"),
-    ("tip-og", "og.png"),
+    ("tip-og", "og-v2.png"),
     ("video-og", "og.png"),
 ]
 
