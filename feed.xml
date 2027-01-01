@@ -5,7 +5,28 @@
     <link>https://john0ogletree.github.io/updates/</link>
     <description>What changed on john0ogletree.github.io and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 18:24:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:27:00 -0500</lastBuildDate>
+    <item>
+      <title>Link-in-bio: Add the Snake site link card, pictures, sitemap entry and README notes</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-1827-link-in-bio-550e405</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1827-link-in-bio-550e405</guid>
+      <pubDate>Thu, 31 Dec 2026 18:27:00 -0500</pubDate>
+      <description>• [Link-in-bio] Add the Snake site link card, pictures, sitemap entry and README notes — https://github.com/john0ogletree/Link-in-bio/commit/550e405568cf39cfc522f17a41ae505da53b0854</description>
+    </item>
+    <item>
+      <title>snake-screenshot-wide: Add the Snake wide screenshot</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-1826-snake-screenshot-wide-97818bc</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1826-snake-screenshot-wide-97818bc</guid>
+      <pubDate>Thu, 31 Dec 2026 18:26:00 -0500</pubDate>
+      <description>• [snake-screenshot-wide] Add the Snake wide screenshot — https://github.com/john0ogletree/snake-screenshot-wide/commit/97818bc8584ecc1db9a9bd3c9066b049e3de695b</description>
+    </item>
+    <item>
+      <title>snake-screenshot-phone: Add the Snake phone screenshot</title>
+      <link>https://john0ogletree.github.io/updates/#2026-12-31-1826-snake-screenshot-phone-22287fb</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-1826-snake-screenshot-phone-22287fb</guid>
+      <pubDate>Thu, 31 Dec 2026 18:26:00 -0500</pubDate>
+      <description>• [snake-screenshot-phone] Add the Snake phone screenshot — https://github.com/john0ogletree/snake-screenshot-phone/commit/22287fbf9e408d114542bfa2c2d32062d42aaa00</description>
+    </item>
     <item>
       <title>updates: Add the Snake repos and picture check entries</title>
       <link>https://john0ogletree.github.io/updates/#2026-12-31-1824-updates-fd15f20</link>
@@ -509,27 +530,6 @@
       <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1727-resume-print-a4-7fd3f76</guid>
       <pubDate>Wed, 30 Dec 2026 17:27:00 -0500</pubDate>
       <description>• [resume-print-a4] Add print-a4.png — https://github.com/john0ogletree/resume-print-a4/commit/7fd3f76ad6c52c785b5a252973051f56cd9e476c</description>
-    </item>
-    <item>
-      <title>resume-phones-android: Add phones-android.png</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1727-resume-phones-android-9a8ac68</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1727-resume-phones-android-9a8ac68</guid>
-      <pubDate>Wed, 30 Dec 2026 17:27:00 -0500</pubDate>
-      <description>• [resume-phones-android] Add phones-android.png — https://github.com/john0ogletree/resume-phones-android/commit/9a8ac68e6d264150d32eb7fa893ed5ed199fc420</description>
-    </item>
-    <item>
-      <title>resume-phones: Add phones.png</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1657-resume-phones-11ad22b</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1657-resume-phones-11ad22b</guid>
-      <pubDate>Wed, 30 Dec 2026 16:57:00 -0500</pubDate>
-      <description>• [resume-phones] Add phones.png — https://github.com/john0ogletree/resume-phones/commit/11ad22bca366c80c54b263adffc9eb042ff30d7e</description>
-    </item>
-    <item>
-      <title>resume-og: Add og.png</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-30-1657-resume-og-1f1af44</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-30-1657-resume-og-1f1af44</guid>
-      <pubDate>Wed, 30 Dec 2026 16:57:00 -0500</pubDate>
-      <description>• [resume-og] Add og.png — https://github.com/john0ogletree/resume-og/commit/1f1af445d075839f5ae348beee1b782dd4337779</description>
     </item>
   </channel>
 </rss>
