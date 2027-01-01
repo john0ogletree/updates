@@ -4,6 +4,10 @@ Notable changes to updates.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2027-01-01
 
+### 17:30 ET
+
+- Add the shared search box from `search.embed.js`; it filters the change entries. Bump the saved copy to `updates-page-v78`.
+
 ### 16:05 ET
 
 - Add the new `markdown` repo and the `markdown-og`, `markdown-screenshot-phone` and `markdown-screenshot-wide` picture repos to the README and the picture check, now 47 pictures.
