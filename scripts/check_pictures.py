@@ -25,6 +25,9 @@ PAUSE_SECONDS = 2
 
 # One (repo, file) pair per picture. Keep this in step with the README list.
 PICTURES = [
+    ("2048-og", "og.png"),
+    ("2048-screenshot-phone", "screenshot-phone.png"),
+    ("2048-screenshot-wide", "screenshot-wide.png"),
     ("calc-og", "og.png"),
     ("calc-screenshot-phone", "screenshot-phone.png"),
     ("calc-screenshot-wide", "screenshot-wide.png"),
