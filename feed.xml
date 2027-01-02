@@ -5,7 +5,175 @@
     <link>https://john0ogletree.github.io/updates/</link>
     <description>What changed on john0ogletree.github.io and its sites, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 17:37:00 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 01:57:00 -0500</lastBuildDate>
+    <item>
+      <title>Link-in-bio: Rework the Storyline footer handles and icons</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-02-0157-link-in-bio-64231ee</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-02-0157-link-in-bio-64231ee</guid>
+      <pubDate>Sat, 02 Jan 2027 01:57:00 -0500</pubDate>
+      <description>• [Link-in-bio] Rework the Storyline footer handles and icons — https://github.com/john0ogletree/Link-in-bio/commit/64231eeca5cfefaaf645ddb3734cd4b3ffdef146</description>
+    </item>
+    <item>
+      <title>css: Bring back the Storyline handle-fields style</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-02-0156-css-103f56b</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-02-0156-css-103f56b</guid>
+      <pubDate>Sat, 02 Jan 2027 01:56:00 -0500</pubDate>
+      <description>• [css] Bring back the Storyline handle-fields style — https://github.com/john0ogletree/css/commit/103f56b822c36e9d0ccf73ea7af8b83db847dc9d</description>
+    </item>
+    <item>
+      <title>storyline: Bring back per-icon handles and add more icons</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-02-0156-storyline-7ba82d1</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-02-0156-storyline-7ba82d1</guid>
+      <pubDate>Sat, 02 Jan 2027 01:56:00 -0500</pubDate>
+      <description>• [storyline] Bring back per-icon handles and add more icons — https://github.com/john0ogletree/storyline/commit/7ba82d115f45988ac9e15fdf79ddd57413e8f426</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Version the Storyline script URL for faster updates</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-02-0143-link-in-bio-108d8bf</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-02-0143-link-in-bio-108d8bf</guid>
+      <pubDate>Sat, 02 Jan 2027 01:43:00 -0500</pubDate>
+      <description>• [Link-in-bio] Version the Storyline script URL for faster updates — https://github.com/john0ogletree/Link-in-bio/commit/108d8bf297d1c71bd3d9c421cab776ca17a22f8a</description>
+    </item>
+    <item>
+      <title>storyline: Version the script URL so a new deploy shows at once</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-02-0143-storyline-aec67ef</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-02-0143-storyline-aec67ef</guid>
+      <pubDate>Sat, 02 Jan 2027 01:43:00 -0500</pubDate>
+      <description>• [storyline] Version the script URL so a new deploy shows at once — https://github.com/john0ogletree/storyline/commit/aec67ef01f455c6d58995f2cd43a8637e331adec</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Put the Storyline post header fields in one row</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-02-0138-link-in-bio-a668cad</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-02-0138-link-in-bio-a668cad</guid>
+      <pubDate>Sat, 02 Jan 2027 01:38:00 -0500</pubDate>
+      <description>• [Link-in-bio] Put the Storyline post header fields in one row — https://github.com/john0ogletree/Link-in-bio/commit/a668cad423e1ab943098b94da3f30e86786f3974</description>
+    </item>
+    <item>
+      <title>storyline: Put the post header fields in one horizontal row</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-02-0138-storyline-0cbdf37</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-02-0138-storyline-0cbdf37</guid>
+      <pubDate>Sat, 02 Jan 2027 01:38:00 -0500</pubDate>
+      <description>• [storyline] Put the post header fields in one horizontal row — https://github.com/john0ogletree/storyline/commit/0cbdf371b5772d69ad6b9308d5cb0e9d02ed172f</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Remove the Storyline post header progress bar</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-02-0128-link-in-bio-3c328ac</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-02-0128-link-in-bio-3c328ac</guid>
+      <pubDate>Sat, 02 Jan 2027 01:28:00 -0500</pubDate>
+      <description>• [Link-in-bio] Remove the Storyline post header progress bar — https://github.com/john0ogletree/Link-in-bio/commit/3c328ac94337c737562da84ed0414d697cec1f8f</description>
+    </item>
+    <item>
+      <title>storyline: Remove the year progress bar from the post header</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-02-0128-storyline-66c224e</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-02-0128-storyline-66c224e</guid>
+      <pubDate>Sat, 02 Jan 2027 01:28:00 -0500</pubDate>
+      <description>• [storyline] Remove the year progress bar from the post header — https://github.com/john0ogletree/storyline/commit/66c224ebeeea17d148ee3d85ffc4e7c2cd1935d1</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Note the combined Storyline username field</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-02-0000-link-in-bio-d97a972</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-02-0000-link-in-bio-d97a972</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 -0500</pubDate>
+      <description>• [Link-in-bio] Note the combined Storyline username field — https://github.com/john0ogletree/Link-in-bio/commit/d97a972819da78fcc639ea9fba2dc00fa1b772d1</description>
+    </item>
+    <item>
+      <title>css: Remove the Storyline handle-fields style</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-02-0000-css-db629cc</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-02-0000-css-db629cc</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 -0500</pubDate>
+      <description>• [css] Remove the Storyline handle-fields style — https://github.com/john0ogletree/css/commit/db629cc63bce6f51830f28ce127341980782d25b</description>
+    </item>
+    <item>
+      <title>storyline: Combine the username fields into one Username field</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-2359-storyline-0884d9b</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-2359-storyline-0884d9b</guid>
+      <pubDate>Fri, 01 Jan 2027 23:59:00 -0500</pubDate>
+      <description>• [storyline] Combine the username fields into one Username field — https://github.com/john0ogletree/storyline/commit/0884d9bcbc5d3b61fc922330f0e632765be6cc8d</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Note the Storyline safe zone post header</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-2350-link-in-bio-ef517c9</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-2350-link-in-bio-ef517c9</guid>
+      <pubDate>Fri, 01 Jan 2027 23:50:00 -0500</pubDate>
+      <description>• [Link-in-bio] Note the Storyline safe zone post header — https://github.com/john0ogletree/Link-in-bio/commit/ef517c99d3db460d5bfbbd9ff1686f22a6b4f572</description>
+    </item>
+    <item>
+      <title>css: Remove the preview post header overlay styles</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-2350-css-44bccf7</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-2350-css-44bccf7</guid>
+      <pubDate>Fri, 01 Jan 2027 23:50:00 -0500</pubDate>
+      <description>• [css] Remove the preview post header overlay styles — https://github.com/john0ogletree/css/commit/44bccf7719c9f071781c866b6eb8c2e18da10fa5</description>
+    </item>
+    <item>
+      <title>storyline: Draw the date, username and year progress header in the safe zone</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-2350-storyline-5f90db4</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-2350-storyline-5f90db4</guid>
+      <pubDate>Fri, 01 Jan 2027 23:50:00 -0500</pubDate>
+      <description>• [storyline] Draw the date, username and year progress header in the safe zone — https://github.com/john0ogletree/storyline/commit/5f90db45fd8d529173974647d6e2acbb08657df4</description>
+    </item>
+    <item>
+      <title>css: Lay out the Storyline post header in two rows</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-2346-css-7e4e39d</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-2346-css-7e4e39d</guid>
+      <pubDate>Fri, 01 Jan 2027 23:46:00 -0500</pubDate>
+      <description>• [css] Lay out the Storyline post header in two rows — https://github.com/john0ogletree/css/commit/7e4e39dce38ffacf70fe5dcc75e4a1ae865d413a</description>
+    </item>
+    <item>
+      <title>storyline: Keep the post header dots on the first row</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-2346-storyline-3a06f21</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-2346-storyline-3a06f21</guid>
+      <pubDate>Fri, 01 Jan 2027 23:46:00 -0500</pubDate>
+      <description>• [storyline] Keep the post header dots on the first row — https://github.com/john0ogletree/storyline/commit/3a06f21e3c85dc2f5bd8a01dcad3b6d298483781</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Note the Storyline post header date, username and year progress</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-2344-link-in-bio-28b4161</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-2344-link-in-bio-28b4161</guid>
+      <pubDate>Fri, 01 Jan 2027 23:44:00 -0500</pubDate>
+      <description>• [Link-in-bio] Note the Storyline post header date, username and year progress — https://github.com/john0ogletree/Link-in-bio/commit/28b4161a602c190c56b3dd571c9e2bc50c6ea973</description>
+    </item>
+    <item>
+      <title>css: Style the Storyline post header date, username and year progress</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-2344-css-61ed2dc</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-2344-css-61ed2dc</guid>
+      <pubDate>Fri, 01 Jan 2027 23:44:00 -0500</pubDate>
+      <description>• [css] Style the Storyline post header date, username and year progress — https://github.com/john0ogletree/css/commit/61ed2dcf0904dc3a338e8a0b1e0e07cbeb3ee0d1</description>
+    </item>
+    <item>
+      <title>storyline: Move date, username and year progress to the post header</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-2344-storyline-72c5e8d</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-2344-storyline-72c5e8d</guid>
+      <pubDate>Fri, 01 Jan 2027 23:44:00 -0500</pubDate>
+      <description>• [storyline] Move date, username and year progress to the post header — https://github.com/john0ogletree/storyline/commit/72c5e8d1c94618474525c3fae3ec18936083436d</description>
+    </item>
+    <item>
+      <title>css: Use paper and ink colours for the Storyline header row</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-2337-css-b0fc7d5</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-2337-css-b0fc7d5</guid>
+      <pubDate>Fri, 01 Jan 2027 23:37:00 -0500</pubDate>
+      <description>• [css] Use paper and ink colours for the Storyline header row — https://github.com/john0ogletree/css/commit/b0fc7d544f4b2e4048e91e94166ab56279bc06b6</description>
+    </item>
+    <item>
+      <title>Link-in-bio: Note Storyline header date, username and year progress</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-2334-link-in-bio-9033008</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-2334-link-in-bio-9033008</guid>
+      <pubDate>Fri, 01 Jan 2027 23:34:00 -0500</pubDate>
+      <description>• [Link-in-bio] Note Storyline header date, username and year progress — https://github.com/john0ogletree/Link-in-bio/commit/90330081e4ad9b415e7eaa93ee3d349a9092de5d</description>
+    </item>
+    <item>
+      <title>css: Add Storyline header date, username and year progress styles</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-2334-css-a088cbf</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-2334-css-a088cbf</guid>
+      <pubDate>Fri, 01 Jan 2027 23:34:00 -0500</pubDate>
+      <description>• [css] Add Storyline header date, username and year progress styles — https://github.com/john0ogletree/css/commit/a088cbfdb1783ae274fdd1f5c0ac920ce3563f6d</description>
+    </item>
+    <item>
+      <title>storyline: Add header date, username and year progress</title>
+      <link>https://john0ogletree.github.io/updates/#2027-01-01-2333-storyline-76fe9fe</link>
+      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-2333-storyline-76fe9fe</guid>
+      <pubDate>Fri, 01 Jan 2027 23:33:00 -0500</pubDate>
+      <description>• [storyline] Add header date, username and year progress — https://github.com/john0ogletree/storyline/commit/76fe9fe50a13b163880c3c951ac4be703b0dcc69</description>
+    </item>
     <item>
       <title>Link-in-bio: Note the search box on every other site</title>
       <link>https://john0ogletree.github.io/updates/#2027-01-01-1737-link-in-bio-4276e34</link>
@@ -362,174 +530,6 @@
       <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-0054-privacy-932eb51</guid>
       <pubDate>Fri, 01 Jan 2027 00:54:00 -0500</pubDate>
       <description>• [privacy] Remove Chime from the tip policy text — https://github.com/john0ogletree/privacy/commit/932eb517cfd43b2a66960fb0346652dc9997ef23</description>
-    </item>
-    <item>
-      <title>resume: Remove Chime from the tip and payment text</title>
-      <link>https://john0ogletree.github.io/updates/#2027-01-01-0054-resume-c7fb998</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-0054-resume-c7fb998</guid>
-      <pubDate>Fri, 01 Jan 2027 00:54:00 -0500</pubDate>
-      <description>• [resume] Remove Chime from the tip and payment text — https://github.com/john0ogletree/resume/commit/c7fb9983145afd159d3e73f57de028ec74c1990b</description>
-    </item>
-    <item>
-      <title>review: Remove Chime from the tip card text</title>
-      <link>https://john0ogletree.github.io/updates/#2027-01-01-0054-review-5a18212</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-0054-review-5a18212</guid>
-      <pubDate>Fri, 01 Jan 2027 00:54:00 -0500</pubDate>
-      <description>• [review] Remove Chime from the tip card text — https://github.com/john0ogletree/review/commit/5a18212793b0e735bc1ea35d48df8152a428fd72</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Remove Chime from the tip card and payment text</title>
-      <link>https://john0ogletree.github.io/updates/#2027-01-01-0054-link-in-bio-8658fca</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-0054-link-in-bio-8658fca</guid>
-      <pubDate>Fri, 01 Jan 2027 00:54:00 -0500</pubDate>
-      <description>• [Link-in-bio] Remove Chime from the tip card and payment text — https://github.com/john0ogletree/Link-in-bio/commit/8658fca154cf10ec6bcfc3217eda5c7984a2258e</description>
-    </item>
-    <item>
-      <title>media: Show four ways to pay on the Tip share card card</title>
-      <link>https://john0ogletree.github.io/updates/#2027-01-01-0054-media-62e3a00</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-0054-media-62e3a00</guid>
-      <pubDate>Fri, 01 Jan 2027 00:54:00 -0500</pubDate>
-      <description>• [media] Show four ways to pay on the Tip share card card — https://github.com/john0ogletree/media/commit/62e3a002759f42821c385f602dc8b2461ec8d644</description>
-    </item>
-    <item>
-      <title>tip-og: Redraw the Tip share card without Chime</title>
-      <link>https://john0ogletree.github.io/updates/#2027-01-01-0054-tip-og-0a76d15</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-0054-tip-og-0a76d15</guid>
-      <pubDate>Fri, 01 Jan 2027 00:54:00 -0500</pubDate>
-      <description>• [tip-og] Redraw the Tip share card without Chime — https://github.com/john0ogletree/tip-og/commit/0a76d1526bdee3097bed94545cb15067147178ab</description>
-    </item>
-    <item>
-      <title>Tip: Remove Chime from the tip dialog</title>
-      <link>https://john0ogletree.github.io/updates/#2027-01-01-0054-tip-789ca89</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2027-01-01-0054-tip-789ca89</guid>
-      <pubDate>Fri, 01 Jan 2027 00:54:00 -0500</pubDate>
-      <description>• [Tip] Remove Chime from the tip dialog — https://github.com/john0ogletree/Tip/commit/789ca890918c932e715f88006bdadf88795111b7</description>
-    </item>
-    <item>
-      <title>banner: Remove the Android notice after 31 January 2027</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-2354-banner-1fafab1</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2354-banner-1fafab1</guid>
-      <pubDate>Thu, 31 Dec 2026 23:54:00 -0500</pubDate>
-      <description>• [banner] Remove the Android notice after 31 January 2027 — https://github.com/john0ogletree/banner/commit/1fafab12380d728698e067fc22b32f0f6a022483</description>
-    </item>
-    <item>
-      <title>banner: Count down to the Android deadline in the notice</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-2350-banner-3ea4a84</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2350-banner-3ea4a84</guid>
-      <pubDate>Thu, 31 Dec 2026 23:50:00 -0500</pubDate>
-      <description>• [banner] Count down to the Android deadline in the notice — https://github.com/john0ogletree/banner/commit/3ea4a84e4b877367f3025c5732623c554ba22523</description>
-    </item>
-    <item>
-      <title>banner: Show the Android notice once per holiday loop</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-2345-banner-7360779</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2345-banner-7360779</guid>
-      <pubDate>Thu, 31 Dec 2026 23:45:00 -0500</pubDate>
-      <description>• [banner] Show the Android notice once per holiday loop — https://github.com/john0ogletree/banner/commit/7360779f2ddc590a5b980cb5d990de3a91584ba5</description>
-    </item>
-    <item>
-      <title>banner: Roll every holiday after each other in the banner</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-2319-banner-b16c6cb</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2319-banner-b16c6cb</guid>
-      <pubDate>Thu, 31 Dec 2026 23:19:00 -0500</pubDate>
-      <description>• [banner] Roll every holiday after each other in the banner — https://github.com/john0ogletree/banner/commit/b16c6cb3d5a6bfea613339a42dce2238ae57e6f2</description>
-    </item>
-    <item>
-      <title>banner: Repeat the banner line to fill the strip at any width</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-2313-banner-125c38a</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2313-banner-125c38a</guid>
-      <pubDate>Thu, 31 Dec 2026 23:13:00 -0500</pubDate>
-      <description>• [banner] Repeat the banner line to fill the strip at any width — https://github.com/john0ogletree/banner/commit/125c38ab561b2f10e6bcba15af6a8dad00cd8f73</description>
-    </item>
-    <item>
-      <title>markdown-og: Add the markdown-og site</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-2253-markdown-og-de5761b</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2253-markdown-og-de5761b</guid>
-      <pubDate>Thu, 31 Dec 2026 22:53:00 -0500</pubDate>
-      <description>• [markdown-og] Add the markdown-og site — https://github.com/john0ogletree/markdown-og/commit/de5761bff22fe29817c285608d9e4d4cbbf18e05</description>
-    </item>
-    <item>
-      <title>markdown: Add the markdown site</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-2253-markdown-95b193b</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2253-markdown-95b193b</guid>
-      <pubDate>Thu, 31 Dec 2026 22:53:00 -0500</pubDate>
-      <description>• [markdown] Add the markdown site — https://github.com/john0ogletree/markdown/commit/95b193b37ef24176cc88dc00e1b5de1723dc704c</description>
-    </item>
-    <item>
-      <title>notes-og: Add the notes-og site</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-2253-notes-og-776264e</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2253-notes-og-776264e</guid>
-      <pubDate>Thu, 31 Dec 2026 22:53:00 -0500</pubDate>
-      <description>• [notes-og] Add the notes-og site — https://github.com/john0ogletree/notes-og/commit/776264ec99130b3c05a9b2acbd815264be40b99f</description>
-    </item>
-    <item>
-      <title>notes: Add the notes site</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-2253-notes-1938140</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2253-notes-1938140</guid>
-      <pubDate>Thu, 31 Dec 2026 22:53:00 -0500</pubDate>
-      <description>• [notes] Add the notes site — https://github.com/john0ogletree/notes/commit/1938140e6b71691190dce8ce9487591d67c596b8</description>
-    </item>
-    <item>
-      <title>flashcards-og: Add the flashcards-og site</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-2253-flashcards-og-0f38018</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2253-flashcards-og-0f38018</guid>
-      <pubDate>Thu, 31 Dec 2026 22:53:00 -0500</pubDate>
-      <description>• [flashcards-og] Add the flashcards-og site — https://github.com/john0ogletree/flashcards-og/commit/0f380180107fd881945a6c4d69586139fa0e8cbd</description>
-    </item>
-    <item>
-      <title>flashcards: Add the flashcards site</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-2253-flashcards-c1e21b9</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2253-flashcards-c1e21b9</guid>
-      <pubDate>Thu, 31 Dec 2026 22:53:00 -0500</pubDate>
-      <description>• [flashcards] Add the flashcards site — https://github.com/john0ogletree/flashcards/commit/c1e21b97d40ccd58fdee1900efedc3ca1e9dd330</description>
-    </item>
-    <item>
-      <title>Link-in-bio: Add 2048 link card, picture cards, sitemap entry and README notes</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-2224-link-in-bio-2a89cfb</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2224-link-in-bio-2a89cfb</guid>
-      <pubDate>Thu, 31 Dec 2026 22:24:00 -0500</pubDate>
-      <description>• [Link-in-bio] Add 2048 link card, picture cards, sitemap entry and README notes — https://github.com/john0ogletree/Link-in-bio/commit/2a89cfbf827ce14f3a27016684c92f3b6eb7f672</description>
-    </item>
-    <item>
-      <title>2048-screenshot-wide: Add the 2048 install screenshot</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-2224-2048-screenshot-wide-3fe35dd</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2224-2048-screenshot-wide-3fe35dd</guid>
-      <pubDate>Thu, 31 Dec 2026 22:24:00 -0500</pubDate>
-      <description>• [2048-screenshot-wide] Add the 2048 install screenshot — https://github.com/john0ogletree/2048-screenshot-wide/commit/3fe35dd2ef879f5a988b7bdc229e1ccb408a61b7</description>
-    </item>
-    <item>
-      <title>2048-screenshot-phone: Add the 2048 install screenshot</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-2224-2048-screenshot-phone-ef017a0</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2224-2048-screenshot-phone-ef017a0</guid>
-      <pubDate>Thu, 31 Dec 2026 22:24:00 -0500</pubDate>
-      <description>• [2048-screenshot-phone] Add the 2048 install screenshot — https://github.com/john0ogletree/2048-screenshot-phone/commit/ef017a0700008f5732690060ca246c41e4e40b8d</description>
-    </item>
-    <item>
-      <title>updates: Add the 2048 repos to the README and the picture check</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-2222-updates-389b8c5</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2222-updates-389b8c5</guid>
-      <pubDate>Thu, 31 Dec 2026 22:22:00 -0500</pubDate>
-      <description>• [updates] Add the 2048 repos to the README and the picture check — https://github.com/john0ogletree/updates/commit/389b8c5557a6f078847607e0248bdecb036dde04</description>
-    </item>
-    <item>
-      <title>media: Add 2048 screenshots and share card to the pictures page</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-2222-media-dadf963</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2222-media-dadf963</guid>
-      <pubDate>Thu, 31 Dec 2026 22:22:00 -0500</pubDate>
-      <description>• [media] Add 2048 screenshots and share card to the pictures page — https://github.com/john0ogletree/media/commit/dadf9637b5fc93add834d49fccc2088b2f876888</description>
-    </item>
-    <item>
-      <title>privacy: Add 2048 and its best-score key to the privacy policy</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-2222-privacy-b1f2898</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2222-privacy-b1f2898</guid>
-      <pubDate>Thu, 31 Dec 2026 22:22:00 -0500</pubDate>
-      <description>• [privacy] Add 2048 and its best-score key to the privacy policy — https://github.com/john0ogletree/privacy/commit/b1f2898518c1e9dc93d90ae12bb62deb106e1d32</description>
-    </item>
-    <item>
-      <title>icon: Add 2048 icons and list them on the icons page</title>
-      <link>https://john0ogletree.github.io/updates/#2026-12-31-2222-icon-014df67</link>
-      <guid isPermaLink="true">https://john0ogletree.github.io/updates/#2026-12-31-2222-icon-014df67</guid>
-      <pubDate>Thu, 31 Dec 2026 22:22:00 -0500</pubDate>
-      <description>• [icon] Add 2048 icons and list them on the icons page — https://github.com/john0ogletree/icon/commit/014df67717ebb140e9718cc16cf7985fb49bd462</description>
     </item>
   </channel>
 </rss>
